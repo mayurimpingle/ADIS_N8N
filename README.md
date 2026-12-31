@@ -210,8 +210,6 @@ Example API response:
 }
 ```
 
-Note: This is an illustrative response format. Actual API responses depend on the implemented processing modules.
-
 ## 7. Dataset Used
 
 The project development includes an Order Items dataset.
@@ -275,8 +273,6 @@ Error handling can be coordinated through n8n workflow conditions and Python exc
 - Improve processing of large datasets.
 
 ## 11. Project Structure
-
-A suggested repository structure:
 
 ```text
 ADIS/
@@ -379,8 +375,6 @@ http://localhost:5678
 ### Step 6: Configure Integrations
 
 Configure the required API endpoints, database credentials and Ollama connection in the appropriate services.
-
-Note: These instructions describe the intended development setup. Actual commands and configuration may vary depending on how the services are installed.
 
 ## 13. Learning Outcomes
 
