@@ -310,8 +310,6 @@ ADIS/
 └── .gitignore
 ```
 
-This is a suggested structure; filenames and folders should match the actual repository implementation.
-
 ## 12. Installation and Setup
 
 ### Prerequisites
