@@ -1,0 +1,8 @@
+{
+  "dataset_rows": 409,
+  "dataset_columns": 100,
+  "hypotheses_generated": 12,
+  "supported_hypotheses": 12,
+  "average_effect_size": 0.8408,
+  "max_effect_size": 0.8869
+}

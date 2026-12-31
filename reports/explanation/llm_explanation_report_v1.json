@@ -1,0 +1,43 @@
+{
+  "engine": "ADIS LLM Explanation Engine",
+  "version": "V1.0",
+  "verdict": "PRODUCTION_READY",
+  "purpose": "Convert structured ADIS decisions into evidence-grounded human-readable explanations.",
+  "architecture_rule": "Python determines evidence and decisions; the explanation layer communicates them.",
+  "input_population": 3095,
+  "forecast_population": 719,
+  "what_if_population": 4879,
+  "grounding_policy": {
+    "risk_source": "Risk V1.3",
+    "prediction_source": "Prediction V4.1",
+    "scenario_source": "What-If V1.3",
+    "decision_source": "Decision Intelligence V1.2",
+    "numerical_recalculation": false,
+    "risk_modification": false,
+    "action_modification": false,
+    "causal_claim_generation": false,
+    "what_if_as_prediction": false
+  },
+  "validation": {
+    "passed": 9,
+    "total": 9,
+    "checks": {
+      "decision_population_3095": true,
+      "unique_decision_ids": true,
+      "all_explanations_present": true,
+      "risk_level_preserved": true,
+      "risk_score_preserved": true,
+      "recommended_action_preserved": true,
+      "governance_preserved": true,
+      "evidence_count_preserved": true,
+      "no_empty_explanations": true
+    }
+  },
+  "outputs": {
+    "seller_explanations": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\explanation\\seller_explanations_v1.csv",
+    "top_explanations": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\explanation\\top_explanations_v1.csv",
+    "summary": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\explanation\\explanation_summary_v1.csv",
+    "llm_prompt_packets": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\explanation\\llm_prompt_packets_v1.jsonl",
+    "report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\explanation\\llm_explanation_report_v1.json"
+  }
+}

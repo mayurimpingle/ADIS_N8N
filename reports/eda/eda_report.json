@@ -1,0 +1,1006 @@
+{
+    "overview": {
+        "rows": 112650,
+        "columns": 25,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "numeric_columns": [
+            "order_item_id",
+            "price",
+            "freight_value",
+            "shipping_limit_year",
+            "shipping_limit_month",
+            "shipping_limit_quarter",
+            "shipping_limit_day",
+            "shipping_limit_day_of_week",
+            "shipping_limit_week_of_year",
+            "shipping_limit_hour",
+            "total_item_value",
+            "freight_to_price_ratio",
+            "freight_percentage",
+            "items_per_order",
+            "seller_order_count"
+        ],
+        "categorical_columns": [],
+        "date_columns": [
+            "shipping_limit_date"
+        ]
+    },
+    "numeric_analysis": [
+        {
+            "column": "order_item_id",
+            "count": 112650,
+            "mean": 1.1978,
+            "median": 1.0,
+            "std": 0.7051,
+            "min": 1.0,
+            "max": 21.0,
+            "q1": 1.0,
+            "q3": 1.0,
+            "outlier_count": 13984,
+            "outlier_percentage": 12.41
+        },
+        {
+            "column": "price",
+            "count": 112650,
+            "mean": 120.6537,
+            "median": 74.99,
+            "std": 183.6339,
+            "min": 0.85,
+            "max": 6735.0,
+            "q1": 39.9,
+            "q3": 134.9,
+            "outlier_count": 8427,
+            "outlier_percentage": 7.48
+        },
+        {
+            "column": "freight_value",
+            "count": 112650,
+            "mean": 19.9903,
+            "median": 16.26,
+            "std": 15.8064,
+            "min": 0.0,
+            "max": 409.68,
+            "q1": 13.08,
+            "q3": 21.15,
+            "outlier_count": 12134,
+            "outlier_percentage": 10.77
+        },
+        {
+            "column": "shipping_limit_year",
+            "count": 112650,
+            "mean": 2017.5517,
+            "median": 2018.0,
+            "std": 0.5041,
+            "min": 2016.0,
+            "max": 2020.0,
+            "q1": 2017.0,
+            "q3": 2018.0,
+            "outlier_count": 4,
+            "outlier_percentage": 0.0
+        },
+        {
+            "column": "shipping_limit_month",
+            "count": 112650,
+            "mean": 6.3305,
+            "median": 6.0,
+            "std": 3.2901,
+            "min": 1.0,
+            "max": 12.0,
+            "q1": 4.0,
+            "q3": 9.0,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        {
+            "column": "shipping_limit_quarter",
+            "count": 112650,
+            "mean": 2.4433,
+            "median": 2.0,
+            "std": 1.0771,
+            "min": 1.0,
+            "max": 4.0,
+            "q1": 2.0,
+            "q3": 3.0,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        {
+            "column": "shipping_limit_day",
+            "count": 112650,
+            "mean": 15.8016,
+            "median": 16.0,
+            "std": 8.8603,
+            "min": 1.0,
+            "max": 31.0,
+            "q1": 8.0,
+            "q3": 23.0,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        {
+            "column": "shipping_limit_day_of_week",
+            "count": 112650,
+            "mean": 3.4718,
+            "median": 3.0,
+            "std": 1.7251,
+            "min": 1.0,
+            "max": 7.0,
+            "q1": 2.0,
+            "q3": 5.0,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        {
+            "column": "shipping_limit_week_of_year",
+            "count": 112650,
+            "mean": 25.7368,
+            "median": 25.0,
+            "std": 14.2271,
+            "min": 1.0,
+            "max": 52.0,
+            "q1": 14.0,
+            "q3": 36.0,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        {
+            "column": "shipping_limit_hour",
+            "count": 112650,
+            "mean": 12.6245,
+            "median": 13.0,
+            "std": 6.6481,
+            "min": 0.0,
+            "max": 23.0,
+            "q1": 8.0,
+            "q3": 18.0,
+            "outlier_count": 0,
+            "outlier_percentage": 0.0
+        },
+        {
+            "column": "total_item_value",
+            "count": 112650,
+            "mean": 140.6441,
+            "median": 92.32,
+            "std": 190.7244,
+            "min": 6.08,
+            "max": 6929.31,
+            "q1": 55.22,
+            "q3": 157.9375,
+            "outlier_count": 8253,
+            "outlier_percentage": 7.33
+        },
+        {
+            "column": "freight_to_price_ratio",
+            "count": 112650,
+            "mean": 0.3209,
+            "median": 0.2314,
+            "std": 0.3499,
+            "min": 0.0,
+            "max": 26.2353,
+            "q1": 0.134,
+            "q3": 0.393,
+            "outlier_count": 7336,
+            "outlier_percentage": 6.51
+        },
+        {
+            "column": "freight_percentage",
+            "count": 112650,
+            "mean": 21.3364,
+            "median": 18.7887,
+            "std": 12.9498,
+            "min": 0.0,
+            "max": 96.3283,
+            "q1": 11.8192,
+            "q3": 28.2144,
+            "outlier_count": 3018,
+            "outlier_percentage": 2.68
+        },
+        {
+            "column": "items_per_order",
+            "count": 112650,
+            "mean": 1.3957,
+            "median": 1.0,
+            "std": 1.1201,
+            "min": 1.0,
+            "max": 21.0,
+            "q1": 1.0,
+            "q3": 1.0,
+            "outlier_count": 23787,
+            "outlier_percentage": 21.12
+        },
+        {
+            "column": "seller_order_count",
+            "count": 112650,
+            "mean": 426.6034,
+            "median": 173.0,
+            "std": 563.122,
+            "min": 1.0,
+            "max": 2033.0,
+            "q1": 56.0,
+            "q3": 529.0,
+            "outlier_count": 13568,
+            "outlier_percentage": 12.04
+        }
+    ],
+    "categorical_analysis": [],
+    "date_analysis": [
+        {
+            "column": "shipping_limit_date",
+            "min_date": "2016-08-10 10:34:01",
+            "max_date": "2020-09-04 22:35:08",
+            "days_covered": 1486
+        }
+    ],
+    "correlations": [
+        {
+            "column_1": "price",
+            "column_2": "total_item_value",
+            "correlation": 0.9972,
+            "absolute_correlation": 0.9972
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": 0.9956,
+            "absolute_correlation": 0.9956
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "shipping_limit_quarter",
+            "correlation": 0.9704,
+            "absolute_correlation": 0.9704
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": 0.9672,
+            "absolute_correlation": 0.9672
+        },
+        {
+            "column_1": "freight_to_price_ratio",
+            "column_2": "freight_percentage",
+            "correlation": 0.8616,
+            "absolute_correlation": 0.8616
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "items_per_order",
+            "correlation": 0.7943,
+            "absolute_correlation": 0.7943
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "total_item_value",
+            "correlation": 0.4817,
+            "absolute_correlation": 0.4817
+        },
+        {
+            "column_1": "price",
+            "column_2": "freight_percentage",
+            "correlation": -0.4303,
+            "absolute_correlation": 0.4303
+        },
+        {
+            "column_1": "price",
+            "column_2": "freight_value",
+            "correlation": 0.4142,
+            "absolute_correlation": 0.4142
+        },
+        {
+            "column_1": "total_item_value",
+            "column_2": "freight_percentage",
+            "correlation": -0.4056,
+            "absolute_correlation": 0.4056
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": -0.3388,
+            "absolute_correlation": 0.3388
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "shipping_limit_month",
+            "correlation": -0.332,
+            "absolute_correlation": 0.332
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "shipping_limit_quarter",
+            "correlation": -0.3249,
+            "absolute_correlation": 0.3249
+        },
+        {
+            "column_1": "price",
+            "column_2": "freight_to_price_ratio",
+            "correlation": -0.2914,
+            "absolute_correlation": 0.2914
+        },
+        {
+            "column_1": "total_item_value",
+            "column_2": "freight_to_price_ratio",
+            "correlation": -0.2732,
+            "absolute_correlation": 0.2732
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "shipping_limit_day_of_week",
+            "correlation": -0.2152,
+            "absolute_correlation": 0.2152
+        },
+        {
+            "column_1": "freight_to_price_ratio",
+            "column_2": "items_per_order",
+            "correlation": 0.1498,
+            "absolute_correlation": 0.1498
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "shipping_limit_day",
+            "correlation": -0.122,
+            "absolute_correlation": 0.122
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "freight_to_price_ratio",
+            "correlation": 0.1169,
+            "absolute_correlation": 0.1169
+        },
+        {
+            "column_1": "freight_percentage",
+            "column_2": "items_per_order",
+            "correlation": 0.1116,
+            "absolute_correlation": 0.1116
+        },
+        {
+            "column_1": "total_item_value",
+            "column_2": "seller_order_count",
+            "correlation": -0.1064,
+            "absolute_correlation": 0.1064
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "freight_percentage",
+            "correlation": 0.1052,
+            "absolute_correlation": 0.1052
+        },
+        {
+            "column_1": "price",
+            "column_2": "seller_order_count",
+            "correlation": -0.1045,
+            "absolute_correlation": 0.1045
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "freight_to_price_ratio",
+            "correlation": 0.0885,
+            "absolute_correlation": 0.0885
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "freight_percentage",
+            "correlation": 0.0878,
+            "absolute_correlation": 0.0878
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "shipping_limit_day",
+            "correlation": -0.0781,
+            "absolute_correlation": 0.0781
+        },
+        {
+            "column_1": "total_item_value",
+            "column_2": "items_per_order",
+            "correlation": -0.0751,
+            "absolute_correlation": 0.0751
+        },
+        {
+            "column_1": "price",
+            "column_2": "items_per_order",
+            "correlation": -0.075,
+            "absolute_correlation": 0.075
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "seller_order_count",
+            "correlation": -0.0704,
+            "absolute_correlation": 0.0704
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "shipping_limit_day",
+            "correlation": -0.0677,
+            "absolute_correlation": 0.0677
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "total_item_value",
+            "correlation": -0.0607,
+            "absolute_correlation": 0.0607
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "price",
+            "correlation": -0.0605,
+            "absolute_correlation": 0.0605
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "shipping_limit_day_of_week",
+            "correlation": -0.0595,
+            "absolute_correlation": 0.0595
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "shipping_limit_day_of_week",
+            "correlation": 0.052,
+            "absolute_correlation": 0.052
+        },
+        {
+            "column_1": "shipping_limit_day_of_week",
+            "column_2": "shipping_limit_hour",
+            "correlation": 0.0431,
+            "absolute_correlation": 0.0431
+        },
+        {
+            "column_1": "shipping_limit_hour",
+            "column_2": "freight_percentage",
+            "correlation": -0.0427,
+            "absolute_correlation": 0.0427
+        },
+        {
+            "column_1": "shipping_limit_hour",
+            "column_2": "items_per_order",
+            "correlation": -0.042,
+            "absolute_correlation": 0.042
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "shipping_limit_day_of_week",
+            "correlation": 0.041,
+            "absolute_correlation": 0.041
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "items_per_order",
+            "correlation": -0.0347,
+            "absolute_correlation": 0.0347
+        },
+        {
+            "column_1": "price",
+            "column_2": "shipping_limit_hour",
+            "correlation": 0.0344,
+            "absolute_correlation": 0.0344
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "seller_order_count",
+            "correlation": -0.0341,
+            "absolute_correlation": 0.0341
+        },
+        {
+            "column_1": "shipping_limit_hour",
+            "column_2": "total_item_value",
+            "correlation": 0.0341,
+            "absolute_correlation": 0.0341
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "shipping_limit_hour",
+            "correlation": -0.0333,
+            "absolute_correlation": 0.0333
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "shipping_limit_year",
+            "correlation": 0.0326,
+            "absolute_correlation": 0.0326
+        },
+        {
+            "column_1": "shipping_limit_hour",
+            "column_2": "freight_to_price_ratio",
+            "correlation": -0.0318,
+            "absolute_correlation": 0.0318
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "freight_value",
+            "correlation": -0.0294,
+            "absolute_correlation": 0.0294
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "shipping_limit_hour",
+            "correlation": -0.0256,
+            "absolute_correlation": 0.0256
+        },
+        {
+            "column_1": "freight_to_price_ratio",
+            "column_2": "seller_order_count",
+            "correlation": -0.0255,
+            "absolute_correlation": 0.0255
+        },
+        {
+            "column_1": "shipping_limit_day_of_week",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": 0.0156,
+            "absolute_correlation": 0.0156
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "items_per_order",
+            "correlation": 0.0148,
+            "absolute_correlation": 0.0148
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": 0.0132,
+            "absolute_correlation": 0.0132
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "items_per_order",
+            "correlation": -0.0131,
+            "absolute_correlation": 0.0131
+        },
+        {
+            "column_1": "shipping_limit_week_of_year",
+            "column_2": "shipping_limit_hour",
+            "correlation": -0.0127,
+            "absolute_correlation": 0.0127
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "freight_percentage",
+            "correlation": -0.0122,
+            "absolute_correlation": 0.0122
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "shipping_limit_hour",
+            "correlation": 0.0121,
+            "absolute_correlation": 0.0121
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "shipping_limit_hour",
+            "correlation": -0.0121,
+            "absolute_correlation": 0.0121
+        },
+        {
+            "column_1": "shipping_limit_week_of_year",
+            "column_2": "items_per_order",
+            "correlation": -0.0119,
+            "absolute_correlation": 0.0119
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "shipping_limit_day",
+            "correlation": 0.0117,
+            "absolute_correlation": 0.0117
+        },
+        {
+            "column_1": "items_per_order",
+            "column_2": "seller_order_count",
+            "correlation": 0.0116,
+            "absolute_correlation": 0.0116
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "items_per_order",
+            "correlation": -0.0109,
+            "absolute_correlation": 0.0109
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "shipping_limit_month",
+            "correlation": -0.0103,
+            "absolute_correlation": 0.0103
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "freight_percentage",
+            "correlation": -0.0101,
+            "absolute_correlation": 0.0101
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "shipping_limit_hour",
+            "correlation": -0.0097,
+            "absolute_correlation": 0.0097
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "total_item_value",
+            "correlation": -0.0097,
+            "absolute_correlation": 0.0097
+        },
+        {
+            "column_1": "price",
+            "column_2": "shipping_limit_day",
+            "correlation": -0.0096,
+            "absolute_correlation": 0.0096
+        },
+        {
+            "column_1": "shipping_limit_week_of_year",
+            "column_2": "freight_percentage",
+            "correlation": -0.0095,
+            "absolute_correlation": 0.0095
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "freight_to_price_ratio",
+            "correlation": -0.0094,
+            "absolute_correlation": 0.0094
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": -0.0093,
+            "absolute_correlation": 0.0093
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "seller_order_count",
+            "correlation": 0.009,
+            "absolute_correlation": 0.009
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "seller_order_count",
+            "correlation": 0.0088,
+            "absolute_correlation": 0.0088
+        },
+        {
+            "column_1": "shipping_limit_week_of_year",
+            "column_2": "seller_order_count",
+            "correlation": 0.0087,
+            "absolute_correlation": 0.0087
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "shipping_limit_quarter",
+            "correlation": -0.0085,
+            "absolute_correlation": 0.0085
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "seller_order_count",
+            "correlation": 0.0085,
+            "absolute_correlation": 0.0085
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "freight_to_price_ratio",
+            "correlation": -0.0084,
+            "absolute_correlation": 0.0084
+        },
+        {
+            "column_1": "shipping_limit_week_of_year",
+            "column_2": "freight_to_price_ratio",
+            "correlation": -0.0083,
+            "absolute_correlation": 0.0083
+        },
+        {
+            "column_1": "shipping_limit_hour",
+            "column_2": "seller_order_count",
+            "correlation": -0.0081,
+            "absolute_correlation": 0.0081
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "freight_percentage",
+            "correlation": 0.0078,
+            "absolute_correlation": 0.0078
+        },
+        {
+            "column_1": "price",
+            "column_2": "shipping_limit_day_of_week",
+            "correlation": 0.0075,
+            "absolute_correlation": 0.0075
+        },
+        {
+            "column_1": "shipping_limit_day_of_week",
+            "column_2": "total_item_value",
+            "correlation": 0.0074,
+            "absolute_correlation": 0.0074
+        },
+        {
+            "column_1": "shipping_limit_month",
+            "column_2": "total_item_value",
+            "correlation": 0.0068,
+            "absolute_correlation": 0.0068
+        },
+        {
+            "column_1": "price",
+            "column_2": "shipping_limit_month",
+            "correlation": 0.0067,
+            "absolute_correlation": 0.0067
+        },
+        {
+            "column_1": "price",
+            "column_2": "shipping_limit_quarter",
+            "correlation": 0.0063,
+            "absolute_correlation": 0.0063
+        },
+        {
+            "column_1": "shipping_limit_quarter",
+            "column_2": "total_item_value",
+            "correlation": 0.0063,
+            "absolute_correlation": 0.0063
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "freight_percentage",
+            "correlation": 0.0062,
+            "absolute_correlation": 0.0062
+        },
+        {
+            "column_1": "shipping_limit_week_of_year",
+            "column_2": "total_item_value",
+            "correlation": 0.0058,
+            "absolute_correlation": 0.0058
+        },
+        {
+            "column_1": "price",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": 0.0057,
+            "absolute_correlation": 0.0057
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "freight_to_price_ratio",
+            "correlation": 0.0055,
+            "absolute_correlation": 0.0055
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "shipping_limit_day",
+            "correlation": -0.0053,
+            "absolute_correlation": 0.0053
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "shipping_limit_month",
+            "correlation": 0.0041,
+            "absolute_correlation": 0.0041
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "seller_order_count",
+            "correlation": 0.004,
+            "absolute_correlation": 0.004
+        },
+        {
+            "column_1": "price",
+            "column_2": "shipping_limit_year",
+            "correlation": -0.0039,
+            "absolute_correlation": 0.0039
+        },
+        {
+            "column_1": "freight_percentage",
+            "column_2": "seller_order_count",
+            "correlation": -0.0037,
+            "absolute_correlation": 0.0037
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "shipping_limit_week_of_year",
+            "correlation": 0.0036,
+            "absolute_correlation": 0.0036
+        },
+        {
+            "column_1": "shipping_limit_day_of_week",
+            "column_2": "seller_order_count",
+            "correlation": 0.0036,
+            "absolute_correlation": 0.0036
+        },
+        {
+            "column_1": "shipping_limit_day_of_week",
+            "column_2": "freight_percentage",
+            "correlation": -0.0035,
+            "absolute_correlation": 0.0035
+        },
+        {
+            "column_1": "shipping_limit_day_of_week",
+            "column_2": "items_per_order",
+            "correlation": 0.0031,
+            "absolute_correlation": 0.0031
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "shipping_limit_day_of_week",
+            "correlation": 0.0028,
+            "absolute_correlation": 0.0028
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "shipping_limit_day_of_week",
+            "correlation": 0.0022,
+            "absolute_correlation": 0.0022
+        },
+        {
+            "column_1": "freight_value",
+            "column_2": "shipping_limit_quarter",
+            "correlation": 0.0022,
+            "absolute_correlation": 0.0022
+        },
+        {
+            "column_1": "shipping_limit_day",
+            "column_2": "freight_to_price_ratio",
+            "correlation": 0.002,
+            "absolute_correlation": 0.002
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "items_per_order",
+            "correlation": -0.0014,
+            "absolute_correlation": 0.0014
+        },
+        {
+            "column_1": "order_item_id",
+            "column_2": "shipping_limit_year",
+            "correlation": -0.0011,
+            "absolute_correlation": 0.0011
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "shipping_limit_hour",
+            "correlation": -0.0011,
+            "absolute_correlation": 0.0011
+        },
+        {
+            "column_1": "shipping_limit_year",
+            "column_2": "total_item_value",
+            "correlation": -0.0011,
+            "absolute_correlation": 0.0011
+        },
+        {
+            "column_1": "shipping_limit_day_of_week",
+            "column_2": "freight_to_price_ratio",
+            "correlation": 0.0005,
+            "absolute_correlation": 0.0005
+        }
+    ],
+    "automatic_findings": [
+        {
+            "type": "numeric",
+            "finding": "order_item_id has a mean of 1.1978 and median of 1.0. IQR-based outliers represent 12.41% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "price has a mean of 120.6537 and median of 74.99. IQR-based outliers represent 7.48% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "freight_value has a mean of 19.9903 and median of 16.26. IQR-based outliers represent 10.77% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "shipping_limit_year has a mean of 2017.5517 and median of 2018.0. IQR-based outliers represent 0.0% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "shipping_limit_month has a mean of 6.3305 and median of 6.0. IQR-based outliers represent 0.0% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "shipping_limit_quarter has a mean of 2.4433 and median of 2.0. IQR-based outliers represent 0.0% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "shipping_limit_day has a mean of 15.8016 and median of 16.0. IQR-based outliers represent 0.0% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "shipping_limit_day_of_week has a mean of 3.4718 and median of 3.0. IQR-based outliers represent 0.0% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "shipping_limit_week_of_year has a mean of 25.7368 and median of 25.0. IQR-based outliers represent 0.0% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "shipping_limit_hour has a mean of 12.6245 and median of 13.0. IQR-based outliers represent 0.0% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "total_item_value has a mean of 140.6441 and median of 92.32. IQR-based outliers represent 7.33% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "freight_to_price_ratio has a mean of 0.3209 and median of 0.2314. IQR-based outliers represent 6.51% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "freight_percentage has a mean of 21.3364 and median of 18.7887. IQR-based outliers represent 2.68% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "items_per_order has a mean of 1.3957 and median of 1.0. IQR-based outliers represent 21.12% of non-null observations."
+        },
+        {
+            "type": "numeric",
+            "finding": "seller_order_count has a mean of 426.6034 and median of 173.0. IQR-based outliers represent 12.04% of non-null observations."
+        },
+        {
+            "type": "correlation",
+            "finding": "price and total_item_value show a strong correlation of 0.9972."
+        },
+        {
+            "type": "correlation",
+            "finding": "shipping_limit_month and shipping_limit_week_of_year show a strong correlation of 0.9956."
+        },
+        {
+            "type": "correlation",
+            "finding": "shipping_limit_month and shipping_limit_quarter show a strong correlation of 0.9704."
+        },
+        {
+            "type": "correlation",
+            "finding": "shipping_limit_quarter and shipping_limit_week_of_year show a strong correlation of 0.9672."
+        },
+        {
+            "type": "correlation",
+            "finding": "freight_to_price_ratio and freight_percentage show a strong correlation of 0.8616."
+        },
+        {
+            "type": "correlation",
+            "finding": "order_item_id and items_per_order show a strong correlation of 0.7943."
+        },
+        {
+            "type": "correlation",
+            "finding": "freight_value and total_item_value show a moderate correlation of 0.4817."
+        },
+        {
+            "type": "correlation",
+            "finding": "price and freight_percentage show a moderate correlation of -0.4303."
+        },
+        {
+            "type": "correlation",
+            "finding": "price and freight_value show a moderate correlation of 0.4142."
+        },
+        {
+            "type": "correlation",
+            "finding": "total_item_value and freight_percentage show a moderate correlation of -0.4056."
+        },
+        {
+            "type": "time",
+            "finding": "shipping_limit_date covers the period from 2016-08-10 10:34:01 to 2020-09-04 22:35:08 (1486 days)."
+        }
+    ],
+    "charts": [
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\order_item_id_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\price_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\freight_value_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_year_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_month_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_quarter_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_day_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_day_of_week_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_week_of_year_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_hour_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\total_item_value_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\freight_to_price_ratio_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\freight_percentage_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\items_per_order_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\seller_order_count_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_order_item_id_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_price_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_freight_value_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_year_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_month_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_quarter_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_day_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_day_of_week_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_week_of_year_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_hour_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_total_item_value_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_freight_to_price_ratio_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_freight_percentage_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_items_per_order_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_seller_order_count_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\correlation_matrix.png"
+    ]
+}

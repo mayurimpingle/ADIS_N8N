@@ -1,0 +1,97 @@
+{
+  "engine": "ADIS Dynamic Final Intelligence Engine",
+  "engine_version": "V2.0",
+  "run_id": "ADIS-262-20260926080116",
+  "generated_at": "2026-09-26T08:02:04.090360+00:00",
+  "status": "COMPLETE",
+  "route": "CLASSIFICATION",
+  "analysis_family": "supervised_classification_candidate",
+  "source_artifacts": {
+    "execution_report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-262-20260926080116\\adaptive_analysis_report.json",
+    "schema_report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\schema_intelligence\\schema_intelligence_ADIS-262-20260926080116.json",
+    "route_report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\analysis_router\\analysis_route_ADIS-262-20260926080116.json"
+  },
+  "dataset_profile": {
+    "rows": null,
+    "columns": null,
+    "missing_cells": null,
+    "duplicate_rows": null,
+    "schema_fields": 19
+  },
+  "findings": [
+    {
+      "finding_id": "TARGET-001",
+      "category": "TARGET",
+      "severity": "INFO",
+      "title": "Potential analysis target",
+      "finding": "'status' was identified as a target candidate by adaptive analysis. Reported target score: 0.9500.",
+      "target_candidate": "status",
+      "target_score": 0.95,
+      "source": "target_analysis",
+      "interpretation_limit": "Target candidacy does not establish predictive usefulness."
+    },
+    {
+      "finding_id": "TARGET-002",
+      "category": "TARGET",
+      "severity": "INFO",
+      "title": "Potential analysis target",
+      "finding": "'channel' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.",
+      "target_candidate": "channel",
+      "target_score": 0.5,
+      "source": "target_analysis",
+      "interpretation_limit": "Target candidacy does not establish predictive usefulness."
+    },
+    {
+      "finding_id": "TARGET-003",
+      "category": "TARGET",
+      "severity": "INFO",
+      "title": "Potential analysis target",
+      "finding": "'customer_satisfaction' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.",
+      "target_candidate": "customer_satisfaction",
+      "target_score": 0.5,
+      "source": "target_analysis",
+      "interpretation_limit": "Target candidacy does not establish predictive usefulness."
+    },
+    {
+      "finding_id": "TARGET-004",
+      "category": "TARGET",
+      "severity": "INFO",
+      "title": "Potential analysis target",
+      "finding": "'customer_segment' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.",
+      "target_candidate": "customer_segment",
+      "target_score": 0.5,
+      "source": "target_analysis",
+      "interpretation_limit": "Target candidacy does not establish predictive usefulness."
+    },
+    {
+      "finding_id": "TARGET-005",
+      "category": "TARGET",
+      "severity": "INFO",
+      "title": "Potential analysis target",
+      "finding": "'payment_method' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.",
+      "target_candidate": "payment_method",
+      "target_score": 0.5,
+      "source": "target_analysis",
+      "interpretation_limit": "Target candidacy does not establish predictive usefulness."
+    }
+  ],
+  "limitations": [
+    "Statistical association does not establish causation.",
+    "Anomaly flags indicate unusual observations and are not fraud or error labels.",
+    "Target candidates do not establish predictive performance.",
+    "Prediction should only be reported after validated model evaluation.",
+    "Interpretations are grounded in artifacts produced by the execution engine."
+  ],
+  "governance": {
+    "governance_version": "V2.0",
+    "calculations_authority": "ADIS Python execution engine",
+    "llm_may_calculate": false,
+    "llm_may_explain": true,
+    "causal_claims_allowed": false,
+    "anomaly_flags_are_fraud_labels": false,
+    "prediction_requires_model_validation": true,
+    "prediction_temporal_signal_detected": true,
+    "dataset_adaptive": true,
+    "human_review_recommended": false
+  }
+}

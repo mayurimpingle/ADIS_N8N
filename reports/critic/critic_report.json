@@ -1,0 +1,165 @@
+{
+  "engine": "ADIS AI Critic / Self-Challenge Engine",
+  "version": "1.0",
+  "generated_at": "2026-09-23T03:07:00.113647",
+  "purpose": "Challenge analytical findings before they are accepted as final intelligence.",
+  "hypothesis_critique": [
+    {
+      "type": "hypothesis",
+      "title": "Freight burden differs across product price segments.",
+      "verdict": "REVIEW",
+      "strengths": [
+        "Raw statistical test is significant at the 5% level.",
+        "FDR-adjusted significance is below 0.05.",
+        "Effect size indicates a substantial relationship.",
+        "Large sample size provides substantial statistical power."
+      ],
+      "issues": [
+        "Finding does not survive FDR correction."
+      ],
+      "checks": [],
+      "effect_size": 0.6106533611160199,
+      "p_value": 1e-300,
+      "q_value": 0.0
+    },
+    {
+      "type": "hypothesis",
+      "title": "Freight percentage differs between high-value and other transactions.",
+      "verdict": "REVIEW",
+      "strengths": [
+        "Raw statistical test is significant at the 5% level.",
+        "FDR-adjusted significance is below 0.05.",
+        "Effect size indicates a substantial relationship.",
+        "Large sample size provides substantial statistical power."
+      ],
+      "issues": [
+        "Finding does not survive FDR correction."
+      ],
+      "checks": [],
+      "effect_size": -0.74563967522954,
+      "p_value": 1e-300,
+      "q_value": 0.0
+    },
+    {
+      "type": "hypothesis",
+      "title": "Freight value differs between weekday and weekend observations.",
+      "verdict": "REVIEW",
+      "strengths": [
+        "Large sample size provides substantial statistical power."
+      ],
+      "issues": [
+        "Finding does not survive FDR correction.",
+        "Raw statistical test is not significant at the 5% level.",
+        "FDR-adjusted significance is not below 0.05.",
+        "Effect size is very small; statistical significance may not translate into meaningful practical difference."
+      ],
+      "checks": [],
+      "effect_size": -0.0016915119038506399,
+      "p_value": 0.7520745186246831,
+      "q_value": 0.7520745186246831
+    },
+    {
+      "type": "hypothesis",
+      "title": "Seller order volume is associated with seller transaction value.",
+      "verdict": "REVIEW",
+      "strengths": [
+        "Raw statistical test is significant at the 5% level.",
+        "FDR-adjusted significance is below 0.05.",
+        "Effect size indicates a substantial relationship.",
+        "Large sample size provides substantial statistical power."
+      ],
+      "issues": [
+        "Finding does not survive FDR correction."
+      ],
+      "checks": [],
+      "effect_size": 0.8711682161963052,
+      "p_value": 1e-300,
+      "q_value": 0.0
+    },
+    {
+      "type": "hypothesis",
+      "title": "Product price is associated with freight value.",
+      "verdict": "REVIEW",
+      "strengths": [
+        "Raw statistical test is significant at the 5% level.",
+        "FDR-adjusted significance is below 0.05.",
+        "Effect size indicates a moderate practical relationship.",
+        "Large sample size provides substantial statistical power."
+      ],
+      "issues": [
+        "Finding does not survive FDR correction."
+      ],
+      "checks": [],
+      "effect_size": 0.434190324041091,
+      "p_value": 1e-300,
+      "q_value": 0.0
+    },
+    {
+      "type": "hypothesis",
+      "title": "Transaction value distributions differ across calendar months.",
+      "verdict": "REVIEW",
+      "strengths": [
+        "Raw statistical test is significant at the 5% level.",
+        "FDR-adjusted significance is below 0.05.",
+        "Large sample size provides substantial statistical power."
+      ],
+      "issues": [
+        "Finding does not survive FDR correction.",
+        "Effect size is very small; statistical significance may not translate into meaningful practical difference.",
+        "The reported effect interpretation indicates a very small group effect."
+      ],
+      "checks": [],
+      "effect_size": 0.00019023946524112411,
+      "p_value": 0.0006509042562411388,
+      "q_value": 0.0007810851074893665
+    }
+  ],
+  "anomaly_critique": {
+    "type": "anomaly",
+    "verdict": "REVIEW",
+    "strengths": [],
+    "issues": [
+      "Limited independent signal-family evidence is available.",
+      "Anomaly status does not by itself establish fraud, error, or other business misconduct."
+    ],
+    "checks": [],
+    "confirmed_anomalies": 0.0,
+    "total_records": 0.0,
+    "anomaly_rate": 0.0
+  },
+  "root_cause_critique": {
+    "type": "root_cause",
+    "verdict": "REVIEW",
+    "strengths": [
+      "Root-cause analysis explicitly excludes variables used by the anomaly-detection engine."
+    ],
+    "issues": [
+      "No meaningful independent factors were identified.",
+      "The analysis identifies statistical associations, not proven causal mechanisms."
+    ],
+    "checks": [],
+    "meaningful_factor_count": 0,
+    "fdr_supported_count": 0
+  },
+  "global_self_challenge": {
+    "overall_verdict": "REVIEW",
+    "strengths": [],
+    "issues": [
+      "6 hypothesis findings require additional review before being treated as strong evidence.",
+      "Anomaly detection requires further review.",
+      "Root-cause analysis requires further review.",
+      "Statistical association should not be automatically interpreted as causation."
+    ]
+  },
+  "methodology": {
+    "statistical_significance_check": true,
+    "fdr_check": true,
+    "effect_size_check": true,
+    "sample_size_check": true,
+    "leakage_check": true,
+    "independence_check": true,
+    "causal_language_check": true,
+    "contradiction_check": false,
+    "business_context_check": false
+  }
+}

@@ -1,0 +1,6 @@
+target,role,score,unique_count,missing_count,missing_rate,cardinality_share,target_type
+status,categorical,0.95,3,0,0.0,0.004,categorical
+channel,categorical,0.5,4,0,0.0,0.005333333333333333,categorical
+customer_satisfaction,categorical_numeric,0.5,10,18,0.024,0.013333333333333334,numeric
+customer_segment,categorical,0.5,3,0,0.0,0.004,categorical
+payment_method,categorical,0.5,4,15,0.02,0.005333333333333333,categorical

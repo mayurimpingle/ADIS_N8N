@@ -1,0 +1,36 @@
+{
+  "engine": "ADIS Model Validation Engine V1.0",
+  "run_id": "ADIS-210-20260925194353",
+  "verdict": "PRODUCTION_READY",
+  "checks_passed": 8,
+  "checks_total": 8,
+  "checks": {
+    "target_selected": true,
+    "target_governance": true,
+    "model_complete": true,
+    "best_model_present": true,
+    "multiple_models_compared": true,
+    "cross_validation_used": true,
+    "stratified_split": true,
+    "llm_calculation_blocked": true
+  },
+  "target": "risk_category",
+  "best_model": "random_forest",
+  "best_metrics": {
+    "model": "random_forest",
+    "cv_accuracy_mean": 0.9614640048396854,
+    "cv_balanced_accuracy_mean": 0.9598440545808966,
+    "cv_f1_weighted_mean": 0.9608764174356667,
+    "test_accuracy": 0.9444444444444444,
+    "test_balanced_accuracy": 0.9419191919191919,
+    "test_precision_weighted": 0.9464285714285714,
+    "test_recall_weighted": 0.9444444444444444,
+    "test_f1_weighted": 0.944354983002326,
+    "test_roc_auc": 0.9883464170692433,
+    "selection_score": 0.9604634722937586
+  },
+  "governance": {
+    "model_verdict_authority": "ADIS Python validation engine",
+    "llm_may_override_verdict": false
+  }
+}

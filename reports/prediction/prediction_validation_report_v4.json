@@ -1,0 +1,272 @@
+{
+  "engine": "ADIS Prediction Validation Engine V4",
+  "version": "4.0",
+  "validation_type": "calendar_month_next_month_forecast",
+  "production_verdict": "REVIEW",
+  "checks": [
+    {
+      "check": "evaluation_predictions_file_exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\prediction\\seller_predictions_v4.csv"
+    },
+    {
+      "check": "final_forecast_file_exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\prediction\\seller_final_forecast_v4.csv"
+    },
+    {
+      "check": "prediction_report_file_exists",
+      "status": "PASS",
+      "detail": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\prediction\\prediction_report_v4.json"
+    },
+    {
+      "check": "evaluation_required_columns",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "final_forecast_required_columns",
+      "status": "PASS",
+      "detail": "[]"
+    },
+    {
+      "check": "evaluation_dates_valid",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "final_forecast_dates_valid",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "calendar_month_target_alignment",
+      "status": "FAIL",
+      "detail": "misaligned rows=1,543"
+    },
+    {
+      "check": "target_alignment_failure",
+      "status": "FAIL",
+      "detail": "1,543 rows do not follow feature month -> next calendar month."
+    },
+    {
+      "check": "evaluation_no_missing_predictions",
+      "status": "PASS",
+      "detail": "missing=0"
+    },
+    {
+      "check": "evaluation_no_negative_predictions",
+      "status": "PASS",
+      "detail": "negative=0"
+    },
+    {
+      "check": "evaluation_no_missing_targets",
+      "status": "PASS",
+      "detail": "missing=0"
+    },
+    {
+      "check": "unique_seller_target_month",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "six_rolling_origin_folds",
+      "status": "PASS",
+      "detail": "folds=6"
+    },
+    {
+      "check": "fold_field_matches_target_month",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "evaluation_population_nonempty",
+      "status": "PASS",
+      "detail": "rows=5,610, sellers=1,787"
+    },
+    {
+      "check": "baseline_values_available",
+      "status": "PASS",
+      "detail": "missing baseline cells=0"
+    },
+    {
+      "check": "model_mae_reconciles",
+      "status": "PASS",
+      "detail": "CSV=418.803114, JSON=418.803114"
+    },
+    {
+      "check": "best_baseline_reconciles",
+      "status": "PASS",
+      "detail": "CSV=466.259103, JSON=466.259103"
+    },
+    {
+      "check": "mae_improvement_reconciles",
+      "status": "PASS",
+      "detail": "CSV=10.1780%, JSON=10.1780%"
+    },
+    {
+      "check": "minimum_baseline_improvement",
+      "status": "PASS",
+      "detail": "improvement=10.18%, required=5.00%"
+    },
+    {
+      "check": "final_one_row_per_seller",
+      "status": "PASS",
+      "detail": "duplicates=0"
+    },
+    {
+      "check": "final_feature_month",
+      "status": "PASS",
+      "detail": "expected=2018-11-01, actual=[Timestamp('2018-11-01 00:00:00')]"
+    },
+    {
+      "check": "final_forecast_month",
+      "status": "PASS",
+      "detail": "expected=2018-12-01, actual=[Timestamp('2018-12-01 00:00:00')]"
+    },
+    {
+      "check": "final_calendar_month_alignment",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "final_no_missing_predictions",
+      "status": "PASS",
+      "detail": "missing=0"
+    },
+    {
+      "check": "final_no_negative_predictions",
+      "status": "PASS",
+      "detail": "negative=0"
+    },
+    {
+      "check": "final_seller_count_reconciles",
+      "status": "PASS",
+      "detail": "CSV=719, JSON=719"
+    },
+    {
+      "check": "final_total_reconciles",
+      "status": "PASS",
+      "detail": "CSV=254695.26, JSON=254695.26"
+    },
+    {
+      "check": "final_mean_reconciles",
+      "status": "PASS",
+      "detail": "CSV=354.24, JSON=354.24"
+    },
+    {
+      "check": "final_median_reconciles",
+      "status": "PASS",
+      "detail": "CSV=249.83, JSON=249.83"
+    },
+    {
+      "check": "json_feature_month_correct",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "json_forecast_month_correct",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "json_points_to_official_final_forecast",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "prediction_type_is_next_month_forecast",
+      "status": "PASS",
+      "detail": "final_model_retrained_next_month_forecast"
+    },
+    {
+      "check": "final_population_nonempty",
+      "status": "PASS",
+      "detail": "sellers=719"
+    },
+    {
+      "check": "final_predictions_finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "evaluation_predictions_finite",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "strict_temporal_target_after_feature",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "december_reserved_for_final_forecast",
+      "status": "PASS",
+      "detail": "December evaluation rows=0"
+    },
+    {
+      "check": "evaluation_before_final_forecast",
+      "status": "PASS",
+      "detail": ""
+    },
+    {
+      "check": "all_final_sellers_use_final_feature_month",
+      "status": "PASS",
+      "detail": "correct=719, total=719"
+    },
+    {
+      "check": "model_beats_best_baseline",
+      "status": "PASS",
+      "detail": "model=418.80, baseline=466.26"
+    },
+    {
+      "check": "production_improvement_threshold",
+      "status": "PASS",
+      "detail": "10.18% >= 5.00%"
+    }
+  ],
+  "critical_failures": [
+    "calendar_month_target_alignment"
+  ],
+  "warnings": [
+    {
+      "warning": "high_mape",
+      "detail": "MAPE=128.40%. MAPE is treated as diagnostic only because small seller-level transaction values can inflate percentage error."
+    }
+  ],
+  "evaluation": {
+    "rows": 5610,
+    "sellers": 1787,
+    "folds": 6,
+    "target_months": [
+      "2018-06-01",
+      "2018-07-01",
+      "2018-08-01",
+      "2018-09-01",
+      "2018-10-01",
+      "2018-11-01"
+    ],
+    "model_mae": 418.8031140206996,
+    "best_baseline": "previous_month",
+    "best_baseline_mae": 466.2591033868092,
+    "improvement_percent": 10.178029559401455,
+    "mape_percent": 128.4013739207809
+  },
+  "final_forecast": {
+    "feature_month": "2018-11-01",
+    "forecast_month": "2018-12-01",
+    "seller_count": 719,
+    "total_predicted_value": 254695.26320188353,
+    "mean_predicted_value": 354.2354147453178,
+    "median_predicted_value": 249.82834135611063,
+    "prediction_distribution": {
+      "min": 69.5744912038458,
+      "max": 3427.053714579879,
+      "mean": 354.2354147453178,
+      "median": 249.82834135611063
+    },
+    "p99": 2184.7761184681353,
+    "p50": 249.82834135611063,
+    "p99_to_p50_ratio": 8.745109168194448
+  }
+}

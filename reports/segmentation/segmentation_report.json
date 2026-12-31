@@ -1,0 +1,87 @@
+{
+  "engine": "ADIS Seller Segmentation Engine",
+  "version": "1.0",
+  "task": "Behavioral segmentation of sellers",
+  "data": {
+    "rows_used": 112650,
+    "eligible_sellers": 3095,
+    "unique_sellers": 3095,
+    "business_start": "2016-08-10 10:34:01",
+    "business_end": "2020-09-04 22:35:08"
+  },
+  "methodology": {
+    "algorithm": "KMeans",
+    "random_state": 42,
+    "n_init": 50,
+    "scaling": "StandardScaler",
+    "skew_handling": "log1p",
+    "leakage_control": true,
+    "future_prediction_outputs_used": false,
+    "anomaly_labels_used": false,
+    "prediction_outputs_used": false,
+    "segmentation_features": [
+      "transaction_value",
+      "order_count",
+      "average_item_value",
+      "items_per_order",
+      "freight_to_value_ratio",
+      "active_months",
+      "average_monthly_value",
+      "monthly_value_cv",
+      "seller_age_months"
+    ]
+  },
+  "cluster_selection": {
+    "tested_k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "selected_k": 2,
+    "selection_rule": "Highest silhouette score among solutions with at least 5% smallest-cluster share."
+  },
+  "validation": {
+    "silhouette_score": 0.30075988350937416,
+    "davies_bouldin_score": 1.2835953181594602,
+    "calinski_harabasz_score": 1482.0197981844688
+  },
+  "segments": {
+    "count": 2,
+    "profiles": [
+      {
+        "segment_id": 1,
+        "segment_label": "Lower-Activity Sellers",
+        "seller_count": 1509,
+        "seller_share_percent": 48.7561,
+        "transaction_value_total": 13071390.91,
+        "transaction_value_share_percent": 96.1723,
+        "transaction_value": 8662.2869,
+        "order_count": 62.7276,
+        "active_months": 11.4891,
+        "monthly_value_cv": 0.8021
+      },
+      {
+        "segment_id": 0,
+        "segment_label": "Lower-Activity Sellers",
+        "seller_count": 1586,
+        "seller_share_percent": 51.2439,
+        "transaction_value_total": 520252.79,
+        "transaction_value_share_percent": 3.8277,
+        "transaction_value": 328.0282,
+        "order_count": 3.3758,
+        "active_months": 2.4124,
+        "monthly_value_cv": 0.277
+      }
+    ]
+  },
+  "outputs": {
+    "seller_segments": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation\\seller_segments.csv",
+    "segment_profiles": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation\\segment_profiles.csv",
+    "cluster_evaluation": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation\\segmentation_summary.csv",
+    "report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation\\segmentation_report.json"
+  }
+}

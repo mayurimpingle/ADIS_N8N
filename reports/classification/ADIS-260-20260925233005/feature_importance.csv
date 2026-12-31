@@ -1,0 +1,31 @@
+feature,importance
+num__shipping_cost,0.08774855289275969
+num__delivery_days,0.08540575168422643
+num__net_value,0.0850343213677919
+num__discount_pct,0.08493931953222074
+num__unit_price,0.083699095126119
+num__gross_value,0.08274608128017058
+num__discount_amount,0.08148941856588529
+num__customer_satisfaction,0.06031248255498864
+num__units,0.043283554652569896
+num__support_tickets,0.03707707833577747
+cat__product_Basic,0.015519348897385342
+cat__payment_method_Wallet,0.014810972907536184
+cat__channel_Online,0.014747648028430512
+cat__product_Standard,0.014490366607837958
+cat__customer_segment_Consumer,0.014436408876530471
+cat__payment_method_Net Banking,0.014409987988471587
+cat__channel_Retail,0.014077246819876101
+cat__payment_method_UPI,0.013735838182439139
+cat__product_Premium,0.013726070808638701
+cat__region_West,0.013681886621688984
+cat__region_South,0.01343617859552765
+cat__region_North,0.01311839345623551
+cat__region_Central,0.012961763894108611
+cat__payment_method_Card,0.012792343622601555
+cat__region_East,0.012592911907403062
+cat__product_Enterprise Suite,0.012551495768385434
+cat__channel_Mobile App,0.012023763039033828
+cat__customer_segment_Enterprise,0.011894421954050794
+cat__customer_segment_SMB,0.011674887586738576
+cat__channel_Partner,0.011582408444570404

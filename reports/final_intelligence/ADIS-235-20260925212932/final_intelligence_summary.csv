@@ -1,0 +1,2 @@
+run_id,route,analysis_family,finding_count,attention_or_investigate,prediction_temporal_signal_detected,governance_status
+ADIS-235-20260925212932,CLASSIFICATION,supervised_classification_candidate,5,0,False,STANDARD_REVIEW

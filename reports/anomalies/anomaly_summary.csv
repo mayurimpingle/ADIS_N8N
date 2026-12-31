@@ -1,0 +1,7 @@
+variable,method,threshold,extreme_threshold,flagged_records,extreme_records,flag_rate_percentage
+price,Robust Z-score,4.0,6.0,6526,3780,5.7932
+freight_value,Robust Z-score,4.0,6.0,8753,4891,7.7701
+freight_percentage,Robust Z-score,4.0,6.0,617,4,0.5477
+total_item_value,Robust Z-score,4.0,6.0,6333,3770,5.6218
+freight_to_price_ratio,Robust Z-score,4.0,6.0,4928,2166,4.3746
+OVERALL,Evidence Aggregation,2.0,,5423,4207,4.814

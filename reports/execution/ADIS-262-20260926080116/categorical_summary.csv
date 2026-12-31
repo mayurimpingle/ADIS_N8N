@@ -1,0 +1,10 @@
+column,unique,missing,top_value,top_count,top_share
+transaction_id,750,0,TXN100000,1,0.0013333333333333333
+customer_id,271,0,CUST1098,9,0.012
+transaction_date,750,0,2024-01-01 00:00:00.000000000,1,0.0013333333333333333
+region,5,0,North,169,0.22533333333333333
+channel,4,0,Online,272,0.3626666666666667
+customer_segment,3,0,Consumer,438,0.584
+product,4,0,Basic,234,0.312
+payment_method,4,15,Net Banking,188,0.25578231292517006
+status,3,0,Completed,441,0.588

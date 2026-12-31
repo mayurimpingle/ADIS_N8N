@@ -1,0 +1,10 @@
+{
+  "run_id": "ADIS-212-20260925195052",
+  "status": "SUCCESS",
+  "route_name": "CLASSIFICATION",
+  "module_count": 7,
+  "passed_modules": 7,
+  "failed_modules": 0,
+  "report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-212-20260925195052\\adaptive_analysis_report.json",
+  "output_directory": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-212-20260925195052"
+}

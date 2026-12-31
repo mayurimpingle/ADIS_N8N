@@ -1,0 +1,5 @@
+﻿action,column,details,rows_affected
+Duplicate Check,ALL,No duplicate rows found,0
+Convert Date Column,shipping_limit_date,str -> datetime; 0 invalid values,0
+Outlier Preservation,NUMERIC COLUMNS,Statistical outliers preserved for later investigation,0
+Cleaning Summary,DATASET,"Rows: 112,650 -> 112,650; Columns: 7 -> 7",0

@@ -1,0 +1,58 @@
+{
+  "ingestion_version": "V2.0",
+  "run_id": "ADIS-261-20260926080034",
+  "status": "SUCCESS",
+  "ingested_at": "2026-09-26T08:00:41.338873+00:00",
+  "input": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\raw\\incoming\\ADIS-261-20260926080034_ADIS_test_dataset.csv",
+    "file_name": "ADIS-261-20260926080034_ADIS_test_dataset.csv",
+    "extension": ".csv",
+    "size_bytes": 107807
+  },
+  "output": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\ingested_dataset.csv",
+    "file_name": "ingested_dataset.csv"
+  },
+  "dataset": {
+    "rows": 750,
+    "columns": 19,
+    "column_names": [
+      "transaction_id",
+      "customer_id",
+      "transaction_date",
+      "region",
+      "channel",
+      "customer_segment",
+      "product",
+      "payment_method",
+      "status",
+      "units",
+      "unit_price",
+      "discount_pct",
+      "shipping_cost",
+      "customer_satisfaction",
+      "delivery_days",
+      "support_tickets",
+      "gross_value",
+      "discount_amount",
+      "net_value"
+    ],
+    "missing_cells": 51,
+    "duplicate_rows": 0,
+    "numeric_columns": [
+      "units",
+      "unit_price",
+      "discount_pct",
+      "shipping_cost",
+      "customer_satisfaction",
+      "delivery_days",
+      "support_tickets",
+      "gross_value",
+      "discount_amount",
+      "net_value"
+    ],
+    "datetime_candidate_columns": [
+      "transaction_date"
+    ]
+  }
+}

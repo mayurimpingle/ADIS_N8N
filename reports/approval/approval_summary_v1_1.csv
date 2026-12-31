@@ -1,0 +1,15 @@
+metric,value
+workflow_version,V1.1
+total_cases,3095
+high_risk_cases,476
+elevated_risk_cases,369
+watch_cases,480
+stable_cases,675
+unknown_risk_cases,1095
+pending_approval,476
+pending_review,849
+monitoring_review,1770
+human_decisions_recorded,0
+validation_checks,12
+validation_total,12
+validation_verdict,PRODUCTION_READY

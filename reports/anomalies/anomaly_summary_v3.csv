@@ -1,0 +1,8 @@
+signal_family,variable,method,flagged_records,extreme_records,flag_rate_percentage
+VALUE,price,Robust Z-score,6526,3780.0,5.7932
+VALUE,total_item_value,Robust Z-score,6333,3770.0,5.6218
+FREIGHT,freight_value,Robust Z-score,8753,4891.0,7.7701
+FREIGHT,freight_percentage,Robust Z-score,617,4.0,0.5477
+FREIGHT,freight_to_price_ratio,Robust Z-score,4928,2166.0,4.3746
+MULTIVARIATE,Isolation Forest,Isolation Forest,1127,,1.0004
+OVERALL,Confirmed anomalies,Independent evidence,3179,1315.0,2.822

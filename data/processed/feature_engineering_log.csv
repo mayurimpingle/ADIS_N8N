@@ -1,0 +1,19 @@
+﻿feature,source_column,logic,rows_affected
+shipping_limit_year,shipping_limit_date,Extract year,112650
+shipping_limit_month,shipping_limit_date,Extract month number,112650
+shipping_limit_month_name,shipping_limit_date,Extract month name,112650
+shipping_limit_quarter,shipping_limit_date,Extract quarter,112650
+shipping_limit_day,shipping_limit_date,Extract day of month,112650
+shipping_limit_day_of_week,shipping_limit_date,"Extract day of week (Monday=1, Sunday=7)",112650
+shipping_limit_day_name,shipping_limit_date,Extract day name,112650
+shipping_limit_is_weekend,shipping_limit_date,Saturday/Sunday = True,112650
+shipping_limit_week_of_year,shipping_limit_date,Extract ISO week number,112650
+shipping_limit_hour,shipping_limit_date,Extract hour,112650
+total_item_value,price + freight_value,Product price plus freight,112650
+freight_to_price_ratio,freight_value / price,Freight cost relative to product price,112650
+freight_percentage,freight_value / total_item_value,Freight as percentage of total value,112650
+price_segment,price,Quartile-based price segmentation,112650
+freight_segment,freight_value,Quartile-based freight segmentation,112650
+items_per_order,order_id + order_item_id,Number of items in each order,112650
+seller_order_count,seller_id + order_id,Number of order items associated with seller,112650
+high_value_flag,total_item_value,True when transaction is at or above 90th percentile,11265

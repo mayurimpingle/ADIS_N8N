@@ -1,0 +1,8 @@
+recommended_action,recommended_owner,decision_priority,seller_count,avg_priority_score,max_priority_score,strong_evidence_count,human_approval_count
+PRIORITY_SELLER_REVIEW,Seller Management,P1_CRITICAL,476,86.61764705882354,100.0,0,476
+TARGETED_PERFORMANCE_REVIEW,Seller Management,P2_HIGH,321,56.16822429906542,60.0,0,321
+MONITOR_SELLER,Seller Management,P2_HIGH,48,52.708333333333336,55.0,0,48
+EARLY_WARNING_MONITORING,Operations,P3_MEDIUM,50,30.0,30.0,0,0
+ROUTINE_MONITORING,Operations,P3_MEDIUM,430,25.5,30.0,0,0
+DATA_REVIEW_REQUIRED,Data / Analytics,P4_LOW,1095,0.0,0.0,0,0
+MAINTAIN_MONITORING,Operations,P4_LOW,675,0.0,0.0,0,0

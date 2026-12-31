@@ -1,0 +1,39 @@
+{
+  "ingestion_version": "V2.0",
+  "run_id": "ADIS-MANUAL",
+  "status": "SUCCESS",
+  "ingested_at": "2026-09-23T21:37:47.354555+00:00",
+  "input": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\sample\\SQL Dataset - Neww.xlsx - Order Items.csv",
+    "file_name": "SQL Dataset - Neww.xlsx - Order Items.csv",
+    "extension": ".csv",
+    "size_bytes": 14696185
+  },
+  "output": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\ingested_dataset.csv",
+    "file_name": "ingested_dataset.csv"
+  },
+  "dataset": {
+    "rows": 112650,
+    "columns": 7,
+    "column_names": [
+      "order_id",
+      "order_item_id",
+      "product_id",
+      "seller_id",
+      "shipping_limit_date",
+      "price",
+      "freight_value"
+    ],
+    "missing_cells": 0,
+    "duplicate_rows": 0,
+    "numeric_columns": [
+      "order_item_id",
+      "price",
+      "freight_value"
+    ],
+    "datetime_candidate_columns": [
+      "shipping_limit_date"
+    ]
+  }
+}

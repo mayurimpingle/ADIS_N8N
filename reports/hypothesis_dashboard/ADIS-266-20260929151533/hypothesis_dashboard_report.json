@@ -1,0 +1,6078 @@
+{
+  "dashboard_version": "V1.0",
+  "run_id": "ADIS-266-20260929151533",
+  "rows": 750,
+  "columns": 19,
+  "supported_hypotheses": 0,
+  "hypotheses_generated": 12,
+  "practical_support_rate": 0.0,
+  "kpis": {
+    "dataset_rows": 750,
+    "dataset_columns": 19,
+    "hypotheses_generated": 12,
+    "supported_hypotheses": 0,
+    "average_effect_size": null,
+    "max_effect_size": null
+  },
+  "slicers": [
+    {
+      "field": "customer_segment",
+      "options": [
+        "Consumer",
+        "Enterprise",
+        "SMB"
+      ]
+    },
+    {
+      "field": "status",
+      "options": [
+        "Cancelled",
+        "Completed",
+        "Returned"
+      ]
+    },
+    {
+      "field": "channel",
+      "options": [
+        "Mobile App",
+        "Online",
+        "Partner",
+        "Retail"
+      ]
+    },
+    {
+      "field": "payment_method",
+      "options": [
+        "Card",
+        "Net Banking",
+        "UPI",
+        "Wallet"
+      ]
+    },
+    {
+      "field": "product",
+      "options": [
+        "Basic",
+        "Enterprise Suite",
+        "Premium",
+        "Standard"
+      ]
+    },
+    {
+      "field": "region",
+      "options": [
+        "Central",
+        "East",
+        "North",
+        "South",
+        "West"
+      ]
+    }
+  ],
+  "supported_findings": [],
+  "charts": [],
+  "filter_rows": [
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": null,
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "West",
+      "channel": "Online",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "SMB",
+      "region": "West",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "North",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Enterprise",
+      "region": "North",
+      "channel": "Retail",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Enterprise",
+      "region": "Central",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Premium",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "East",
+      "channel": "Retail",
+      "product": "Premium",
+      "status": "Returned"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Online",
+      "product": "Premium",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "Central",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Retail",
+      "product": "Standard",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "Enterprise",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Standard",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "Net Banking",
+      "customer_segment": "Consumer",
+      "region": "West",
+      "channel": "Online",
+      "product": "Enterprise Suite",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "Consumer",
+      "region": "North",
+      "channel": "Partner",
+      "product": "Basic",
+      "status": "Cancelled"
+    },
+    {
+      "payment_method": "UPI",
+      "customer_segment": "SMB",
+      "region": "Central",
+      "channel": "Online",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Card",
+      "customer_segment": "SMB",
+      "region": "East",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    },
+    {
+      "payment_method": "Wallet",
+      "customer_segment": "Consumer",
+      "region": "South",
+      "channel": "Mobile App",
+      "product": "Basic",
+      "status": "Completed"
+    }
+  ],
+  "filter_rows_sampled": false,
+  "filter_row_count": 750
+}

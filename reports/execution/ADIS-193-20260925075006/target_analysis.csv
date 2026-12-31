@@ -1,0 +1,6 @@
+target,role,score,unique_count,missing_count,missing_rate,cardinality_share,target_type
+risk_category,categorical,0.95,3,51,0.12469437652811736,0.007334963325183374,categorical
+jumping_red_light_number_of_accidents,categorical_numeric,0.65,19,359,0.8777506112469438,0.04645476772616137,numeric
+use_of_mobile_phone_number_of_accidents,categorical_numeric,0.65,18,359,0.8777506112469438,0.044009779951100246,numeric
+accident_change_2016_to_2018,numeric,0.6,37,154,0.3765281173594132,0.09046454767726161,numeric
+accident_change_percent,numeric,0.6,110,170,0.4156479217603912,0.26894865525672373,numeric

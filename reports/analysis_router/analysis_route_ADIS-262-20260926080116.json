@@ -1,0 +1,107 @@
+{
+  "router_version": "V1.0",
+  "status": "ROUTED",
+  "routed_at": "2026-09-26T08:01:21.401899+00:00",
+  "run_id": "ADIS-262-20260926080116",
+  "input": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\ingested_dataset.csv",
+    "file_name": "ingested_dataset.csv",
+    "extension": ".csv",
+    "size_bytes": 108558
+  },
+  "dataset": {
+    "rows": 750,
+    "columns": 19,
+    "numeric_columns": 10,
+    "categorical_columns": 9,
+    "datetime_columns": [
+      "transaction_date"
+    ],
+    "identifier_columns": 1
+  },
+  "route": {
+    "route_name": "CLASSIFICATION",
+    "analysis_family": "supervised_classification_candidate",
+    "reason": "A target-like categorical/boolean column was detected.",
+    "recommended_engines": [
+      "profiling",
+      "quality",
+      "cleaning",
+      "features",
+      "eda",
+      "kpi",
+      "hypothesis",
+      "anomaly",
+      "root_cause",
+      "critic",
+      "segmentation",
+      "decision",
+      "explanation"
+    ],
+    "target_candidates": [
+      {
+        "column": "status",
+        "score": 0.95,
+        "role": "categorical",
+        "unique_count": 3,
+        "missing_rate": 0.0,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "channel",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 4,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "customer_satisfaction",
+        "score": 0.5,
+        "role": "categorical_numeric",
+        "unique_count": 10,
+        "missing_rate": 0.024,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "customer_segment",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 3,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "payment_method",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 4,
+        "missing_rate": 0.02,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      }
+    ],
+    "temporal_available": true
+  },
+  "governance": {
+    "llm_may_explain": true,
+    "llm_may_calculate": false,
+    "execution_requires_engine": true,
+    "prediction_requires_temporal_signal": true
+  }
+}

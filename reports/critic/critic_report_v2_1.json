@@ -1,0 +1,240 @@
+{
+  "engine": "ADIS AI Critic / Self-Challenge Engine",
+  "version": "2.1",
+  "generated_at": "2026-09-24T01:58:54.644032",
+  "purpose": "Challenge analytical findings before they are accepted as final intelligence.",
+  "design_principles": {
+    "statistical_significance_is_not_practical_significance": true,
+    "association_is_not_causation": true,
+    "multiple_testing_requires_correction": true,
+    "anomaly_is_not_automatically_error_or_fraud": true,
+    "root_cause_requires_independent_evidence": true
+  },
+  "hypothesis_critique": [
+    {
+      "id": "H1",
+      "title": "Freight burden varies across price segments",
+      "test": "Kruskal-Wallis test",
+      "statistic": 68790.65851627517,
+      "p_value": 1e-300,
+      "q_value": 0.0,
+      "effect_size": 0.6106533611160199,
+      "effect_class": "LARGE",
+      "effect_interpretation_reported": "Large group effect",
+      "fdr_supported": true,
+      "statistical_support": "FDR_SUPPORTED",
+      "causal_language_risk": false,
+      "derived_variable_risk": true,
+      "verdict": "TRUST",
+      "strengths": [
+        "The finding survives Benjamini-Hochberg FDR correction.",
+        "Effect size indicates a substantial relationship or group effect.",
+        "Large sample size provides strong statistical power."
+      ],
+      "weaknesses": [],
+      "recommended_challenges": [
+        "Check whether the hypothesis variables are mathematically related or derived from each other."
+      ]
+    },
+    {
+      "id": "H2",
+      "title": "High-value transactions have a different freight burden",
+      "test": "Mann-Whitney U test",
+      "statistic": 145252721.0,
+      "p_value": 1e-300,
+      "q_value": 0.0,
+      "effect_size": -0.74563967522954,
+      "effect_class": "LARGE",
+      "effect_interpretation_reported": "Large difference",
+      "fdr_supported": true,
+      "statistical_support": "FDR_SUPPORTED",
+      "causal_language_risk": false,
+      "derived_variable_risk": false,
+      "verdict": "TRUST",
+      "strengths": [
+        "The finding survives Benjamini-Hochberg FDR correction.",
+        "Effect size indicates a substantial relationship or group effect.",
+        "Large sample size provides strong statistical power."
+      ],
+      "weaknesses": [],
+      "recommended_challenges": []
+    },
+    {
+      "id": "H3",
+      "title": "Freight cost varies by day type",
+      "test": "Mann-Whitney U test",
+      "statistic": 653709221.5,
+      "p_value": 0.7520745186246831,
+      "q_value": 0.7520745186246831,
+      "effect_size": -0.0016915119038506399,
+      "effect_class": "NEGLIGIBLE",
+      "effect_interpretation_reported": "Negligible difference",
+      "fdr_supported": false,
+      "statistical_support": "NOT_FDR_SUPPORTED",
+      "causal_language_risk": false,
+      "derived_variable_risk": false,
+      "verdict": "REVIEW",
+      "strengths": [
+        "Large sample size provides strong statistical power."
+      ],
+      "weaknesses": [
+        "The finding does not survive FDR correction.",
+        "Effect size is negligible."
+      ],
+      "recommended_challenges": [
+        "Do not treat this finding as statistically supported without additional evidence.",
+        "Separate statistical significance from practical importance."
+      ]
+    },
+    {
+      "id": "H4",
+      "title": "Seller activity is associated with transaction value",
+      "test": "Spearman rank correlation",
+      "statistic": 0.8711682161963052,
+      "p_value": 1e-300,
+      "q_value": 0.0,
+      "effect_size": 0.8711682161963052,
+      "effect_class": "VERY_LARGE",
+      "effect_interpretation_reported": "Very strong association",
+      "fdr_supported": true,
+      "statistical_support": "FDR_SUPPORTED",
+      "causal_language_risk": false,
+      "derived_variable_risk": false,
+      "verdict": "TRUST",
+      "strengths": [
+        "The finding survives Benjamini-Hochberg FDR correction.",
+        "Effect size indicates a substantial relationship or group effect.",
+        "Large sample size provides strong statistical power."
+      ],
+      "weaknesses": [],
+      "recommended_challenges": []
+    },
+    {
+      "id": "H5",
+      "title": "Higher-priced products have different freight costs",
+      "test": "Spearman rank correlation",
+      "statistic": 0.434190324041091,
+      "p_value": 1e-300,
+      "q_value": 0.0,
+      "effect_size": 0.434190324041091,
+      "effect_class": "MODERATE",
+      "effect_interpretation_reported": "Moderate association",
+      "fdr_supported": true,
+      "statistical_support": "FDR_SUPPORTED",
+      "causal_language_risk": false,
+      "derived_variable_risk": false,
+      "verdict": "TRUST",
+      "strengths": [
+        "The finding survives Benjamini-Hochberg FDR correction.",
+        "Effect size indicates a moderate relationship or group effect.",
+        "Large sample size provides strong statistical power."
+      ],
+      "weaknesses": [],
+      "recommended_challenges": []
+    },
+    {
+      "id": "H6",
+      "title": "Transaction value varies by month",
+      "test": "Kruskal-Wallis test",
+      "statistic": 32.42819288582974,
+      "p_value": 0.0006509042562411388,
+      "q_value": 0.0007810851074893665,
+      "effect_size": 0.00019023946524112411,
+      "effect_class": "NEGLIGIBLE",
+      "effect_interpretation_reported": "Very small group effect",
+      "fdr_supported": true,
+      "statistical_support": "FDR_SUPPORTED",
+      "causal_language_risk": false,
+      "derived_variable_risk": false,
+      "verdict": "REVIEW",
+      "strengths": [
+        "The finding survives Benjamini-Hochberg FDR correction.",
+        "Large sample size provides strong statistical power."
+      ],
+      "weaknesses": [
+        "Effect size is negligible."
+      ],
+      "recommended_challenges": [
+        "Separate statistical significance from practical importance."
+      ]
+    }
+  ],
+  "anomaly_critique": {
+    "component": "Anomaly Detection V3",
+    "verdict": "TRUST",
+    "total_records": 112650.0,
+    "confirmed_anomalies": 3179.0,
+    "anomaly_rate": null,
+    "independent_signal_families": 4,
+    "strengths": [
+      "Confirmed anomaly rate can be independently calculated as 2.82%.",
+      "Multiple independent signal families contribute evidence.",
+      "Confirmed anomalies require evidence from at least two independent signal families."
+    ],
+    "weaknesses": [
+      "An anomaly indicates unusual behavior; it does not establish fraud, error, or intentional misconduct."
+    ],
+    "recommended_challenges": [
+      "Investigate whether confirmed anomalies correspond to real operational events or legitimate edge cases."
+    ]
+  },
+  "root_cause_critique": {
+    "component": "Root Cause V2",
+    "verdict": "TRUST_WITH_LIMITATIONS",
+    "meaningful_factor_count": 1,
+    "validated_meaningful_factor_count": 1,
+    "fdr_supported_count": 5,
+    "leakage_control_verified": true,
+    "validated_factors": [
+      {
+        "feature": "seller_order_count",
+        "effect_size": -0.41744705871376186,
+        "effect_class": "MODERATE",
+        "q_value": 0.0,
+        "fdr_supported": true
+      }
+    ],
+    "strengths": [
+      "1 meaningful independent factor(s) are explicitly reported with FDR support and non-negligible effect size.",
+      "Leakage control explicitly documents all anomaly-detection variables excluded from root-cause analysis.",
+      "Benjamini-Hochberg FDR correction supports 5 tested factor(s).",
+      "seller_order_count has a moderate observed association with anomaly status.",
+      "seller_order_count is explicitly framed as association, not causation.",
+      "Seller-level concentration analysis provides additional investigation context.",
+      "259 eligible sellers exceed twice the global anomaly rate.",
+      "Time-level concentration analysis provides additional investigation context."
+    ],
+    "weaknesses": [
+      "Independent-factor analysis identifies association, not proven causation."
+    ],
+    "recommended_challenges": [
+      "Investigate the mechanism linking the independent factor to anomaly occurrence before making causal claims.",
+      "177 of 1381 eligible sellers exceed the 10% anomaly-rate threshold; investigate whether these concentrations reflect legitimate business patterns or operational/data-quality issues.",
+      "The highest eligible monthly anomaly rate occurs in 2016-10 (3.83%); investigate whether this reflects a real operational period effect."
+    ]
+  },
+  "cross_finding_challenge": {
+    "strengths": [
+      "5 hypotheses have FDR-supported evidence.",
+      "Anomaly detection provides a structured evidence base for downstream root-cause analysis."
+    ],
+    "challenges": [
+      "1 FDR-supported findings have negligible effect sizes and should not be treated as major practical drivers.",
+      "No statistical association in the current pipeline should automatically be interpreted as a causal relationship.",
+      "Multiple hypotheses and factors require correction and careful interpretation of practical significance."
+    ],
+    "potential_contradictions": [
+      {
+        "finding": "Transaction value varies by month",
+        "issue": "Statistically supported but practically negligible."
+      }
+    ]
+  },
+  "overall_verdict": {
+    "overall_verdict": "TRUST_WITH_LIMITATIONS",
+    "trusted_hypotheses": 4,
+    "review_hypotheses": 2,
+    "meaningful_fdr_supported_hypotheses": 4,
+    "interpretation": "Evidence can be used for analytical intelligence, but findings should retain their stated statistical and causal limitations."
+  }
+}

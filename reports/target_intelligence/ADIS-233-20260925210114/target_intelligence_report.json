@@ -1,0 +1,130 @@
+{
+  "engine": "ADIS Target Intelligence V1.0",
+  "run_id": "ADIS-233-20260925210114",
+  "problem_type": "CLASSIFICATION",
+  "rows": 409,
+  "columns": 100,
+  "candidate_count": 10,
+  "selected_target": "risk_category",
+  "selection_reason": "Highest-scoring eligible target under explicit target-selection rules.",
+  "human_review_recommended": false,
+  "candidates": [
+    {
+      "column": "risk_category",
+      "score": 67.5306,
+      "eligible": true,
+      "reasons": "compact class structure; 3 classes; target-semantic name",
+      "non_null": 358,
+      "missing_rate": 0.12469437652811732,
+      "unique_count": 3,
+      "unique_ratio": 0.008379888268156424,
+      "dtype": "str"
+    },
+    {
+      "column": "jumping_red_light_number_of_accidents",
+      "score": 5.0,
+      "eligible": true,
+      "reasons": "19 classes; identifier semantic hint",
+      "non_null": 50,
+      "missing_rate": 0.8777506112469438,
+      "unique_count": 19,
+      "unique_ratio": 0.38,
+      "dtype": "float64"
+    },
+    {
+      "column": "use_of_mobile_phone_number_of_accidents",
+      "score": 5.0,
+      "eligible": true,
+      "reasons": "18 classes; identifier semantic hint",
+      "non_null": 50,
+      "missing_rate": 0.8777506112469438,
+      "unique_count": 18,
+      "unique_ratio": 0.36,
+      "dtype": "float64"
+    },
+    {
+      "column": "accident_change_2016_to_2018",
+      "score": -15.0,
+      "eligible": false,
+      "reasons": "37 classes; numeric high-cardinality target",
+      "non_null": 255,
+      "missing_rate": 0.37652811735941316,
+      "unique_count": 37,
+      "unique_ratio": 0.1450980392156863,
+      "dtype": "float64"
+    },
+    {
+      "column": "accidents_2016",
+      "score": -15.0,
+      "eligible": false,
+      "reasons": "42 classes; numeric high-cardinality target",
+      "non_null": 273,
+      "missing_rate": 0.33251833740831294,
+      "unique_count": 42,
+      "unique_ratio": 0.15384615384615385,
+      "dtype": "float64"
+    },
+    {
+      "column": "accidents_2017",
+      "score": -15.0,
+      "eligible": false,
+      "reasons": "41 classes; numeric high-cardinality target",
+      "non_null": 266,
+      "missing_rate": 0.34963325183374083,
+      "unique_count": 41,
+      "unique_ratio": 0.15413533834586465,
+      "dtype": "float64"
+    },
+    {
+      "column": "accidents_2018",
+      "score": -15.0,
+      "eligible": false,
+      "reasons": "43 classes; numeric high-cardinality target",
+      "non_null": 255,
+      "missing_rate": 0.37652811735941316,
+      "unique_count": 43,
+      "unique_ratio": 0.16862745098039217,
+      "dtype": "float64"
+    },
+    {
+      "column": "total_accidents",
+      "score": -43.0,
+      "eligible": false,
+      "reasons": "82 distinct values; numeric high-cardinality target",
+      "non_null": 273,
+      "missing_rate": 0.33251833740831294,
+      "unique_count": 82,
+      "unique_ratio": 0.30036630036630035,
+      "dtype": "float64"
+    },
+    {
+      "column": "average_annual_accidents",
+      "score": -44.5,
+      "eligible": false,
+      "reasons": "88 distinct values; numeric high-cardinality target",
+      "non_null": 273,
+      "missing_rate": 0.33251833740831294,
+      "unique_count": 88,
+      "unique_ratio": 0.32234432234432236,
+      "dtype": "float64"
+    },
+    {
+      "column": "accident_change_percent",
+      "score": -50.0,
+      "eligible": false,
+      "reasons": "110 distinct values; numeric high-cardinality target",
+      "non_null": 239,
+      "missing_rate": 0.4156479217603912,
+      "unique_count": 110,
+      "unique_ratio": 0.4602510460251046,
+      "dtype": "float64"
+    }
+  ],
+  "governance": {
+    "llm_may_select_target": false,
+    "target_selection_authority": "ADIS Python target-intelligence engine",
+    "manual_target_override_supported": true,
+    "identifier_like_targets_rejected": true,
+    "constant_targets_rejected": true
+  }
+}

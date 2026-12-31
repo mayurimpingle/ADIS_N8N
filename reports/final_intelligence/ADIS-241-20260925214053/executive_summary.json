@@ -1,0 +1,20 @@
+{
+  "run_id": "ADIS-241-20260925214053",
+  "generated_at": "2026-09-25T21:41:17.238113+00:00",
+  "route": "CLASSIFICATION",
+  "analysis_family": "supervised_classification_candidate",
+  "dataset": {
+    "rows": null,
+    "columns": null,
+    "missing_cells": null,
+    "duplicate_rows": null
+  },
+  "analysis": {
+    "modules_executed": null,
+    "modules_passed": null,
+    "modules_failed": null,
+    "finding_count": 5,
+    "attention_or_investigate": 0
+  },
+  "headline": "ADIS completed adaptive analysis and generated grounded intelligence."
+}

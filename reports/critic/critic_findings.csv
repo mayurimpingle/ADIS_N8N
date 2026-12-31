@@ -1,0 +1,36 @@
+type,name,category,finding,verdict
+hypothesis,Freight burden differs across product price segments.,ISSUE,Finding does not survive FDR correction.,REVIEW
+hypothesis,Freight burden differs across product price segments.,STRENGTH,Raw statistical test is significant at the 5% level.,REVIEW
+hypothesis,Freight burden differs across product price segments.,STRENGTH,FDR-adjusted significance is below 0.05.,REVIEW
+hypothesis,Freight burden differs across product price segments.,STRENGTH,Effect size indicates a substantial relationship.,REVIEW
+hypothesis,Freight burden differs across product price segments.,STRENGTH,Large sample size provides substantial statistical power.,REVIEW
+hypothesis,Freight percentage differs between high-value and other transactions.,ISSUE,Finding does not survive FDR correction.,REVIEW
+hypothesis,Freight percentage differs between high-value and other transactions.,STRENGTH,Raw statistical test is significant at the 5% level.,REVIEW
+hypothesis,Freight percentage differs between high-value and other transactions.,STRENGTH,FDR-adjusted significance is below 0.05.,REVIEW
+hypothesis,Freight percentage differs between high-value and other transactions.,STRENGTH,Effect size indicates a substantial relationship.,REVIEW
+hypothesis,Freight percentage differs between high-value and other transactions.,STRENGTH,Large sample size provides substantial statistical power.,REVIEW
+hypothesis,Freight value differs between weekday and weekend observations.,ISSUE,Finding does not survive FDR correction.,REVIEW
+hypothesis,Freight value differs between weekday and weekend observations.,ISSUE,Raw statistical test is not significant at the 5% level.,REVIEW
+hypothesis,Freight value differs between weekday and weekend observations.,ISSUE,FDR-adjusted significance is not below 0.05.,REVIEW
+hypothesis,Freight value differs between weekday and weekend observations.,ISSUE,Effect size is very small; statistical significance may not translate into meaningful practical difference.,REVIEW
+hypothesis,Freight value differs between weekday and weekend observations.,STRENGTH,Large sample size provides substantial statistical power.,REVIEW
+hypothesis,Seller order volume is associated with seller transaction value.,ISSUE,Finding does not survive FDR correction.,REVIEW
+hypothesis,Seller order volume is associated with seller transaction value.,STRENGTH,Raw statistical test is significant at the 5% level.,REVIEW
+hypothesis,Seller order volume is associated with seller transaction value.,STRENGTH,FDR-adjusted significance is below 0.05.,REVIEW
+hypothesis,Seller order volume is associated with seller transaction value.,STRENGTH,Effect size indicates a substantial relationship.,REVIEW
+hypothesis,Seller order volume is associated with seller transaction value.,STRENGTH,Large sample size provides substantial statistical power.,REVIEW
+hypothesis,Product price is associated with freight value.,ISSUE,Finding does not survive FDR correction.,REVIEW
+hypothesis,Product price is associated with freight value.,STRENGTH,Raw statistical test is significant at the 5% level.,REVIEW
+hypothesis,Product price is associated with freight value.,STRENGTH,FDR-adjusted significance is below 0.05.,REVIEW
+hypothesis,Product price is associated with freight value.,STRENGTH,Effect size indicates a moderate practical relationship.,REVIEW
+hypothesis,Product price is associated with freight value.,STRENGTH,Large sample size provides substantial statistical power.,REVIEW
+hypothesis,Transaction value distributions differ across calendar months.,ISSUE,Finding does not survive FDR correction.,REVIEW
+hypothesis,Transaction value distributions differ across calendar months.,ISSUE,Effect size is very small; statistical significance may not translate into meaningful practical difference.,REVIEW
+hypothesis,Transaction value distributions differ across calendar months.,ISSUE,The reported effect interpretation indicates a very small group effect.,REVIEW
+hypothesis,Transaction value distributions differ across calendar months.,STRENGTH,Raw statistical test is significant at the 5% level.,REVIEW
+hypothesis,Transaction value distributions differ across calendar months.,STRENGTH,FDR-adjusted significance is below 0.05.,REVIEW
+hypothesis,Transaction value distributions differ across calendar months.,STRENGTH,Large sample size provides substantial statistical power.,REVIEW
+anomaly,Anomaly Detection V3,ISSUE,Limited independent signal-family evidence is available.,REVIEW
+anomaly,Anomaly Detection V3,ISSUE,"Anomaly status does not by itself establish fraud, error, or other business misconduct.",REVIEW
+root_cause,Root Cause V2,ISSUE,No meaningful independent factors were identified.,REVIEW
+root_cause,Root Cause V2,ISSUE,"The analysis identifies statistical associations, not proven causal mechanisms.",REVIEW

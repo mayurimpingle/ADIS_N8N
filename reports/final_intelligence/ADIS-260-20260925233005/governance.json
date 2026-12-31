@@ -1,0 +1,12 @@
+{
+  "governance_version": "V2.0",
+  "calculations_authority": "ADIS Python execution engine",
+  "llm_may_calculate": false,
+  "llm_may_explain": true,
+  "causal_claims_allowed": false,
+  "anomaly_flags_are_fraud_labels": false,
+  "prediction_requires_model_validation": true,
+  "prediction_temporal_signal_detected": true,
+  "dataset_adaptive": true,
+  "human_review_recommended": false
+}

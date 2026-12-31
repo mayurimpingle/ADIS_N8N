@@ -1,0 +1,88 @@
+{
+  "engine": "ADIS Decision Intelligence Engine",
+  "version": "V1.2",
+  "verdict": "PRODUCTION_READY",
+  "decision_population": 3095,
+  "upstream": {
+    "segmentation_rows": 3095,
+    "risk_rows": 2000,
+    "forecast_rows": 719,
+    "what_if_rows": 4879
+  },
+  "risk_distribution": {
+    "HIGH_RISK": 476,
+    "ELEVATED_RISK": 369,
+    "WATCH": 480,
+    "STABLE": 675,
+    "UNKNOWN": 1095
+  },
+  "evidence_distribution": {
+    "STRONG": 476,
+    "MODERATE": 369,
+    "LIMITED": 480,
+    "NONE": 1770
+  },
+  "action_distribution": {
+    "CRITICAL": 476,
+    "HIGH": 369,
+    "MEDIUM": 480,
+    "MONITOR": 1770
+  },
+  "governance_distribution": {
+    "HUMAN_APPROVAL": 845,
+    "HUMAN_REVIEW": 1770,
+    "MONITOR": 480
+  },
+  "coverage": {
+    "official_forecast_sellers": 719,
+    "what_if_sellers": 697
+  },
+  "methodology": {
+    "authoritative_risk_signals": [
+      "value_decline_signal",
+      "order_decline_signal",
+      "latest_month_decline_signal",
+      "forecast_decline_signal"
+    ],
+    "evidence_rule": "Count active Risk V1.3 deterioration signals.",
+    "strong_evidence": "3 or more active signals.",
+    "moderate_evidence": "2 active signals.",
+    "limited_evidence": "1 active signal.",
+    "priority_rule": "Risk score plus up to 20 evidence points, capped at 100.",
+    "high_risk_governance": "Human approval required.",
+    "elevated_risk_governance": "Human approval required.",
+    "unknown_risk_governance": "Human review required.",
+    "what_if_interpretation": "Scenario evidence only; not a forecast."
+  },
+  "validation": {
+    "passed": 17,
+    "total": 17,
+    "all_pass": true,
+    "checks": {
+      "segmentation_population_3095": true,
+      "risk_population_2000": true,
+      "official_forecast_population_719": true,
+      "what_if_rows_4879": true,
+      "decision_population_3095": true,
+      "unique_sellers": true,
+      "unique_decision_ids": true,
+      "risk_signals_boolean": true,
+      "evidence_count_valid": true,
+      "priority_score_valid": true,
+      "actions_present": true,
+      "confidence_present": true,
+      "governance_present": true,
+      "deterioration_evidence_detected": true,
+      "strong_evidence_detected": true,
+      "what_if_production_ready": true,
+      "risk_methodology_validated": true
+    }
+  },
+  "outputs": {
+    "seller_decisions": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\decision_intelligence\\seller_decisions_v1_2.csv",
+    "decision_summary": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\decision_intelligence\\decision_summary_v1_2.csv",
+    "action_summary": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\decision_intelligence\\action_summary_v1_2.csv",
+    "top_decisions": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\decision_intelligence\\top_decisions_v1_2.csv",
+    "report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\decision_intelligence\\decision_intelligence_report_v1_2.json"
+  }
+}

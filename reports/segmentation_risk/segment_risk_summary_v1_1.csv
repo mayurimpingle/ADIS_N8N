@@ -1,0 +1,16 @@
+metric,value
+segmented_sellers,3095
+risk_scored_sellers,1737
+unscored_sellers,1358
+seller_coverage_percent,56.12277867528272
+prediction_match_percent,82.1531375935521
+high_risk,436
+elevated_risk,501
+watch,499
+stable,301
+growth_signal_sellers,756
+mean_risk_score,41.19170984455958
+validation_passed,17
+validation_total,17
+validation_pass_rate_percent,100.0
+production_verdict,PRODUCTION_READY

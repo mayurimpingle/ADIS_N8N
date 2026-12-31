@@ -1,0 +1,98 @@
+{
+  "engine": "ADIS What-If Scenario Engine",
+  "version": "1.0",
+  "task": "Seller transaction-value sensitivity and behavioral risk scenario analysis",
+  "important_interpretation": "Scenarios are sensitivity analyses based on the existing ADIS forecast and risk framework. They are not causal predictions or guaranteed business outcomes.",
+  "inputs": {
+    "risk_file": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation_risk\\seller_risk_scores_v1_1.csv",
+    "prediction_report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\prediction\\prediction_report_v4.json",
+    "risk_scored_sellers": 1427
+  },
+  "methodology": {
+    "scenario_shocks_percent": [
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30
+    ],
+    "baseline_forecast": "Seller-level Prediction V4 forecast",
+    "risk_framework": "Existing V1.1 risk signals are preserved; only the forecast-based signal changes under scenarios.",
+    "risk_score": "4 deterioration signals x 25 points",
+    "forecast_risk_threshold_percent": -15,
+    "growth_forecast_threshold_percent": 15,
+    "causal_claim": false
+  },
+  "baseline": {
+    "seller_count": 1427,
+    "total_forecast_value": 457224.4529673157,
+    "high_risk_sellers": 415,
+    "high_plus_elevated_sellers": 849,
+    "risk_level_changes": 0,
+    "baseline_score_mismatch_rate_percent": 0.0,
+    "baseline_level_mismatch_rate_percent": 0.0
+  },
+  "scenario_examples": {
+    "downside_20_percent": [
+      {
+        "scenario_shock_percent": -20.0,
+        "sellers": 1427,
+        "baseline_total_forecast": 457224.4529673157,
+        "scenario_total_forecast": 365779.5623738526,
+        "forecast_value_change": -91444.89059346309,
+        "forecast_value_change_percent": -19.99999999999999,
+        "baseline_high_risk_sellers": 415,
+        "scenario_high_risk_sellers": 502,
+        "change_in_high_risk_sellers": 87,
+        "baseline_high_plus_elevated": 849,
+        "scenario_high_plus_elevated": 943,
+        "change_in_high_plus_elevated": 94,
+        "sellers_with_risk_level_change": 246,
+        "risk_level_change_percent": 17.23896285914506,
+        "growth_signal_sellers": 239
+      }
+    ],
+    "upside_20_percent": [
+      {
+        "scenario_shock_percent": 20.0,
+        "sellers": 1427,
+        "baseline_total_forecast": 457224.4529673157,
+        "scenario_total_forecast": 548669.3435607788,
+        "forecast_value_change": 91444.89059346309,
+        "forecast_value_change_percent": 19.99999999999999,
+        "baseline_high_risk_sellers": 415,
+        "scenario_high_risk_sellers": 347,
+        "change_in_high_risk_sellers": -68,
+        "baseline_high_plus_elevated": 849,
+        "scenario_high_plus_elevated": 803,
+        "change_in_high_plus_elevated": -46,
+        "sellers_with_risk_level_change": 172,
+        "risk_level_change_percent": 12.053258584442887,
+        "growth_signal_sellers": 738
+      }
+    ]
+  },
+  "validation": {
+    "checks": {
+      "risk_input_loaded": true,
+      "scenario_count_valid": true,
+      "baseline_zero_shock_reproduced": "True",
+      "no_negative_scenario_values": "True",
+      "scenario_value_monotonic": true,
+      "seller_counts_constant": true,
+      "segment_counts_reconcile": true,
+      "risk_scores_valid": "True",
+      "risk_levels_valid": "True",
+      "scenario_percentage_changes_match": "True",
+      "no_missing_scenario_seller_ids": "True",
+      "historical_risk_signals_unchanged": true,
+      "scenario_is_sensitivity_not_causal": true
+    },
+    "passed": "13",
+    "total": 13,
+    "pass_rate_percent": 100.0
+  },
+  "verdict": "PRODUCTION_READY"
+}

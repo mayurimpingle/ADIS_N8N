@@ -1,0 +1,45 @@
+check,status,detail
+evaluation_predictions_file_exists,PASS,C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\prediction\seller_predictions_v4.csv
+final_forecast_file_exists,PASS,C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\prediction\seller_final_forecast_v4.csv
+prediction_report_file_exists,PASS,C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\prediction\prediction_report_v4.json
+evaluation_required_columns,PASS,[]
+final_forecast_required_columns,PASS,[]
+evaluation_dates_valid,PASS,
+final_forecast_dates_valid,PASS,
+calendar_month_target_alignment,FAIL,"misaligned rows=1,543"
+target_alignment_failure,FAIL,"1,543 rows do not follow feature month -> next calendar month."
+evaluation_no_missing_predictions,PASS,missing=0
+evaluation_no_negative_predictions,PASS,negative=0
+evaluation_no_missing_targets,PASS,missing=0
+unique_seller_target_month,PASS,duplicates=0
+six_rolling_origin_folds,PASS,folds=6
+fold_field_matches_target_month,PASS,
+evaluation_population_nonempty,PASS,"rows=5,610, sellers=1,787"
+baseline_values_available,PASS,missing baseline cells=0
+model_mae_reconciles,PASS,"CSV=418.803114, JSON=418.803114"
+best_baseline_reconciles,PASS,"CSV=466.259103, JSON=466.259103"
+mae_improvement_reconciles,PASS,"CSV=10.1780%, JSON=10.1780%"
+minimum_baseline_improvement,PASS,"improvement=10.18%, required=5.00%"
+final_one_row_per_seller,PASS,duplicates=0
+final_feature_month,PASS,"expected=2018-11-01, actual=[Timestamp('2018-11-01 00:00:00')]"
+final_forecast_month,PASS,"expected=2018-12-01, actual=[Timestamp('2018-12-01 00:00:00')]"
+final_calendar_month_alignment,PASS,
+final_no_missing_predictions,PASS,missing=0
+final_no_negative_predictions,PASS,negative=0
+final_seller_count_reconciles,PASS,"CSV=719, JSON=719"
+final_total_reconciles,PASS,"CSV=254695.26, JSON=254695.26"
+final_mean_reconciles,PASS,"CSV=354.24, JSON=354.24"
+final_median_reconciles,PASS,"CSV=249.83, JSON=249.83"
+json_feature_month_correct,PASS,
+json_forecast_month_correct,PASS,
+json_points_to_official_final_forecast,PASS,
+prediction_type_is_next_month_forecast,PASS,final_model_retrained_next_month_forecast
+final_population_nonempty,PASS,sellers=719
+final_predictions_finite,PASS,
+evaluation_predictions_finite,PASS,
+strict_temporal_target_after_feature,PASS,
+december_reserved_for_final_forecast,PASS,December evaluation rows=0
+evaluation_before_final_forecast,PASS,
+all_final_sellers_use_final_feature_month,PASS,"correct=719, total=719"
+model_beats_best_baseline,PASS,"model=418.80, baseline=466.26"
+production_improvement_threshold,PASS,10.18% >= 5.00%

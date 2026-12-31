@@ -1,0 +1,5460 @@
+{
+  "schema_intelligence_version": "V1.1",
+  "run_id": "ADIS-198-20260925090352",
+  "status": "SUCCESS",
+  "analyzed_at": "2026-09-25T09:03:56.549625+00:00",
+  "input": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\ingested_dataset.csv",
+    "file_name": "ingested_dataset.csv",
+    "extension": ".csv",
+    "size_bytes": 113027
+  },
+  "dataset": {
+    "rows": 409,
+    "columns": 100,
+    "column_names": [
+      "record_id",
+      "million_plus_cities",
+      "traffic_light_signal_total_number_of_accidents",
+      "traffic_light_signal_persons_killed",
+      "traffic_light_signal_persons_injured_greviously_injured",
+      "traffic_light_signal_persons_injured_minor_injury",
+      "traffic_light_signal_persons_injured_total_injured",
+      "police_controlled_total_number_of_accidents",
+      "police_controlled_persons_killed",
+      "police_controlled_persons_injured_greviously_injured",
+      "police_controlled_persons_injured_minor_injury",
+      "police_controlled_persons_injured_total_injured",
+      "stop_sign_total_number_of_accidents",
+      "stop_sign_persons_killed",
+      "stop_sign_persons_injured_greviously_injured",
+      "stop_sign_persons_injured_minor_injury",
+      "stop_sign_persons_injured_total_injured",
+      "flashing_signal_blinker_total_number_of_accidents",
+      "flashing_signal_blinker_persons_killed",
+      "flashing_signal_blinker_persons_injured_greviously_injured",
+      "flashing_signal_blinker_persons_injured_minor_injury",
+      "flashing_signal_blinker_persons_injured_total_injured",
+      "uncontrolled_total_number_of_accidents_number",
+      "uncontrolled_total_number_of_accidents_rank",
+      "uncontrolled_persons_killed_number",
+      "uncontrolled_persons_killed_rank",
+      "uncontrolled_persons_injured_greviously_injured",
+      "uncontrolled_persons_injured_minor_injury",
+      "uncontrolled_persons_injured_total_injured",
+      "others_total_number_of_accidents",
+      "others_persons_killed",
+      "others_persons_injured_greviously_injured",
+      "others_persons_injured_minor_injury",
+      "others_persons_injured_total_injured",
+      "grand_total_accidents",
+      "grand_total_fatalities",
+      "grand_total_injuries",
+      "dataset_type",
+      "geography_level",
+      "over_speeding_number_of_accidents_number",
+      "over_speeding_number_of_accidents_rank",
+      "over_speeding_persons_killed_number",
+      "over_speeding_persons_killed_rank",
+      "over_speeding_persons_injured_greviously_injured",
+      "over_speeding_persons_injured_minor_injury",
+      "over_speeding_persons_injured_total_injured",
+      "drunken_driving_consumption_of_alcohol_and_drug_number_of_accidents",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_killed",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_greviously_injured",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_minor_injury",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_total_injured",
+      "driving_on_wrong_side_number_of_accidents",
+      "driving_on_wrong_side_persons_killed",
+      "driving_on_wrong_side_persons_injured_greviously_injured",
+      "driving_on_wrong_side_persons_injured_minor_injury",
+      "driving_on_wrong_side_persons_injured_total_injured",
+      "jumping_red_light_number_of_accidents",
+      "jumping_red_light_persons_killed",
+      "jumping_red_light_persons_injured_greviously_injured",
+      "jumping_red_light_persons_injured_minor_injury",
+      "jumping_red_light_persons_injured_total_injured",
+      "use_of_mobile_phone_number_of_accidents",
+      "use_of_mobile_phone_persons_killed",
+      "use_of_mobile_phone_persons_injured_greviously_injured",
+      "use_of_mobile_phone_persons_injured_minor_injury",
+      "use_of_mobile_phone_persons_injured_total_injured",
+      "others_number_of_accidents",
+      "risk_category",
+      "states_uts",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+      "fatalities_2017_2019_total",
+      "fatalities_2017_2019_avg",
+      "fatalities_change_2017_to_2020",
+      "state",
+      "district",
+      "police_station",
+      "road_number",
+      "location",
+      "start_km",
+      "end_km",
+      "accidents_2016",
+      "accidents_2017",
+      "accidents_2018",
+      "total_accidents",
+      "fatalities_2016",
+      "fatalities_2017",
+      "fatalities_2018",
+      "total_fatalities",
+      "hotspot_length_km",
+      "average_annual_accidents",
+      "average_annual_fatalities",
+      "fatality_rate_percent",
+      "accident_change_2016_to_2018",
+      "accident_change_percent",
+      "country",
+      "data_source"
+    ]
+  },
+  "quality": {
+    "missing_cells": 29537,
+    "missing_rate_overall": 0.722176,
+    "duplicate_rows": 0,
+    "duplicate_rate": 0.0,
+    "all_null_columns": 0,
+    "constant_columns": 0
+  },
+  "role_summary": {
+    "numeric_columns": [
+      "traffic_light_signal_total_number_of_accidents",
+      "traffic_light_signal_persons_killed",
+      "traffic_light_signal_persons_injured_greviously_injured",
+      "traffic_light_signal_persons_injured_minor_injury",
+      "traffic_light_signal_persons_injured_total_injured",
+      "police_controlled_total_number_of_accidents",
+      "police_controlled_persons_killed",
+      "police_controlled_persons_injured_greviously_injured",
+      "police_controlled_persons_injured_minor_injury",
+      "police_controlled_persons_injured_total_injured",
+      "stop_sign_total_number_of_accidents",
+      "stop_sign_persons_killed",
+      "stop_sign_persons_injured_greviously_injured",
+      "stop_sign_persons_injured_minor_injury",
+      "stop_sign_persons_injured_total_injured",
+      "flashing_signal_blinker_total_number_of_accidents",
+      "flashing_signal_blinker_persons_killed",
+      "flashing_signal_blinker_persons_injured_greviously_injured",
+      "flashing_signal_blinker_persons_injured_minor_injury",
+      "flashing_signal_blinker_persons_injured_total_injured",
+      "uncontrolled_total_number_of_accidents_number",
+      "uncontrolled_total_number_of_accidents_rank",
+      "uncontrolled_persons_killed_number",
+      "uncontrolled_persons_killed_rank",
+      "uncontrolled_persons_injured_greviously_injured",
+      "uncontrolled_persons_injured_minor_injury",
+      "uncontrolled_persons_injured_total_injured",
+      "others_total_number_of_accidents",
+      "others_persons_killed",
+      "others_persons_injured_greviously_injured",
+      "others_persons_injured_minor_injury",
+      "others_persons_injured_total_injured",
+      "grand_total_accidents",
+      "grand_total_fatalities",
+      "grand_total_injuries",
+      "over_speeding_number_of_accidents_number",
+      "over_speeding_number_of_accidents_rank",
+      "over_speeding_persons_killed_number",
+      "over_speeding_persons_killed_rank",
+      "over_speeding_persons_injured_greviously_injured",
+      "over_speeding_persons_injured_minor_injury",
+      "over_speeding_persons_injured_total_injured",
+      "drunken_driving_consumption_of_alcohol_and_drug_number_of_accidents",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_killed",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_greviously_injured",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_minor_injury",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_total_injured",
+      "driving_on_wrong_side_number_of_accidents",
+      "driving_on_wrong_side_persons_killed",
+      "driving_on_wrong_side_persons_injured_greviously_injured",
+      "driving_on_wrong_side_persons_injured_minor_injury",
+      "driving_on_wrong_side_persons_injured_total_injured",
+      "jumping_red_light_number_of_accidents",
+      "jumping_red_light_persons_killed",
+      "jumping_red_light_persons_injured_greviously_injured",
+      "jumping_red_light_persons_injured_minor_injury",
+      "jumping_red_light_persons_injured_total_injured",
+      "use_of_mobile_phone_number_of_accidents",
+      "use_of_mobile_phone_persons_killed",
+      "use_of_mobile_phone_persons_injured_greviously_injured",
+      "use_of_mobile_phone_persons_injured_minor_injury",
+      "use_of_mobile_phone_persons_injured_total_injured",
+      "others_number_of_accidents",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+      "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+      "fatalities_2017_2019_total",
+      "fatalities_2017_2019_avg",
+      "fatalities_change_2017_to_2020",
+      "start_km",
+      "end_km",
+      "accidents_2016",
+      "accidents_2017",
+      "accidents_2018",
+      "total_accidents",
+      "fatalities_2016",
+      "fatalities_2017",
+      "fatalities_2018",
+      "total_fatalities",
+      "hotspot_length_km",
+      "average_annual_accidents",
+      "average_annual_fatalities",
+      "fatality_rate_percent",
+      "accident_change_2016_to_2018",
+      "accident_change_percent"
+    ],
+    "categorical_columns": [
+      "million_plus_cities",
+      "police_controlled_persons_killed",
+      "stop_sign_persons_killed",
+      "stop_sign_persons_injured_greviously_injured",
+      "stop_sign_persons_injured_minor_injury",
+      "flashing_signal_blinker_persons_killed",
+      "flashing_signal_blinker_persons_injured_minor_injury",
+      "dataset_type",
+      "geography_level",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_killed",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_greviously_injured",
+      "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_minor_injury",
+      "jumping_red_light_number_of_accidents",
+      "jumping_red_light_persons_killed",
+      "jumping_red_light_persons_injured_greviously_injured",
+      "jumping_red_light_persons_injured_minor_injury",
+      "jumping_red_light_persons_injured_total_injured",
+      "use_of_mobile_phone_number_of_accidents",
+      "use_of_mobile_phone_persons_killed",
+      "use_of_mobile_phone_persons_injured_greviously_injured",
+      "use_of_mobile_phone_persons_injured_minor_injury",
+      "use_of_mobile_phone_persons_injured_total_injured",
+      "risk_category",
+      "states_uts",
+      "state"
+    ],
+    "datetime_columns": [],
+    "identifier_columns": [
+      "record_id"
+    ]
+  },
+  "dataset_profile": {
+    "analysis_family": "supervised_classification_candidate",
+    "row_count": 409,
+    "column_count": 100,
+    "numeric_columns": 87,
+    "categorical_columns": 25,
+    "datetime_columns": 0,
+    "identifier_columns": 1,
+    "text_or_sparse_columns": 4,
+    "target_candidates": [
+      {
+        "column": "risk_category",
+        "score": 0.95,
+        "role": "categorical",
+        "unique_count": 3,
+        "missing_rate": 0.124694,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "jumping_red_light_number_of_accidents",
+        "score": 0.65,
+        "role": "categorical_numeric",
+        "unique_count": 19,
+        "missing_rate": 0.877751,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality",
+          "high-missingness-penalty"
+        ]
+      },
+      {
+        "column": "use_of_mobile_phone_number_of_accidents",
+        "score": 0.65,
+        "role": "categorical_numeric",
+        "unique_count": 18,
+        "missing_rate": 0.877751,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality",
+          "high-missingness-penalty"
+        ]
+      },
+      {
+        "column": "accident_change_2016_to_2018",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 37,
+        "missing_rate": 0.376528,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      },
+      {
+        "column": "accident_change_percent",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 110,
+        "missing_rate": 0.415648,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      },
+      {
+        "column": "accidents_2016",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 42,
+        "missing_rate": 0.332518,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      },
+      {
+        "column": "accidents_2017",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 41,
+        "missing_rate": 0.349633,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      },
+      {
+        "column": "accidents_2018",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 43,
+        "missing_rate": 0.376528,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      },
+      {
+        "column": "average_annual_accidents",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 88,
+        "missing_rate": 0.332518,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      },
+      {
+        "column": "total_accidents",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 82,
+        "missing_rate": 0.332518,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      }
+    ],
+    "analytical_opportunities": [
+      "numeric_relationship_analysis",
+      "group_comparison_analysis",
+      "target_based_analysis",
+      "entity_level_analysis",
+      "text_or_sparse_feature_review"
+    ]
+  },
+  "target_candidates": [
+    {
+      "column": "risk_category",
+      "score": 0.95,
+      "role": "categorical",
+      "unique_count": 3,
+      "missing_rate": 0.124694,
+      "reasons": [
+        "target-like-column-name",
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "jumping_red_light_number_of_accidents",
+      "score": 0.65,
+      "role": "categorical_numeric",
+      "unique_count": 19,
+      "missing_rate": 0.877751,
+      "reasons": [
+        "target-like-column-name",
+        "classification-compatible-role",
+        "reasonable-cardinality",
+        "high-missingness-penalty"
+      ]
+    },
+    {
+      "column": "use_of_mobile_phone_number_of_accidents",
+      "score": 0.65,
+      "role": "categorical_numeric",
+      "unique_count": 18,
+      "missing_rate": 0.877751,
+      "reasons": [
+        "target-like-column-name",
+        "classification-compatible-role",
+        "reasonable-cardinality",
+        "high-missingness-penalty"
+      ]
+    },
+    {
+      "column": "accident_change_2016_to_2018",
+      "score": 0.6,
+      "role": "numeric",
+      "unique_count": 37,
+      "missing_rate": 0.376528,
+      "reasons": [
+        "target-like-column-name",
+        "numeric-outcome-compatible"
+      ]
+    },
+    {
+      "column": "accident_change_percent",
+      "score": 0.6,
+      "role": "numeric",
+      "unique_count": 110,
+      "missing_rate": 0.415648,
+      "reasons": [
+        "target-like-column-name",
+        "numeric-outcome-compatible"
+      ]
+    },
+    {
+      "column": "accidents_2016",
+      "score": 0.6,
+      "role": "numeric",
+      "unique_count": 42,
+      "missing_rate": 0.332518,
+      "reasons": [
+        "target-like-column-name",
+        "numeric-outcome-compatible"
+      ]
+    },
+    {
+      "column": "accidents_2017",
+      "score": 0.6,
+      "role": "numeric",
+      "unique_count": 41,
+      "missing_rate": 0.349633,
+      "reasons": [
+        "target-like-column-name",
+        "numeric-outcome-compatible"
+      ]
+    },
+    {
+      "column": "accidents_2018",
+      "score": 0.6,
+      "role": "numeric",
+      "unique_count": 43,
+      "missing_rate": 0.376528,
+      "reasons": [
+        "target-like-column-name",
+        "numeric-outcome-compatible"
+      ]
+    },
+    {
+      "column": "average_annual_accidents",
+      "score": 0.6,
+      "role": "numeric",
+      "unique_count": 88,
+      "missing_rate": 0.332518,
+      "reasons": [
+        "target-like-column-name",
+        "numeric-outcome-compatible"
+      ]
+    },
+    {
+      "column": "total_accidents",
+      "score": 0.6,
+      "role": "numeric",
+      "unique_count": 82,
+      "missing_rate": 0.332518,
+      "reasons": [
+        "target-like-column-name",
+        "numeric-outcome-compatible"
+      ]
+    }
+  ],
+  "high_missing_columns": [
+    {
+      "column": "million_plus_cities",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "traffic_light_signal_total_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "traffic_light_signal_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "traffic_light_signal_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "traffic_light_signal_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "traffic_light_signal_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "police_controlled_total_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "police_controlled_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "police_controlled_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "police_controlled_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "police_controlled_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "stop_sign_total_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "stop_sign_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "stop_sign_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "stop_sign_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "stop_sign_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "flashing_signal_blinker_total_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "flashing_signal_blinker_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "flashing_signal_blinker_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "flashing_signal_blinker_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "flashing_signal_blinker_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "uncontrolled_total_number_of_accidents_number",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "uncontrolled_total_number_of_accidents_rank",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "uncontrolled_persons_killed_number",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "uncontrolled_persons_killed_rank",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "uncontrolled_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "uncontrolled_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "uncontrolled_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "others_total_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "others_persons_killed",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "others_persons_injured_greviously_injured",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "others_persons_injured_minor_injury",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "others_persons_injured_total_injured",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "grand_total_accidents",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "grand_total_fatalities",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "grand_total_injuries",
+      "missing_rate": 0.755501
+    },
+    {
+      "column": "over_speeding_number_of_accidents_number",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "over_speeding_number_of_accidents_rank",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "over_speeding_persons_killed_number",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "over_speeding_persons_killed_rank",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "over_speeding_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "over_speeding_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "over_speeding_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "driving_on_wrong_side_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "driving_on_wrong_side_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "driving_on_wrong_side_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "driving_on_wrong_side_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "driving_on_wrong_side_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "jumping_red_light_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "jumping_red_light_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "jumping_red_light_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "jumping_red_light_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "jumping_red_light_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "use_of_mobile_phone_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "use_of_mobile_phone_persons_killed",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "use_of_mobile_phone_persons_injured_greviously_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "use_of_mobile_phone_persons_injured_minor_injury",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "use_of_mobile_phone_persons_injured_total_injured",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "others_number_of_accidents",
+      "missing_rate": 0.877751
+    },
+    {
+      "column": "states_uts",
+      "missing_rate": 0.91198
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+      "missing_rate": 0.91198
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+      "missing_rate": 0.91198
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+      "missing_rate": 0.91198
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+      "missing_rate": 0.914425
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+      "missing_rate": 0.914425
+    },
+    {
+      "column": "fatalities_2017_2019_total",
+      "missing_rate": 0.91198
+    },
+    {
+      "column": "fatalities_2017_2019_avg",
+      "missing_rate": 0.91198
+    },
+    {
+      "column": "fatalities_change_2017_to_2020",
+      "missing_rate": 0.914425
+    },
+    {
+      "column": "state",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "district",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "police_station",
+      "missing_rate": 0.334963
+    },
+    {
+      "column": "road_number",
+      "missing_rate": 0.337408
+    },
+    {
+      "column": "location",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "start_km",
+      "missing_rate": 0.572127
+    },
+    {
+      "column": "end_km",
+      "missing_rate": 0.596577
+    },
+    {
+      "column": "accidents_2016",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "accidents_2017",
+      "missing_rate": 0.349633
+    },
+    {
+      "column": "accidents_2018",
+      "missing_rate": 0.376528
+    },
+    {
+      "column": "total_accidents",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "fatalities_2016",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "fatalities_2017",
+      "missing_rate": 0.349633
+    },
+    {
+      "column": "fatalities_2018",
+      "missing_rate": 0.376528
+    },
+    {
+      "column": "total_fatalities",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "hotspot_length_km",
+      "missing_rate": 0.603912
+    },
+    {
+      "column": "average_annual_accidents",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "average_annual_fatalities",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "fatality_rate_percent",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "accident_change_2016_to_2018",
+      "missing_rate": 0.376528
+    },
+    {
+      "column": "accident_change_percent",
+      "missing_rate": 0.415648
+    },
+    {
+      "column": "country",
+      "missing_rate": 0.332518
+    },
+    {
+      "column": "data_source",
+      "missing_rate": 0.332518
+    }
+  ],
+  "columns": [
+    {
+      "column": "record_id",
+      "pandas_dtype": "int64",
+      "inferred_role": "identifier",
+      "role_reasons": [
+        "identifier-like-name",
+        "high-cardinality"
+      ],
+      "rows": 409,
+      "non_null": 409,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 409,
+      "unique_ratio": 1.0,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numeric": {
+        "min": 1,
+        "max": 409,
+        "mean": 205.0,
+        "median": 205.0,
+        "std": 118.21237949837008,
+        "zero_count": 0,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 1,
+          "count": 1
+        },
+        {
+          "value": 2,
+          "count": 1
+        },
+        {
+          "value": 3,
+          "count": 1
+        },
+        {
+          "value": 4,
+          "count": 1
+        },
+        {
+          "value": 5,
+          "count": 1
+        },
+        {
+          "value": 6,
+          "count": 1
+        },
+        {
+          "value": 7,
+          "count": 1
+        },
+        {
+          "value": 8,
+          "count": 1
+        },
+        {
+          "value": 9,
+          "count": 1
+        },
+        {
+          "value": 10,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "million_plus_cities",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 50,
+      "unique_ratio": 0.122249,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Agra",
+        "Ahmedabad",
+        "Allahabad(Prayagraj)",
+        "Amritsar",
+        "Asansol Durgapur"
+      ],
+      "top_values": [
+        {
+          "value": "Agra",
+          "count": 2
+        },
+        {
+          "value": "Ahmedabad",
+          "count": 2
+        },
+        {
+          "value": "Allahabad(Prayagraj)",
+          "count": 2
+        },
+        {
+          "value": "Amritsar",
+          "count": 2
+        },
+        {
+          "value": "Asansol Durgapur",
+          "count": 2
+        },
+        {
+          "value": "Aurangabad",
+          "count": 2
+        },
+        {
+          "value": "Bengaluru",
+          "count": 2
+        },
+        {
+          "value": "Bhopal",
+          "count": 2
+        },
+        {
+          "value": "Chandigarh",
+          "count": 2
+        },
+        {
+          "value": "Coimbatore",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "column": "traffic_light_signal_total_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 35,
+      "unique_ratio": 0.085575,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        66.0,
+        58.0,
+        124.0,
+        1.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 433.0,
+        "mean": 69.0,
+        "median": 20.0,
+        "std": 107.14799987657736,
+        "zero_count": 11,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "traffic_light_signal_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 22,
+      "unique_ratio": 0.05379,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        18.0,
+        14.0,
+        45.0,
+        10.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 98.0,
+        "mean": 11.56,
+        "median": 3.5,
+        "std": 19.151554527409164,
+        "zero_count": 15,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "traffic_light_signal_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 27,
+      "unique_ratio": 0.066015,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        30.0,
+        41.0,
+        22.0,
+        6.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 180.0,
+        "mean": 24.32,
+        "median": 10.0,
+        "std": 39.00415467142767,
+        "zero_count": 15,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "traffic_light_signal_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 26,
+      "unique_ratio": 0.06357,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        37.0,
+        9.0,
+        61.0,
+        4.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 389.0,
+        "mean": 34.54,
+        "median": 7.5,
+        "std": 73.5263967593147,
+        "zero_count": 14,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "traffic_light_signal_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 35,
+      "unique_ratio": 0.085575,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        67.0,
+        50.0,
+        83.0,
+        10.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 478.0,
+        "mean": 58.86,
+        "median": 24.0,
+        "std": 96.46782481475259,
+        "zero_count": 12,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "police_controlled_total_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 28,
+      "unique_ratio": 0.06846,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        35.0,
+        101.0,
+        0.0,
+        7.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 501.0,
+        "mean": 46.02,
+        "median": 7.5,
+        "std": 87.28734859353786,
+        "zero_count": 13,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "police_controlled_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 20,
+      "unique_ratio": 0.0489,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        13.0,
+        51.0,
+        2.0,
+        6.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 110.0,
+        "mean": 9.62,
+        "median": 3.0,
+        "std": 18.365773401985045,
+        "zero_count": 19,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 19
+        },
+        {
+          "value": 4.0,
+          "count": 4
+        },
+        {
+          "value": 2.0,
+          "count": 3
+        },
+        {
+          "value": 6.0,
+          "count": 3
+        },
+        {
+          "value": 1.0,
+          "count": 2
+        },
+        {
+          "value": 3.0,
+          "count": 2
+        },
+        {
+          "value": 25.0,
+          "count": 2
+        },
+        {
+          "value": 11.0,
+          "count": 2
+        },
+        {
+          "value": 5.0,
+          "count": 2
+        },
+        {
+          "value": 13.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "police_controlled_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 22,
+      "unique_ratio": 0.05379,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        11.0,
+        18.0,
+        0.0,
+        2.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 223.0,
+        "mean": 18.78,
+        "median": 3.0,
+        "std": 40.46479447416896,
+        "zero_count": 22,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "police_controlled_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 23,
+      "unique_ratio": 0.056235,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        13.0,
+        55.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 445.0,
+        "mean": 21.58,
+        "median": 6.0,
+        "std": 63.987591271548055,
+        "zero_count": 19,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "police_controlled_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 29,
+      "unique_ratio": 0.070905,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        24.0,
+        73.0,
+        0.0,
+        2.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 523.0,
+        "mean": 40.36,
+        "median": 9.0,
+        "std": 86.0179762892499,
+        "zero_count": 16,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "stop_sign_total_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 25,
+      "unique_ratio": 0.061125,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        8.0,
+        127.0,
+        0.0,
+        2.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 416.0,
+        "mean": 31.64,
+        "median": 3.5,
+        "std": 81.38940411405416,
+        "zero_count": 19,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "stop_sign_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 17,
+      "unique_ratio": 0.041565,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        3.0,
+        62.0,
+        6.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 81.0,
+        "mean": 6.92,
+        "median": 0.5,
+        "std": 15.62682152647838,
+        "zero_count": 25,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 25
+        },
+        {
+          "value": 3.0,
+          "count": 4
+        },
+        {
+          "value": 1.0,
+          "count": 3
+        },
+        {
+          "value": 2.0,
+          "count": 3
+        },
+        {
+          "value": 5.0,
+          "count": 2
+        },
+        {
+          "value": 7.0,
+          "count": 2
+        },
+        {
+          "value": 62.0,
+          "count": 1
+        },
+        {
+          "value": 6.0,
+          "count": 1
+        },
+        {
+          "value": 26.0,
+          "count": 1
+        },
+        {
+          "value": 81.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "stop_sign_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 18,
+      "unique_ratio": 0.04401,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        3.0,
+        24.0,
+        7.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 88.0,
+        "mean": 7.78,
+        "median": 1.0,
+        "std": 15.837555469999343,
+        "zero_count": 22,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 22
+        },
+        {
+          "value": 1.0,
+          "count": 5
+        },
+        {
+          "value": 2.0,
+          "count": 3
+        },
+        {
+          "value": 3.0,
+          "count": 2
+        },
+        {
+          "value": 24.0,
+          "count": 2
+        },
+        {
+          "value": 12.0,
+          "count": 2
+        },
+        {
+          "value": 8.0,
+          "count": 2
+        },
+        {
+          "value": 10.0,
+          "count": 2
+        },
+        {
+          "value": 7.0,
+          "count": 1
+        },
+        {
+          "value": 30.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "stop_sign_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 18,
+      "unique_ratio": 0.04401,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        2.0,
+        52.0,
+        1.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 295.0,
+        "mean": 16.84,
+        "median": 2.0,
+        "std": 54.21851479834888,
+        "zero_count": 21,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 21
+        },
+        {
+          "value": 2.0,
+          "count": 7
+        },
+        {
+          "value": 4.0,
+          "count": 4
+        },
+        {
+          "value": 1.0,
+          "count": 2
+        },
+        {
+          "value": 3.0,
+          "count": 2
+        },
+        {
+          "value": 12.0,
+          "count": 2
+        },
+        {
+          "value": 52.0,
+          "count": 1
+        },
+        {
+          "value": 295.0,
+          "count": 1
+        },
+        {
+          "value": 234.0,
+          "count": 1
+        },
+        {
+          "value": 110.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "stop_sign_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 23,
+      "unique_ratio": 0.056235,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        5.0,
+        76.0,
+        8.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 325.0,
+        "mean": 24.62,
+        "median": 4.0,
+        "std": 65.41793113730908,
+        "zero_count": 18,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "flashing_signal_blinker_total_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 28,
+      "unique_ratio": 0.06846,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        8.0,
+        104.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 776.0,
+        "mean": 37.64,
+        "median": 8.5,
+        "std": 111.83985635446675,
+        "zero_count": 16,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "flashing_signal_blinker_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 18,
+      "unique_ratio": 0.04401,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        3.0,
+        39.0,
+        13.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 212.0,
+        "mean": 10.62,
+        "median": 2.0,
+        "std": 30.969959111160264,
+        "zero_count": 20,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 20
+        },
+        {
+          "value": 3.0,
+          "count": 4
+        },
+        {
+          "value": 2.0,
+          "count": 4
+        },
+        {
+          "value": 13.0,
+          "count": 3
+        },
+        {
+          "value": 9.0,
+          "count": 2
+        },
+        {
+          "value": 11.0,
+          "count": 2
+        },
+        {
+          "value": 10.0,
+          "count": 2
+        },
+        {
+          "value": 1.0,
+          "count": 2
+        },
+        {
+          "value": 8.0,
+          "count": 2
+        },
+        {
+          "value": 39.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "flashing_signal_blinker_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 21,
+      "unique_ratio": 0.051345,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        4.0,
+        26.0,
+        5.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 198.0,
+        "mean": 12.0,
+        "median": 1.5,
+        "std": 30.95684949429197,
+        "zero_count": 23,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "flashing_signal_blinker_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 19,
+      "unique_ratio": 0.046455,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        1.0,
+        49.0,
+        7.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 525.0,
+        "mean": 20.56,
+        "median": 2.0,
+        "std": 76.13472484044723,
+        "zero_count": 18,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 18
+        },
+        {
+          "value": 1.0,
+          "count": 5
+        },
+        {
+          "value": 15.0,
+          "count": 3
+        },
+        {
+          "value": 2.0,
+          "count": 3
+        },
+        {
+          "value": 3.0,
+          "count": 3
+        },
+        {
+          "value": 7.0,
+          "count": 2
+        },
+        {
+          "value": 19.0,
+          "count": 2
+        },
+        {
+          "value": 8.0,
+          "count": 2
+        },
+        {
+          "value": 17.0,
+          "count": 2
+        },
+        {
+          "value": 49.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "flashing_signal_blinker_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 27,
+      "unique_ratio": 0.066015,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        5.0,
+        75.0,
+        12.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 723.0,
+        "mean": 32.56,
+        "median": 7.5,
+        "std": 103.7607452021137,
+        "zero_count": 16,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "uncontrolled_total_number_of_accidents_number",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [
+        "identifier-like-name"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 46,
+      "unique_ratio": 0.112469,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        370.0,
+        434.0,
+        119.0,
+        55.0,
+        17.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1808.0,
+        "mean": 339.4,
+        "median": 183.0,
+        "std": 461.30206138357397,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "uncontrolled_total_number_of_accidents_rank",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 46,
+      "unique_ratio": 0.112469,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        13.0,
+        11.0,
+        29.0,
+        40.0,
+        45.0
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 48.0,
+        "mean": 25.4,
+        "median": 25.5,
+        "std": 14.447653576880608,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "uncontrolled_persons_killed_number",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [
+        "identifier-like-name"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 38,
+      "unique_ratio": 0.09291,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        123.0,
+        141.0,
+        43.0,
+        6.0,
+        8.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 348.0,
+        "mean": 66.66,
+        "median": 38.5,
+        "std": 81.17293456640859,
+        "zero_count": 4,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "uncontrolled_persons_killed_rank",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 38,
+      "unique_ratio": 0.09291,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        10.0,
+        8.0,
+        23.0,
+        42.0,
+        38.0
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 47.0,
+        "mean": 25.18,
+        "median": 25.0,
+        "std": 14.2666873291223,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "uncontrolled_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 43,
+      "unique_ratio": 0.105134,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        172.0,
+        188.0,
+        22.0,
+        1.0,
+        17.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1296.0,
+        "mean": 106.42,
+        "median": 55.5,
+        "std": 192.50794735781264,
+        "zero_count": 4,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "uncontrolled_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 44,
+      "unique_ratio": 0.107579,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        128.0,
+        163.0,
+        56.0,
+        1.0,
+        2.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1513.0,
+        "mean": 190.56,
+        "median": 58.0,
+        "std": 351.9435924191517,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "uncontrolled_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 46,
+      "unique_ratio": 0.112469,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        300.0,
+        351.0,
+        78.0,
+        2.0,
+        19.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1760.0,
+        "mean": 296.98,
+        "median": 141.0,
+        "std": 435.815702014566,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "others_total_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 46,
+      "unique_ratio": 0.112469,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        470.0,
+        642.0,
+        577.0,
+        44.0,
+        401.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 2463.0,
+        "mean": 651.02,
+        "median": 485.0,
+        "std": 556.3410894002905,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "others_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 74,
+      "unique_ratio": 0.180929,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        373.0,
+        166.0,
+        277.0,
+        29.0,
+        299.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 686.0,
+        "mean": 111.06,
+        "median": 72.0,
+        "std": 131.2300639981925,
+        "zero_count": 18,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "others_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 75,
+      "unique_ratio": 0.183374,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        175.0,
+        229.0,
+        9.0,
+        19.0,
+        183.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1185.0,
+        "mean": 163.11,
+        "median": 65.5,
+        "std": 239.32497220982253,
+        "zero_count": 21,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "others_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 74,
+      "unique_ratio": 0.180929,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        91.0,
+        122.0,
+        338.0,
+        8.0,
+        41.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 2180.0,
+        "mean": 207.92,
+        "median": 71.5,
+        "std": 369.1069944248325,
+        "zero_count": 18,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "others_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 78,
+      "unique_ratio": 0.190709,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        266.0,
+        351.0,
+        347.0,
+        27.0,
+        224.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 2289.0,
+        "mean": 371.03,
+        "median": 230.0,
+        "std": 477.36155018597753,
+        "zero_count": 18,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "grand_total_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 98,
+      "unique_ratio": 0.239609,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        919.0,
+        1196.0,
+        1181.0,
+        140.0,
+        473.0
+      ],
+      "numeric": {
+        "min": 140.0,
+        "max": 4396.0,
+        "mean": 1200.16,
+        "median": 866.5,
+        "std": 1004.8642977883616,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "grand_total_fatalities",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 87,
+      "unique_ratio": 0.212714,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        524.0,
+        348.0,
+        540.0,
+        108.0,
+        353.0
+      ],
+      "numeric": {
+        "min": 79.0,
+        "max": 1200.0,
+        "mean": 296.15,
+        "median": 242.5,
+        "std": 214.63981457315882,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "grand_total_injuries",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 100,
+      "missing_count": 309,
+      "missing_rate": 0.755501,
+      "unique_count": 50,
+      "unique_ratio": 0.122249,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        1266.0,
+        1572.0,
+        1464.0,
+        118.0,
+        492.0
+      ],
+      "numeric": {
+        "min": 118.0,
+        "max": 8526.0,
+        "mean": 2020.6,
+        "median": 1355.0,
+        "std": 1898.6849782058755,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "dataset_type",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 409,
+      "non_null": 409,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 4,
+      "unique_ratio": 0.00978,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Signal",
+        "Signal",
+        "Signal",
+        "Signal",
+        "Signal"
+      ],
+      "top_values": [
+        {
+          "value": "Accident Hotspots",
+          "count": 273
+        },
+        {
+          "value": "Signal",
+          "count": 50
+        },
+        {
+          "value": "Causes",
+          "count": 50
+        },
+        {
+          "value": "State Highways",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "column": "geography_level",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 409,
+      "non_null": 409,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 3,
+      "unique_ratio": 0.007335,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "City",
+        "City",
+        "City",
+        "City",
+        "City"
+      ],
+      "top_values": [
+        {
+          "value": "Location",
+          "count": 273
+        },
+        {
+          "value": "City",
+          "count": 100
+        },
+        {
+          "value": "State/UT",
+          "count": 36
+        }
+      ]
+    },
+    {
+      "column": "over_speeding_number_of_accidents_number",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [
+        "identifier-like-name"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 49,
+      "unique_ratio": 0.119804,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        495.0,
+        1149.0,
+        255.0,
+        55.0,
+        187.0
+      ],
+      "numeric": {
+        "min": 8.0,
+        "max": 3032.0,
+        "mean": 830.8,
+        "median": 470.0,
+        "std": 813.701544844074,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "over_speeding_number_of_accidents_rank",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 49,
+      "unique_ratio": 0.119804,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        24.0,
+        15.0,
+        38.0,
+        49.0,
+        41.0
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 50.0,
+        "mean": 25.48,
+        "median": 25.5,
+        "std": 14.603941318726815,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "over_speeding_persons_killed_number",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [
+        "identifier-like-name"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 47,
+      "unique_ratio": 0.114914,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        279.0,
+        333.0,
+        109.0,
+        37.0,
+        144.0
+      ],
+      "numeric": {
+        "min": 13.0,
+        "max": 672.0,
+        "mean": 180.06,
+        "median": 122.0,
+        "std": 158.7307320783296,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "over_speeding_persons_killed_rank",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 47,
+      "unique_ratio": 0.114914,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        10.0,
+        9.0,
+        28.0,
+        49.0,
+        23.0
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 50.0,
+        "mean": 25.44,
+        "median": 25.5,
+        "std": 14.545018082505369,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "over_speeding_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 46,
+      "unique_ratio": 0.112469,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        202.0,
+        456.0,
+        28.0,
+        18.0,
+        74.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1611.0,
+        "mean": 292.86,
+        "median": 153.0,
+        "std": 365.79959998192834,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "over_speeding_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 48,
+      "unique_ratio": 0.117359,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        112.0,
+        300.0,
+        134.0,
+        12.0,
+        14.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 2423.0,
+        "mean": 431.84,
+        "median": 192.0,
+        "std": 589.009766039406,
+        "zero_count": 1,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "over_speeding_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 49,
+      "unique_ratio": 0.119804,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        314.0,
+        756.0,
+        162.0,
+        30.0,
+        88.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 2801.0,
+        "mean": 724.7,
+        "median": 402.0,
+        "std": 741.8916321657437,
+        "zero_count": 1,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 23,
+      "unique_ratio": 0.056235,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        35.0,
+        15.0,
+        201.0,
+        1.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 284.0,
+        "mean": 29.54,
+        "median": 7.0,
+        "std": 55.941737184178265,
+        "zero_count": 8,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 16,
+      "unique_ratio": 0.03912,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        29.0,
+        2.0,
+        86.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 86.0,
+        "mean": 7.8,
+        "median": 0.5,
+        "std": 15.32504952217587,
+        "zero_count": 25,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 25
+        },
+        {
+          "value": 2.0,
+          "count": 4
+        },
+        {
+          "value": 1.0,
+          "count": 4
+        },
+        {
+          "value": 4.0,
+          "count": 3
+        },
+        {
+          "value": 27.0,
+          "count": 2
+        },
+        {
+          "value": 21.0,
+          "count": 2
+        },
+        {
+          "value": 29.0,
+          "count": 1
+        },
+        {
+          "value": 86.0,
+          "count": 1
+        },
+        {
+          "value": 11.0,
+          "count": 1
+        },
+        {
+          "value": 19.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 19,
+      "unique_ratio": 0.046455,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        12.0,
+        5.0,
+        22.0,
+        4.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 56.0,
+        "mean": 6.86,
+        "median": 3.0,
+        "std": 10.947015248785528,
+        "zero_count": 21,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 21
+        },
+        {
+          "value": 3.0,
+          "count": 5
+        },
+        {
+          "value": 5.0,
+          "count": 3
+        },
+        {
+          "value": 4.0,
+          "count": 3
+        },
+        {
+          "value": 10.0,
+          "count": 2
+        },
+        {
+          "value": 8.0,
+          "count": 2
+        },
+        {
+          "value": 16.0,
+          "count": 2
+        },
+        {
+          "value": 12.0,
+          "count": 1
+        },
+        {
+          "value": 22.0,
+          "count": 1
+        },
+        {
+          "value": 56.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 18,
+      "unique_ratio": 0.04401,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        9.0,
+        8.0,
+        106.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 287.0,
+        "mean": 18.02,
+        "median": 2.0,
+        "std": 48.71763289715584,
+        "zero_count": 15,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 15
+        },
+        {
+          "value": 1.0,
+          "count": 8
+        },
+        {
+          "value": 3.0,
+          "count": 5
+        },
+        {
+          "value": 8.0,
+          "count": 3
+        },
+        {
+          "value": 4.0,
+          "count": 3
+        },
+        {
+          "value": 2.0,
+          "count": 3
+        },
+        {
+          "value": 6.0,
+          "count": 2
+        },
+        {
+          "value": 9.0,
+          "count": 1
+        },
+        {
+          "value": 106.0,
+          "count": 1
+        },
+        {
+          "value": 287.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 22,
+      "unique_ratio": 0.05379,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        21.0,
+        13.0,
+        128.0,
+        4.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 343.0,
+        "mean": 24.88,
+        "median": 4.0,
+        "std": 57.20412429829421,
+        "zero_count": 11,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "driving_on_wrong_side_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 35,
+      "unique_ratio": 0.085575,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        98.0,
+        18.0,
+        205.0,
+        2.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 287.0,
+        "mean": 45.44,
+        "median": 14.5,
+        "std": 68.57921384376299,
+        "zero_count": 7,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "driving_on_wrong_side_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 21,
+      "unique_ratio": 0.051345,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        51.0,
+        5.0,
+        102.0,
+        2.0,
+        2.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 102.0,
+        "mean": 13.18,
+        "median": 2.0,
+        "std": 23.19279444753724,
+        "zero_count": 15,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "driving_on_wrong_side_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 26,
+      "unique_ratio": 0.06357,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        56.0,
+        12.0,
+        24.0,
+        0.0,
+        4.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 79.0,
+        "mean": 13.2,
+        "median": 6.5,
+        "std": 18.77579857808711,
+        "zero_count": 14,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "driving_on_wrong_side_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 25,
+      "unique_ratio": 0.061125,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        40.0,
+        2.0,
+        105.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 265.0,
+        "mean": 24.8,
+        "median": 5.0,
+        "std": 53.40144460325287,
+        "zero_count": 13,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "driving_on_wrong_side_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 29,
+      "unique_ratio": 0.070905,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        96.0,
+        14.0,
+        129.0,
+        0.0,
+        4.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 344.0,
+        "mean": 38.0,
+        "median": 13.0,
+        "std": 64.86784052744378,
+        "zero_count": 9,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "jumping_red_light_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 19,
+      "unique_ratio": 0.046455,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        8.0,
+        3.0,
+        214.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 289.0,
+        "mean": 21.98,
+        "median": 1.0,
+        "std": 60.63422957305854,
+        "zero_count": 21,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 21
+        },
+        {
+          "value": 1.0,
+          "count": 6
+        },
+        {
+          "value": 8.0,
+          "count": 4
+        },
+        {
+          "value": 3.0,
+          "count": 2
+        },
+        {
+          "value": 15.0,
+          "count": 2
+        },
+        {
+          "value": 4.0,
+          "count": 2
+        },
+        {
+          "value": 214.0,
+          "count": 1
+        },
+        {
+          "value": 289.0,
+          "count": 1
+        },
+        {
+          "value": 252.0,
+          "count": 1
+        },
+        {
+          "value": 68.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "jumping_red_light_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 13,
+      "unique_ratio": 0.031785,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        3.0,
+        0.0,
+        89.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 89.0,
+        "mean": 5.76,
+        "median": 0.0,
+        "std": 16.98926431723329,
+        "zero_count": 31,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 31
+        },
+        {
+          "value": 2.0,
+          "count": 4
+        },
+        {
+          "value": 1.0,
+          "count": 3
+        },
+        {
+          "value": 4.0,
+          "count": 2
+        },
+        {
+          "value": 7.0,
+          "count": 2
+        },
+        {
+          "value": 3.0,
+          "count": 1
+        },
+        {
+          "value": 89.0,
+          "count": 1
+        },
+        {
+          "value": 14.0,
+          "count": 1
+        },
+        {
+          "value": 78.0,
+          "count": 1
+        },
+        {
+          "value": 25.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "jumping_red_light_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 13,
+      "unique_ratio": 0.031785,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        2.0,
+        3.0,
+        17.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 129.0,
+        "mean": 5.18,
+        "median": 0.0,
+        "std": 18.45865761143877,
+        "zero_count": 28,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 28
+        },
+        {
+          "value": 2.0,
+          "count": 5
+        },
+        {
+          "value": 3.0,
+          "count": 3
+        },
+        {
+          "value": 4.0,
+          "count": 3
+        },
+        {
+          "value": 10.0,
+          "count": 2
+        },
+        {
+          "value": 1.0,
+          "count": 2
+        },
+        {
+          "value": 17.0,
+          "count": 1
+        },
+        {
+          "value": 129.0,
+          "count": 1
+        },
+        {
+          "value": 15.0,
+          "count": 1
+        },
+        {
+          "value": 18.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "jumping_red_light_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 13,
+      "unique_ratio": 0.031785,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        7.0,
+        0.0,
+        119.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 249.0,
+        "mean": 14.82,
+        "median": 0.0,
+        "std": 48.752054901746014,
+        "zero_count": 30,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 30
+        },
+        {
+          "value": 1.0,
+          "count": 4
+        },
+        {
+          "value": 7.0,
+          "count": 3
+        },
+        {
+          "value": 2.0,
+          "count": 3
+        },
+        {
+          "value": 3.0,
+          "count": 2
+        },
+        {
+          "value": 119.0,
+          "count": 1
+        },
+        {
+          "value": 5.0,
+          "count": 1
+        },
+        {
+          "value": 249.0,
+          "count": 1
+        },
+        {
+          "value": 213.0,
+          "count": 1
+        },
+        {
+          "value": 70.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "jumping_red_light_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 20,
+      "unique_ratio": 0.0489,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        9.0,
+        3.0,
+        136.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 378.0,
+        "mean": 20.0,
+        "median": 1.0,
+        "std": 64.05928376695054,
+        "zero_count": 23,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 23
+        },
+        {
+          "value": 1.0,
+          "count": 4
+        },
+        {
+          "value": 3.0,
+          "count": 3
+        },
+        {
+          "value": 2.0,
+          "count": 2
+        },
+        {
+          "value": 7.0,
+          "count": 2
+        },
+        {
+          "value": 5.0,
+          "count": 2
+        },
+        {
+          "value": 9.0,
+          "count": 1
+        },
+        {
+          "value": 136.0,
+          "count": 1
+        },
+        {
+          "value": 15.0,
+          "count": 1
+        },
+        {
+          "value": 378.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "use_of_mobile_phone_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 18,
+      "unique_ratio": 0.04401,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        16.0,
+        0.0,
+        176.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 206.0,
+        "mean": 22.02,
+        "median": 0.0,
+        "std": 50.29281199908701,
+        "zero_count": 30,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 30
+        },
+        {
+          "value": 2.0,
+          "count": 3
+        },
+        {
+          "value": 4.0,
+          "count": 2
+        },
+        {
+          "value": 16.0,
+          "count": 1
+        },
+        {
+          "value": 176.0,
+          "count": 1
+        },
+        {
+          "value": 206.0,
+          "count": 1
+        },
+        {
+          "value": 86.0,
+          "count": 1
+        },
+        {
+          "value": 11.0,
+          "count": 1
+        },
+        {
+          "value": 71.0,
+          "count": 1
+        },
+        {
+          "value": 9.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "use_of_mobile_phone_persons_killed",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 15,
+      "unique_ratio": 0.036675,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        9.0,
+        0.0,
+        93.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 93.0,
+        "mean": 7.38,
+        "median": 0.0,
+        "std": 19.703817096270086,
+        "zero_count": 34,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 34
+        },
+        {
+          "value": 2.0,
+          "count": 2
+        },
+        {
+          "value": 1.0,
+          "count": 2
+        },
+        {
+          "value": 9.0,
+          "count": 1
+        },
+        {
+          "value": 93.0,
+          "count": 1
+        },
+        {
+          "value": 6.0,
+          "count": 1
+        },
+        {
+          "value": 23.0,
+          "count": 1
+        },
+        {
+          "value": 3.0,
+          "count": 1
+        },
+        {
+          "value": 5.0,
+          "count": 1
+        },
+        {
+          "value": 87.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "use_of_mobile_phone_persons_injured_greviously_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 12,
+      "unique_ratio": 0.02934,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        8.0,
+        0.0,
+        16.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 113.0,
+        "mean": 7.66,
+        "median": 0.0,
+        "std": 23.481308241550213,
+        "zero_count": 33,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 33
+        },
+        {
+          "value": 1.0,
+          "count": 6
+        },
+        {
+          "value": 2.0,
+          "count": 2
+        },
+        {
+          "value": 8.0,
+          "count": 1
+        },
+        {
+          "value": 16.0,
+          "count": 1
+        },
+        {
+          "value": 111.0,
+          "count": 1
+        },
+        {
+          "value": 5.0,
+          "count": 1
+        },
+        {
+          "value": 6.0,
+          "count": 1
+        },
+        {
+          "value": 113.0,
+          "count": 1
+        },
+        {
+          "value": 40.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "use_of_mobile_phone_persons_injured_minor_injury",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 13,
+      "unique_ratio": 0.031785,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        3.0,
+        0.0,
+        82.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 169.0,
+        "mean": 9.92,
+        "median": 0.0,
+        "std": 29.208497505531025,
+        "zero_count": 36,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 36
+        },
+        {
+          "value": 3.0,
+          "count": 2
+        },
+        {
+          "value": 1.0,
+          "count": 2
+        },
+        {
+          "value": 82.0,
+          "count": 1
+        },
+        {
+          "value": 169.0,
+          "count": 1
+        },
+        {
+          "value": 69.0,
+          "count": 1
+        },
+        {
+          "value": 12.0,
+          "count": 1
+        },
+        {
+          "value": 64.0,
+          "count": 1
+        },
+        {
+          "value": 9.0,
+          "count": 1
+        },
+        {
+          "value": 2.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "use_of_mobile_phone_persons_injured_total_injured",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 16,
+      "unique_ratio": 0.03912,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        11.0,
+        0.0,
+        98.0,
+        0.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 280.0,
+        "mean": 17.58,
+        "median": 0.0,
+        "std": 47.1368351132084,
+        "zero_count": 31,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 0.0,
+          "count": 31
+        },
+        {
+          "value": 1.0,
+          "count": 4
+        },
+        {
+          "value": 2.0,
+          "count": 2
+        },
+        {
+          "value": 11.0,
+          "count": 1
+        },
+        {
+          "value": 98.0,
+          "count": 1
+        },
+        {
+          "value": 280.0,
+          "count": 1
+        },
+        {
+          "value": 74.0,
+          "count": 1
+        },
+        {
+          "value": 12.0,
+          "count": 1
+        },
+        {
+          "value": 70.0,
+          "count": 1
+        },
+        {
+          "value": 122.0,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "others_number_of_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 50,
+      "missing_count": 359,
+      "missing_rate": 0.877751,
+      "unique_count": 35,
+      "unique_ratio": 0.085575,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        254.0,
+        0.0,
+        101.0,
+        42.0,
+        240.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 2150.0,
+        "mean": 224.94,
+        "median": 112.0,
+        "std": 392.13639911414,
+        "zero_count": 15,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "risk_category",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 409,
+      "non_null": 358,
+      "missing_count": 51,
+      "missing_rate": 0.124694,
+      "unique_count": 3,
+      "unique_ratio": 0.007335,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "High",
+        "High",
+        "High",
+        "Low",
+        "High"
+      ],
+      "top_values": [
+        {
+          "value": "Low",
+          "count": 128
+        },
+        {
+          "value": "High",
+          "count": 119
+        },
+        {
+          "value": "Medium",
+          "count": 111
+        }
+      ]
+    },
+    {
+      "column": "states_uts",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 409,
+      "non_null": 36,
+      "missing_count": 373,
+      "missing_rate": 0.91198,
+      "unique_count": 36,
+      "unique_ratio": 0.08802,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Andhra Pradesh",
+        "Arunachal Pradesh",
+        "Assam",
+        "Bihar",
+        "Chhattisgarh"
+      ],
+      "top_values": [
+        {
+          "value": "Andhra Pradesh",
+          "count": 1
+        },
+        {
+          "value": "Arunachal Pradesh",
+          "count": 1
+        },
+        {
+          "value": "Assam",
+          "count": 1
+        },
+        {
+          "value": "Bihar",
+          "count": 1
+        },
+        {
+          "value": "Chhattisgarh",
+          "count": 1
+        },
+        {
+          "value": "Goa",
+          "count": 1
+        },
+        {
+          "value": "Gujarat",
+          "count": 1
+        },
+        {
+          "value": "Haryana",
+          "count": 1
+        },
+        {
+          "value": "Himachal Pradesh",
+          "count": 1
+        },
+        {
+          "value": "Jammu and Kashmir",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 36,
+      "missing_count": 373,
+      "missing_rate": 0.91198,
+      "unique_count": 32,
+      "unique_ratio": 0.07824,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        1812.0,
+        34.0,
+        557.0,
+        1414.0,
+        964.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 5962.0,
+        "mean": 1105.888888888889,
+        "median": 407.0,
+        "std": 1534.5365010373241,
+        "zero_count": 5,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 36,
+      "missing_count": 373,
+      "missing_rate": 0.91198,
+      "unique_count": 32,
+      "unique_ratio": 0.07824,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        1897.0,
+        58.0,
+        681.0,
+        1474.0,
+        1068.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 7179.0,
+        "mean": 1127.2222222222222,
+        "median": 473.5,
+        "std": 1556.015095613721,
+        "zero_count": 4,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 36,
+      "missing_count": 373,
+      "missing_rate": 0.91198,
+      "unique_count": 32,
+      "unique_ratio": 0.07824,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        2036.0,
+        44.0,
+        659.0,
+        1449.0,
+        1166.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 6816.0,
+        "mean": 1068.6666666666667,
+        "median": 456.0,
+        "std": 1463.0934156290714,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [
+        "identifier-like-name"
+      ],
+      "rows": 409,
+      "non_null": 35,
+      "missing_count": 374,
+      "missing_rate": 0.914425,
+      "unique_count": 30,
+      "unique_ratio": 0.07335,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        1704.0,
+        22.0,
+        635.0,
+        1409.0,
+        956.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 5825.0,
+        "mean": 947.0857142857143,
+        "median": 629.0,
+        "std": 1286.775458528903,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 35,
+      "missing_count": 374,
+      "missing_rate": 0.914425,
+      "unique_count": 30,
+      "unique_ratio": 0.07335,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        8.0,
+        24.0,
+        17.0,
+        9.0,
+        13.0
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 33.0,
+        "mean": 17.82857142857143,
+        "median": 18.0,
+        "std": 10.02199262294948,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "fatalities_2017_2019_total",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 36,
+      "missing_count": 373,
+      "missing_rate": 0.91198,
+      "unique_count": 33,
+      "unique_ratio": 0.080685,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        5745.0,
+        136.0,
+        1897.0,
+        4337.0,
+        3198.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 19957.0,
+        "mean": 3301.777777777778,
+        "median": 1307.5,
+        "std": 4519.563841858518,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "fatalities_2017_2019_avg",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 36,
+      "missing_count": 373,
+      "missing_rate": 0.91198,
+      "unique_count": 33,
+      "unique_ratio": 0.080685,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        1915.0,
+        45.33,
+        632.33,
+        1445.67,
+        1066.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 6652.33,
+        "mean": 1100.5927777777777,
+        "median": 435.83000000000004,
+        "std": 1506.5214477779332,
+        "zero_count": 3,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "fatalities_change_2017_to_2020",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 35,
+      "missing_count": 374,
+      "missing_rate": 0.914425,
+      "unique_count": 32,
+      "unique_ratio": 0.07824,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        -108.0,
+        -12.0,
+        78.0,
+        -5.0,
+        -8.0
+      ],
+      "numeric": {
+        "min": -2798.0,
+        "max": 78.0,
+        "mean": -190.4,
+        "median": -33.0,
+        "std": 488.92957510439544,
+        "zero_count": 3,
+        "negative_count": 26
+      }
+    },
+    {
+      "column": "state",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 30,
+      "unique_ratio": 0.07335,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Tripura",
+        "Tripura",
+        "Tripura",
+        "Tripura",
+        "Tripura"
+      ],
+      "top_values": [
+        {
+          "value": "Tripura",
+          "count": 10
+        },
+        {
+          "value": "Kerala",
+          "count": 10
+        },
+        {
+          "value": "Telangana",
+          "count": 10
+        },
+        {
+          "value": "Maharastra",
+          "count": 10
+        },
+        {
+          "value": "Jammu and Kashmir",
+          "count": 10
+        },
+        {
+          "value": "Jharkhand",
+          "count": 10
+        },
+        {
+          "value": "Karnataka",
+          "count": 10
+        },
+        {
+          "value": "Andhra Pradesh",
+          "count": 10
+        },
+        {
+          "value": "Chhattishgarh",
+          "count": 10
+        },
+        {
+          "value": "Goa",
+          "count": 10
+        }
+      ]
+    },
+    {
+      "column": "district",
+      "pandas_dtype": "str",
+      "inferred_role": "text",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 138,
+      "unique_ratio": 0.337408,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "West",
+        "SPJ",
+        "West",
+        "Gomati",
+        "Dhalal"
+      ]
+    },
+    {
+      "column": "police_station",
+      "pandas_dtype": "str",
+      "inferred_role": "text",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 272,
+      "missing_count": 137,
+      "missing_rate": 0.334963,
+      "unique_count": 205,
+      "unique_ratio": 0.501222,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Amtali PS",
+        "Bisramganj",
+        "Ranirbazar PS",
+        "R.K. Pur PS",
+        "Manu PS"
+      ]
+    },
+    {
+      "column": "road_number",
+      "pandas_dtype": "str",
+      "inferred_role": "text",
+      "role_reasons": [
+        "identifier-like-name"
+      ],
+      "rows": 409,
+      "non_null": 271,
+      "missing_count": 138,
+      "missing_rate": 0.337408,
+      "unique_count": 98,
+      "unique_ratio": 0.239609,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "NH",
+        "NH",
+        "NH",
+        "NH",
+        "NH"
+      ]
+    },
+    {
+      "column": "location",
+      "pandas_dtype": "str",
+      "inferred_role": "text",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 271,
+      "unique_ratio": 0.662592,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Siddhi Ashram",
+        "Chesrimai to Puskar Bari",
+        "Bridhinagar",
+        "Chanban to rajarbag Motor Stand",
+        "S.K. Para area"
+      ]
+    },
+    {
+      "column": "start_km",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 175,
+      "missing_count": 234,
+      "missing_rate": 0.572127,
+      "unique_count": 145,
+      "unique_ratio": 0.354523,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.0,
+        0.0,
+        0.0,
+        9.75,
+        177.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1036.7,
+        "mean": 135.93650434285715,
+        "median": 62.0,
+        "std": 187.30275119037773,
+        "zero_count": 8,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "end_km",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 165,
+      "missing_count": 244,
+      "missing_rate": 0.596577,
+      "unique_count": 149,
+      "unique_ratio": 0.364303,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        10.25,
+        76.0,
+        56.0,
+        33.0,
+        35.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1037.3,
+        "mean": 145.46362581818184,
+        "median": 70.4,
+        "std": 199.85255944383343,
+        "zero_count": 1,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "accidents_2016",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 42,
+      "unique_ratio": 0.102689,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        7.0,
+        7.0,
+        6.0,
+        3.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 251.0,
+        "mean": 12.454212454212454,
+        "median": 6.0,
+        "std": 25.606444333041786,
+        "zero_count": 17,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "accidents_2017",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 266,
+      "missing_count": 143,
+      "missing_rate": 0.349633,
+      "unique_count": 41,
+      "unique_ratio": 0.100244,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        4.0,
+        3.0,
+        2.0,
+        4.0,
+        2.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 300.0,
+        "mean": 11.928571428571429,
+        "median": 6.0,
+        "std": 25.01996507373871,
+        "zero_count": 15,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "accidents_2018",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 255,
+      "missing_count": 154,
+      "missing_rate": 0.376528,
+      "unique_count": 43,
+      "unique_ratio": 0.105134,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        3.0,
+        4.0,
+        4.0,
+        2.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 224.0,
+        "mean": 11.454901960784314,
+        "median": 6.0,
+        "std": 21.72005417661826,
+        "zero_count": 11,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "total_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 82,
+      "unique_ratio": 0.200489,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        14.0,
+        14.0,
+        12.0,
+        9.0,
+        3.0
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 775.0,
+        "mean": 35.08058608058608,
+        "median": 18.0,
+        "std": 69.04203288966512,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "fatalities_2016",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 27,
+      "unique_ratio": 0.066015,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        3.0,
+        5.0,
+        2.0,
+        0.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 59.0,
+        "mean": 6.663003663003663,
+        "median": 5.0,
+        "std": 6.88748767934105,
+        "zero_count": 34,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "fatalities_2017",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 266,
+      "missing_count": 143,
+      "missing_rate": 0.349633,
+      "unique_count": 31,
+      "unique_ratio": 0.075795,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        3.0,
+        1.0,
+        2.0,
+        2.0,
+        3.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 56.0,
+        "mean": 7.075187969924812,
+        "median": 5.0,
+        "std": 7.380365650450207,
+        "zero_count": 32,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "fatalities_2018",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 255,
+      "missing_count": 154,
+      "missing_rate": 0.376528,
+      "unique_count": 30,
+      "unique_ratio": 0.07335,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        1.0,
+        0.0,
+        1.0,
+        3.0,
+        0.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 51.0,
+        "mean": 6.627450980392157,
+        "median": 5.0,
+        "std": 7.291891690213192,
+        "zero_count": 29,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "total_fatalities",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 58,
+      "unique_ratio": 0.141809,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        7.0,
+        6.0,
+        5.0,
+        5.0,
+        4.0
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 166.0,
+        "mean": 19.871794871794872,
+        "median": 16.0,
+        "std": 18.454486225309026,
+        "zero_count": 10,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "hotspot_length_km",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 162,
+      "missing_count": 247,
+      "missing_rate": 0.603912,
+      "unique_count": 35,
+      "unique_ratio": 0.085575,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 500.0,
+        "mean": 3.608703703703702,
+        "median": 0.5,
+        "std": 39.24977330533717,
+        "zero_count": 8,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "average_annual_accidents",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 88,
+      "unique_ratio": 0.215159,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        4.67,
+        4.67,
+        4.0,
+        3.0,
+        1.0
+      ],
+      "numeric": {
+        "min": 0.33,
+        "max": 258.33,
+        "mean": 12.317765567765568,
+        "median": 6.0,
+        "std": 24.83514766066818,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "average_annual_fatalities",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 67,
+      "unique_ratio": 0.163814,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        2.33,
+        2.0,
+        1.67,
+        1.67,
+        1.33
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 55.33,
+        "mean": 6.8170695970695965,
+        "median": 5.33,
+        "std": 6.31951269053823,
+        "zero_count": 10,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "fatality_rate_percent",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 181,
+      "unique_ratio": 0.442543,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        50.0,
+        42.86,
+        41.67,
+        55.56,
+        133.33
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 1700.0,
+        "mean": 118.87410256410257,
+        "median": 83.33,
+        "std": 197.7481004891771,
+        "zero_count": 10,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "accident_change_2016_to_2018",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 255,
+      "missing_count": 154,
+      "missing_rate": 0.376528,
+      "unique_count": 37,
+      "unique_ratio": 0.090465,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.0,
+        -1.0
+      ],
+      "numeric": {
+        "min": -42.0,
+        "max": 34.0,
+        "mean": -0.611764705882353,
+        "median": -1.0,
+        "std": 7.347548926003097,
+        "zero_count": 20,
+        "negative_count": 130
+      }
+    },
+    {
+      "column": "accident_change_percent",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 409,
+      "non_null": 239,
+      "missing_count": 170,
+      "missing_rate": 0.415648,
+      "unique_count": 110,
+      "unique_ratio": 0.268949,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        -57.14,
+        -42.86,
+        -33.33,
+        -33.33,
+        -100.0
+      ],
+      "numeric": {
+        "min": -100.0,
+        "max": 800.0,
+        "mean": 14.411422594142259,
+        "median": -15.38,
+        "std": 114.09148545544451,
+        "zero_count": 19,
+        "negative_count": 130
+      }
+    },
+    {
+      "column": "country",
+      "pandas_dtype": "str",
+      "inferred_role": "constant",
+      "role_reasons": [
+        "single-unique-value"
+      ],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 1,
+      "unique_ratio": 0.002445,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "India",
+        "India",
+        "India",
+        "India",
+        "India"
+      ]
+    },
+    {
+      "column": "data_source",
+      "pandas_dtype": "str",
+      "inferred_role": "constant",
+      "role_reasons": [
+        "single-unique-value"
+      ],
+      "rows": 409,
+      "non_null": 273,
+      "missing_count": 136,
+      "missing_rate": 0.332518,
+      "unique_count": 1,
+      "unique_ratio": 0.002445,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "MoRTH - Road Accidents in India 2020",
+        "MoRTH - Road Accidents in India 2020",
+        "MoRTH - Road Accidents in India 2020",
+        "MoRTH - Road Accidents in India 2020",
+        "MoRTH - Road Accidents in India 2020"
+      ]
+    }
+  ]
+}

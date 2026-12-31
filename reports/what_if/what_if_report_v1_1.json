@@ -1,0 +1,180 @@
+{
+  "engine": "ADIS What-If Scenario Engine V1.1",
+  "version": "1.1",
+  "task": "Seller forecast-value sensitivity analysis",
+  "official_forecast": {
+    "forecast_month": "2018-12-01 00:00:00",
+    "official_seller_count": 702,
+    "official_forecast_total": 224338.62833233757,
+    "calculated_seller_count": 702,
+    "calculated_forecast_total": 224803.7812613917
+  },
+  "population": {
+    "risk_sellers": 1737,
+    "final_forecast_sellers": 702,
+    "segmentation_sellers": 3095,
+    "risk_prediction_overlap": 670,
+    "risk_segmentation_overlap": 1737,
+    "prediction_segmentation_overlap": 702,
+    "full_three_way_overlap": 670,
+    "scenario_eligible_sellers": 670,
+    "risk_coverage_percent": 95.44159544159544,
+    "segment_coverage_percent": 100.0,
+    "scenario_coverage_percent": 95.44159544159544,
+    "exclusion_reasons": [
+      {
+        "exclusion_reason": "NO_RISK_SCORE",
+        "seller_count": 32
+      }
+    ]
+  },
+  "reconciliation": {
+    "seller_count_reconciles": true,
+    "forecast_total_reconciles": false,
+    "scenario_baseline_reconciles": false,
+    "official_forecast_total": 224338.62833233757,
+    "calculated_forecast_total": 224803.7812613917,
+    "forecast_difference": 465.1529290541366,
+    "forecast_difference_percent": 0.2073441085522972
+  },
+  "methodology": {
+    "scenario_shocks_percent": [
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30
+    ],
+    "risk_score_step": 25,
+    "silent_population_drop": false,
+    "explicit_exclusion_reasons": true,
+    "final_forecast_population_only": true,
+    "evaluation_fold_predictions_not_mixed": true,
+    "scenario_is_sensitivity_not_causal": true
+  },
+  "scenarios": [
+    {
+      "scenario_shock_percent": -30,
+      "scenario_total_forecast": 150691.90505839186,
+      "forecast_change_from_baseline": -64582.2450250251,
+      "forecast_change_percent": -30.000000000000004,
+      "seller_count": 670,
+      "high_risk_sellers": 502,
+      "change_in_high_risk_sellers": 216,
+      "high_plus_elevated_sellers": 619,
+      "change_in_high_plus_elevated": 117,
+      "sellers_with_risk_level_change": 384,
+      "growth_signal_sellers": 0
+    },
+    {
+      "scenario_shock_percent": -20,
+      "scenario_total_forecast": 172219.32006673358,
+      "forecast_change_from_baseline": -43054.83001668338,
+      "forecast_change_percent": -19.999999999999996,
+      "seller_count": 670,
+      "high_risk_sellers": 502,
+      "change_in_high_risk_sellers": 216,
+      "high_plus_elevated_sellers": 619,
+      "change_in_high_plus_elevated": 117,
+      "sellers_with_risk_level_change": 384,
+      "growth_signal_sellers": 0
+    },
+    {
+      "scenario_shock_percent": -10,
+      "scenario_total_forecast": 193746.73507507527,
+      "forecast_change_from_baseline": -21527.41500834169,
+      "forecast_change_percent": -9.999999999999998,
+      "seller_count": 670,
+      "high_risk_sellers": 286,
+      "change_in_high_risk_sellers": 0,
+      "high_plus_elevated_sellers": 502,
+      "change_in_high_plus_elevated": 0,
+      "sellers_with_risk_level_change": 0,
+      "growth_signal_sellers": 0
+    },
+    {
+      "scenario_shock_percent": 0,
+      "scenario_total_forecast": 215274.15008341696,
+      "forecast_change_from_baseline": 0.0,
+      "forecast_change_percent": 0.0,
+      "seller_count": 670,
+      "high_risk_sellers": 286,
+      "change_in_high_risk_sellers": 0,
+      "high_plus_elevated_sellers": 502,
+      "change_in_high_plus_elevated": 0,
+      "sellers_with_risk_level_change": 0,
+      "growth_signal_sellers": 0
+    },
+    {
+      "scenario_shock_percent": 10,
+      "scenario_total_forecast": 236801.56509175868,
+      "forecast_change_from_baseline": 21527.41500834172,
+      "forecast_change_percent": 10.00000000000001,
+      "seller_count": 670,
+      "high_risk_sellers": 286,
+      "change_in_high_risk_sellers": 0,
+      "high_plus_elevated_sellers": 502,
+      "change_in_high_plus_elevated": 0,
+      "sellers_with_risk_level_change": 0,
+      "growth_signal_sellers": 0
+    },
+    {
+      "scenario_shock_percent": 20,
+      "scenario_total_forecast": 258328.9801001004,
+      "forecast_change_from_baseline": 43054.83001668344,
+      "forecast_change_percent": 20.00000000000002,
+      "seller_count": 670,
+      "high_risk_sellers": 42,
+      "change_in_high_risk_sellers": -244,
+      "high_plus_elevated_sellers": 286,
+      "change_in_high_plus_elevated": -216,
+      "sellers_with_risk_level_change": 577,
+      "growth_signal_sellers": 670
+    },
+    {
+      "scenario_shock_percent": 30,
+      "scenario_total_forecast": 279856.39510844206,
+      "forecast_change_from_baseline": 64582.2450250251,
+      "forecast_change_percent": 30.000000000000004,
+      "seller_count": 670,
+      "high_risk_sellers": 42,
+      "change_in_high_risk_sellers": -244,
+      "high_plus_elevated_sellers": 286,
+      "change_in_high_plus_elevated": -216,
+      "sellers_with_risk_level_change": 577,
+      "growth_signal_sellers": 670
+    }
+  ],
+  "validation": {
+    "risk_input_loaded": true,
+    "prediction_input_loaded": true,
+    "segmentation_input_loaded": true,
+    "official_forecast_metadata_available": true,
+    "final_prediction_has_one_row_per_seller": true,
+    "final_seller_count_reconciles": true,
+    "final_forecast_total_reconciles": "False",
+    "no_silent_population_drop": true,
+    "scenario_population_constant": true,
+    "scenario_population_matches_eligible": true,
+    "baseline_zero_shock_reproduced": "True",
+    "scenario_value_monotonic": true,
+    "no_negative_scenario_values": "True",
+    "risk_score_range_valid": "True",
+    "risk_levels_valid": "True",
+    "seller_counts_constant": true,
+    "segment_counts_reconcile": "True",
+    "no_missing_scenario_seller_ids": "True",
+    "risk_coverage_measured": true,
+    "segment_coverage_measured": true,
+    "scenario_risk_population_valid": true,
+    "risk_coverage_above_threshold": "True",
+    "segment_coverage_above_threshold": "True",
+    "scenario_baseline_matches_full_v4": "False",
+    "scenario_percentage_changes_match": true,
+    "historical_baseline_risk_preserved": true,
+    "scenario_is_sensitivity_not_causal": true
+  },
+  "verdict": "REVIEW"
+}

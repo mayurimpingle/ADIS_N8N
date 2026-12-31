@@ -1,0 +1,146 @@
+[
+    {
+        "insight_id": "INS-001",
+        "category": "Dataset",
+        "title": "Large transactional dataset",
+        "finding": "The dataset contains a substantial number of transaction-level records across multiple analytical dimensions.",
+        "evidence": "112,650 rows and 25 columns.",
+        "importance": "Medium",
+        "recommended_investigation": "Use aggregation and segmentation to identify patterns rather than relying only on row-level analysis."
+    },
+    {
+        "insight_id": "INS-002",
+        "category": "Data Quality",
+        "title": "No missing values detected",
+        "finding": "The current analytical dataset contains no missing values.",
+        "evidence": "Missing values = 0.",
+        "importance": "High",
+        "recommended_investigation": "Continue monitoring future datasets for missing-value changes."
+    },
+    {
+        "insight_id": "INS-003",
+        "category": "Data Quality",
+        "title": "No duplicate rows detected",
+        "finding": "No completely duplicated records were detected in the dataset.",
+        "evidence": "Duplicate rows = 0.",
+        "importance": "Medium",
+        "recommended_investigation": "Continue checking business-key duplicates separately from exact row duplication."
+    },
+    {
+        "insight_id": "INS-004",
+        "category": "Orders",
+        "title": "Most orders contain a small number of items",
+        "finding": "The transaction-level dataset contains approximately 1.14 order-item records per unique order.",
+        "evidence": "112,650 order-item records across 98,666 unique orders; ratio = 1.1417.",
+        "importance": "Medium",
+        "recommended_investigation": "Investigate the distribution of items per order to determine whether multi-item orders form a distinct customer segment."
+    },
+    {
+        "insight_id": "INS-005",
+        "category": "Financial",
+        "title": "Price distribution is right-skewed",
+        "finding": "The average product price is substantially above the median, indicating that higher-priced observations are pulling the mean upward.",
+        "evidence": "Average price = 120.65; median price = 74.99; mean/median ratio = 1.61.",
+        "importance": "High",
+        "recommended_investigation": "Investigate price segments and high-value products to determine which observations drive the skew."
+    },
+    {
+        "insight_id": "INS-006",
+        "category": "Financial",
+        "title": "Transaction values show substantial skew",
+        "finding": "Average transaction value is above median transaction value, indicating that relatively high-value transactions increase the average.",
+        "evidence": "Average transaction value = 140.64; median = 92.32.",
+        "importance": "High",
+        "recommended_investigation": "Compare transaction-value segments and seller groups to identify the sources of high-value transactions."
+    },
+    {
+        "insight_id": "INS-007",
+        "category": "Financial",
+        "title": "Large price range detected",
+        "finding": "The dataset contains a wide range of product prices.",
+        "evidence": "Minimum price = 0.85; maximum price = 6735.0.",
+        "importance": "Medium",
+        "recommended_investigation": "Investigate premium-priced products and their contribution to total transaction value."
+    },
+    {
+        "insight_id": "INS-008",
+        "category": "Logistics",
+        "title": "Freight represents a measurable transaction cost",
+        "finding": "Freight contributes a meaningful portion of the average transaction value.",
+        "evidence": "Average freight value = 19.99.",
+        "importance": "Medium",
+        "recommended_investigation": "Compare freight burden across price segments and sellers."
+    },
+    {
+        "insight_id": "INS-009",
+        "category": "Logistics",
+        "title": "Freight accounts for a notable share of value",
+        "finding": "Freight represents a substantial percentage of total item value on average.",
+        "evidence": "Average freight percentage = 21.34%.",
+        "importance": "High",
+        "recommended_investigation": "Investigate whether freight burden varies systematically by product price segment or seller."
+    },
+    {
+        "insight_id": "INS-010",
+        "category": "Transaction Mix",
+        "title": "High-value transactions form a defined segment",
+        "finding": "The feature-engineering engine identifies the highest-value 10% of transactions as high-value transactions.",
+        "evidence": "11,265 transactions; rate = 10.0%.",
+        "importance": "High",
+        "recommended_investigation": "Compare high-value transactions against seller, product, freight and order-size characteristics."
+    },
+    {
+        "insight_id": "INS-011",
+        "category": "Seller Concentration",
+        "title": "Transaction value is concentrated among a subset of sellers",
+        "finding": "A relatively small segment of sellers accounts for a large share of total transaction value.",
+        "evidence": "3,095 unique sellers; top 10% of sellers account for 66.76% of transaction value.",
+        "importance": "High",
+        "recommended_investigation": "Investigate whether concentration is driven by seller order volume, product mix, or higher transaction values."
+    },
+    {
+        "insight_id": "INS-012",
+        "category": "Relationship",
+        "title": "freight_value and total_item_value relationship",
+        "finding": "The variables show a moderate positive association.",
+        "evidence": "Correlation = 0.4817.",
+        "importance": "Medium",
+        "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+    },
+    {
+        "insight_id": "INS-013",
+        "category": "Relationship",
+        "title": "price and freight_percentage relationship",
+        "finding": "The variables show a moderate negative association.",
+        "evidence": "Correlation = -0.4303.",
+        "importance": "Medium",
+        "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+    },
+    {
+        "insight_id": "INS-014",
+        "category": "Relationship",
+        "title": "price and freight_value relationship",
+        "finding": "The variables show a moderate positive association.",
+        "evidence": "Correlation = 0.4142.",
+        "importance": "Medium",
+        "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+    },
+    {
+        "insight_id": "INS-015",
+        "category": "Relationship",
+        "title": "total_item_value and freight_percentage relationship",
+        "finding": "The variables show a moderate negative association.",
+        "evidence": "Correlation = -0.4056.",
+        "importance": "Medium",
+        "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+    },
+    {
+        "insight_id": "INS-TIME",
+        "category": "Time",
+        "title": "Longitudinal transaction coverage available",
+        "finding": "The dataset provides 1486 days of temporal coverage.",
+        "evidence": "2016-08-10 10:34:01 to 2020-09-04 22:35:08.",
+        "importance": "Medium",
+        "recommended_investigation": "Use time-based aggregation to investigate monthly, quarterly and seasonal changes."
+    }
+]

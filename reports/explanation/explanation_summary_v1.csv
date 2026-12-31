@@ -1,0 +1,10 @@
+metric,value
+decision_rows,3095
+strong_evidence_explanations,476
+moderate_evidence_explanations,369
+limited_evidence_explanations,480
+no_evidence_explanations,1770
+human_approval_explanations,845
+human_review_explanations,1770
+forecast_covered,719
+what_if_covered,697

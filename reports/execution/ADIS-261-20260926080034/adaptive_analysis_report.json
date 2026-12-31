@@ -1,0 +1,300 @@
+{
+  "execution_engine_version": "V1.0",
+  "run_id": "ADIS-261-20260926080034",
+  "status": "SUCCESS",
+  "executed_at": "2026-09-26T08:00:49.358226+00:00",
+  "dataset": {
+    "rows": 750,
+    "columns": 19
+  },
+  "route": {
+    "route_name": "CLASSIFICATION",
+    "analysis_family": "supervised_classification_candidate",
+    "recommended_engines": [
+      "profiling",
+      "quality",
+      "cleaning",
+      "features",
+      "eda",
+      "kpi",
+      "hypothesis",
+      "anomaly",
+      "root_cause",
+      "critic",
+      "segmentation",
+      "decision",
+      "explanation"
+    ]
+  },
+  "modules": [
+    {
+      "module": "quality",
+      "status": "PASS",
+      "duration_seconds": 0.0523,
+      "rows_processed": 750,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-261-20260926080034\\quality_summary.json",
+      "error": null
+    },
+    {
+      "module": "numeric_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0701,
+      "rows_processed": 750,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-261-20260926080034\\numeric_summary.csv",
+      "error": null
+    },
+    {
+      "module": "categorical_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0488,
+      "rows_processed": 750,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-261-20260926080034\\categorical_summary.csv",
+      "error": null
+    },
+    {
+      "module": "datetime_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.029,
+      "rows_processed": 750,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-261-20260926080034\\datetime_summary.csv",
+      "error": null
+    },
+    {
+      "module": "correlation_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0345,
+      "rows_processed": 750,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-261-20260926080034\\correlations.csv",
+      "error": null
+    },
+    {
+      "module": "target_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0125,
+      "rows_processed": 750,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-261-20260926080034\\target_analysis.csv",
+      "error": null
+    },
+    {
+      "module": "anomaly_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0489,
+      "rows_processed": 750,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-261-20260926080034\\anomaly_summary.csv",
+      "error": null
+    }
+  ],
+  "artifacts": {
+    "quality": {
+      "rows": 750,
+      "columns": 19,
+      "missing_cells": 51,
+      "missing_rate": 0.003578947368421053,
+      "duplicate_rows": 0,
+      "constant_columns": 0,
+      "all_null_columns": 0
+    },
+    "numeric": {
+      "numeric_columns": [
+        "units",
+        "unit_price",
+        "discount_pct",
+        "shipping_cost",
+        "customer_satisfaction",
+        "delivery_days",
+        "support_tickets",
+        "gross_value",
+        "discount_amount",
+        "net_value"
+      ]
+    },
+    "categorical": {
+      "categorical_columns": [
+        "transaction_id",
+        "customer_id",
+        "transaction_date",
+        "region",
+        "channel",
+        "customer_segment",
+        "product",
+        "payment_method",
+        "status"
+      ]
+    },
+    "datetime": {
+      "datetime_columns": [
+        "transaction_date"
+      ],
+      "detected": true
+    },
+    "correlations": {
+      "strong_pairs": [
+        {
+          "column_a": "gross_value",
+          "column_b": "net_value",
+          "spearman_correlation": 0.9952283500174066,
+          "absolute_correlation": 0.9952283500174066
+        },
+        {
+          "column_a": "unit_price",
+          "column_b": "gross_value",
+          "spearman_correlation": 0.8108000826199245,
+          "absolute_correlation": 0.8108000826199245
+        },
+        {
+          "column_a": "unit_price",
+          "column_b": "net_value",
+          "spearman_correlation": 0.8058091272498079,
+          "absolute_correlation": 0.8058091272498079
+        },
+        {
+          "column_a": "discount_pct",
+          "column_b": "discount_amount",
+          "spearman_correlation": 0.6673418663761804,
+          "absolute_correlation": 0.6673418663761804
+        },
+        {
+          "column_a": "gross_value",
+          "column_b": "discount_amount",
+          "spearman_correlation": 0.6212145069820801,
+          "absolute_correlation": 0.6212145069820801
+        },
+        {
+          "column_a": "discount_amount",
+          "column_b": "net_value",
+          "spearman_correlation": 0.5565863535541091,
+          "absolute_correlation": 0.5565863535541091
+        },
+        {
+          "column_a": "unit_price",
+          "column_b": "discount_amount",
+          "spearman_correlation": 0.5179173233309907,
+          "absolute_correlation": 0.5179173233309907
+        },
+        {
+          "column_a": "units",
+          "column_b": "gross_value",
+          "spearman_correlation": 0.49621196318823746,
+          "absolute_correlation": 0.49621196318823746
+        },
+        {
+          "column_a": "units",
+          "column_b": "net_value",
+          "spearman_correlation": 0.4958494293585069,
+          "absolute_correlation": 0.4958494293585069
+        }
+      ]
+    },
+    "target": {
+      "targets_reviewed": [
+        "status",
+        "channel",
+        "customer_satisfaction",
+        "customer_segment",
+        "payment_method"
+      ]
+    },
+    "anomalies": {
+      "columns_with_outliers": 9,
+      "top_anomaly_signals": [
+        {
+          "column": "discount_amount",
+          "q1": 5.825,
+          "q3": 23.7175,
+          "lower_bound": -21.013750000000005,
+          "upper_bound": 50.556250000000006,
+          "outlier_count": 53,
+          "outlier_rate": 0.07066666666666667
+        },
+        {
+          "column": "gross_value",
+          "q1": 88.6425,
+          "q3": 235.4325,
+          "lower_bound": -131.54250000000002,
+          "upper_bound": 455.61750000000006,
+          "outlier_count": 46,
+          "outlier_rate": 0.06133333333333333
+        },
+        {
+          "column": "net_value",
+          "q1": 79.1125,
+          "q3": 215.5725,
+          "lower_bound": -125.57749999999997,
+          "upper_bound": 420.26249999999993,
+          "outlier_count": 42,
+          "outlier_rate": 0.056
+        },
+        {
+          "column": "unit_price",
+          "q1": 25.3375,
+          "q3": 63.67,
+          "lower_bound": -32.16125,
+          "upper_bound": 121.16875,
+          "outlier_count": 30,
+          "outlier_rate": 0.04
+        },
+        {
+          "column": "shipping_cost",
+          "q1": 4.1525,
+          "q3": 10.524999999999999,
+          "lower_bound": -5.406249999999998,
+          "upper_bound": 20.083749999999995,
+          "outlier_count": 29,
+          "outlier_rate": 0.03866666666666667
+        },
+        {
+          "column": "discount_pct",
+          "q1": 5.465,
+          "q3": 14.305,
+          "lower_bound": -7.795,
+          "upper_bound": 27.564999999999998,
+          "outlier_count": 4,
+          "outlier_rate": 0.005383580080753701
+        },
+        {
+          "column": "delivery_days",
+          "q1": 3.2,
+          "q3": 5.8,
+          "lower_bound": -0.6999999999999993,
+          "upper_bound": 9.7,
+          "outlier_count": 3,
+          "outlier_rate": 0.0040595399188092015
+        },
+        {
+          "column": "units",
+          "q1": 3.0,
+          "q3": 5.0,
+          "lower_bound": 0.0,
+          "upper_bound": 8.0,
+          "outlier_count": 3,
+          "outlier_rate": 0.004
+        },
+        {
+          "column": "support_tickets",
+          "q1": 0.0,
+          "q3": 2.0,
+          "lower_bound": -3.0,
+          "upper_bound": 5.0,
+          "outlier_count": 3,
+          "outlier_rate": 0.004
+        },
+        {
+          "column": "customer_satisfaction",
+          "q1": 3.0,
+          "q3": 8.0,
+          "lower_bound": -4.5,
+          "upper_bound": 15.5,
+          "outlier_count": 0,
+          "outlier_rate": 0.0
+        }
+      ]
+    }
+  },
+  "governance": {
+    "dataset_adaptive": true,
+    "ecommerce_specific_modules_used": false,
+    "llm_calculations_used": false,
+    "calculations_engine_owned": true
+  },
+  "duration_seconds": 0.3548
+}

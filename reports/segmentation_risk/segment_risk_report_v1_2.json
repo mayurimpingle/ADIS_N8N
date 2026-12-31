@@ -1,0 +1,93 @@
+{
+  "engine": "ADIS Segment Risk Detection Engine",
+  "version": "1.2",
+  "method": "Seller behavioral deterioration and growth signal detection",
+  "business_period": {
+    "start": "2016-08-01",
+    "end": "2018-12-01",
+    "months": 29
+  },
+  "population": {
+    "segmented_sellers": 3095,
+    "history_eligible_sellers": 1737,
+    "risk_scored_sellers": 1737,
+    "unscored_sellers": 1358,
+    "prediction_matched_sellers": 1168,
+    "prediction_missing_sellers": 569
+  },
+  "coverage": {
+    "seller_coverage_percent": 56.12277867528272,
+    "prediction_match_percent": 67.24237190558433,
+    "forecast_signal_coverage_percent": 67.24237190558433,
+    "minimum_required_seller_coverage_percent": 50.0,
+    "minimum_required_prediction_match_percent": 90.0,
+    "exclusion_reasons": {
+      "INSUFFICIENT_HISTORY": 1358
+    }
+  },
+  "risk_results": {
+    "sellers_analyzed": 1737,
+    "high_risk": 332,
+    "elevated_risk": 577,
+    "watch": 455,
+    "stable": 373,
+    "growth_signal_sellers": 910,
+    "forecast_supported_sellers": 1168,
+    "mean_risk_score": 37.80944156591825
+  },
+  "methodology": {
+    "minimum_history_months": 4,
+    "value_decline_threshold": -0.2,
+    "order_decline_threshold": -0.2,
+    "latest_value_decline_threshold": -0.3,
+    "forecast_below_recent_3m_threshold": -0.15,
+    "peak_gap_is_context_only": true,
+    "risk_score_definition": "4 deterioration signals x 25",
+    "growth_score_definition": "3 growth signals, equally weighted",
+    "coverage_governance": true,
+    "prediction_coverage_is_governed": true,
+    "historical_risk_scoring_requires_prediction": false
+  },
+  "population_reconciliation": {
+    "segmented_sellers": 3095,
+    "history_eligible_sellers": 1737,
+    "risk_scored_sellers": 1737,
+    "unscored_sellers": 1358,
+    "prediction_matched_sellers": 1168,
+    "prediction_missing_sellers": 569,
+    "risk_population_matches_history_rule": true,
+    "risk_population_subset_of_segmentation": true
+  },
+  "validation": {
+    "checks": {
+      "segmentation_v2_loaded": true,
+      "prediction_v4_loaded": true,
+      "historical_behavior_loaded": true,
+      "continuous_period_only": true,
+      "segmentation_seller_ids_unique": true,
+      "risk_population_subset_of_segmentation": true,
+      "risk_population_matches_history_rule": true,
+      "risk_score_range_valid": "True",
+      "growth_score_range_valid": "True",
+      "risk_levels_valid": "True",
+      "no_missing_seller_ids": "True",
+      "multiple_segments": true,
+      "minimum_history_rule_applied": "True",
+      "no_negative_predictions": "True",
+      "prediction_seller_ids_unique": true,
+      "prediction_coverage_measured": true,
+      "seller_count_reconciles": true,
+      "history_population_reconciles": true,
+      "exclusion_count_reconciles": true,
+      "minimum_seller_coverage": true,
+      "prediction_match_adequate_for_scored_sellers": false,
+      "multiple_risk_levels": true,
+      "prediction_coverage_not_overstated": true,
+      "seller_coverage_not_overstated": true
+    },
+    "passed": 23,
+    "total": 24,
+    "pass_rate_percent": 95.83333333333334
+  },
+  "verdict": "ACCEPT_WITH_MONITORING"
+}

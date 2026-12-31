@@ -1,0 +1,445 @@
+{
+  "execution_engine_version": "V1.0",
+  "run_id": "ADIS-256-20260925230750",
+  "status": "SUCCESS",
+  "executed_at": "2026-09-25T23:07:55.564261+00:00",
+  "dataset": {
+    "rows": 409,
+    "columns": 100
+  },
+  "route": {
+    "route_name": "CLASSIFICATION",
+    "analysis_family": "supervised_classification_candidate",
+    "recommended_engines": [
+      "profiling",
+      "quality",
+      "cleaning",
+      "features",
+      "eda",
+      "kpi",
+      "hypothesis",
+      "anomaly",
+      "root_cause",
+      "critic",
+      "segmentation",
+      "decision",
+      "explanation"
+    ]
+  },
+  "modules": [
+    {
+      "module": "quality",
+      "status": "PASS",
+      "duration_seconds": 0.0228,
+      "rows_processed": 409,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-256-20260925230750\\quality_summary.json",
+      "error": null
+    },
+    {
+      "module": "numeric_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0553,
+      "rows_processed": 409,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-256-20260925230750\\numeric_summary.csv",
+      "error": null
+    },
+    {
+      "module": "categorical_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0145,
+      "rows_processed": 409,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-256-20260925230750\\categorical_summary.csv",
+      "error": null
+    },
+    {
+      "module": "datetime_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0013,
+      "rows_processed": 409,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-256-20260925230750\\datetime_summary.csv",
+      "error": null
+    },
+    {
+      "module": "correlation_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.1169,
+      "rows_processed": 409,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-256-20260925230750\\correlations.csv",
+      "error": null
+    },
+    {
+      "module": "target_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0034,
+      "rows_processed": 409,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-256-20260925230750\\target_analysis.csv",
+      "error": null
+    },
+    {
+      "module": "anomaly_analysis",
+      "status": "PASS",
+      "duration_seconds": 0.0865,
+      "rows_processed": 409,
+      "output": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\execution\\ADIS-256-20260925230750\\anomaly_summary.csv",
+      "error": null
+    }
+  ],
+  "artifacts": {
+    "quality": {
+      "rows": 409,
+      "columns": 100,
+      "missing_cells": 29537,
+      "missing_rate": 0.7221760391198044,
+      "duplicate_rows": 0,
+      "constant_columns": 0,
+      "all_null_columns": 0
+    },
+    "numeric": {
+      "numeric_columns": [
+        "record_id",
+        "traffic_light_signal_total_number_of_accidents",
+        "traffic_light_signal_persons_killed",
+        "traffic_light_signal_persons_injured_greviously_injured",
+        "traffic_light_signal_persons_injured_minor_injury",
+        "traffic_light_signal_persons_injured_total_injured",
+        "police_controlled_total_number_of_accidents",
+        "police_controlled_persons_killed",
+        "police_controlled_persons_injured_greviously_injured",
+        "police_controlled_persons_injured_minor_injury",
+        "police_controlled_persons_injured_total_injured",
+        "stop_sign_total_number_of_accidents",
+        "stop_sign_persons_killed",
+        "stop_sign_persons_injured_greviously_injured",
+        "stop_sign_persons_injured_minor_injury",
+        "stop_sign_persons_injured_total_injured",
+        "flashing_signal_blinker_total_number_of_accidents",
+        "flashing_signal_blinker_persons_killed",
+        "flashing_signal_blinker_persons_injured_greviously_injured",
+        "flashing_signal_blinker_persons_injured_minor_injury",
+        "flashing_signal_blinker_persons_injured_total_injured",
+        "uncontrolled_total_number_of_accidents_number",
+        "uncontrolled_total_number_of_accidents_rank",
+        "uncontrolled_persons_killed_number",
+        "uncontrolled_persons_killed_rank",
+        "uncontrolled_persons_injured_greviously_injured",
+        "uncontrolled_persons_injured_minor_injury",
+        "uncontrolled_persons_injured_total_injured",
+        "others_total_number_of_accidents",
+        "others_persons_killed",
+        "others_persons_injured_greviously_injured",
+        "others_persons_injured_minor_injury",
+        "others_persons_injured_total_injured",
+        "grand_total_accidents",
+        "grand_total_fatalities",
+        "grand_total_injuries",
+        "over_speeding_number_of_accidents_number",
+        "over_speeding_number_of_accidents_rank",
+        "over_speeding_persons_killed_number",
+        "over_speeding_persons_killed_rank",
+        "over_speeding_persons_injured_greviously_injured",
+        "over_speeding_persons_injured_minor_injury",
+        "over_speeding_persons_injured_total_injured",
+        "drunken_driving_consumption_of_alcohol_and_drug_number_of_accidents",
+        "drunken_driving_consumption_of_alcohol_and_drug_persons_killed",
+        "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_greviously_injured",
+        "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_minor_injury",
+        "drunken_driving_consumption_of_alcohol_and_drug_persons_injured_total_injured",
+        "driving_on_wrong_side_number_of_accidents",
+        "driving_on_wrong_side_persons_killed",
+        "driving_on_wrong_side_persons_injured_greviously_injured",
+        "driving_on_wrong_side_persons_injured_minor_injury",
+        "driving_on_wrong_side_persons_injured_total_injured",
+        "jumping_red_light_number_of_accidents",
+        "jumping_red_light_persons_killed",
+        "jumping_red_light_persons_injured_greviously_injured",
+        "jumping_red_light_persons_injured_minor_injury",
+        "jumping_red_light_persons_injured_total_injured",
+        "use_of_mobile_phone_number_of_accidents",
+        "use_of_mobile_phone_persons_killed",
+        "use_of_mobile_phone_persons_injured_greviously_injured",
+        "use_of_mobile_phone_persons_injured_minor_injury",
+        "use_of_mobile_phone_persons_injured_total_injured",
+        "others_number_of_accidents",
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+        "fatalities_2017_2019_total",
+        "fatalities_2017_2019_avg",
+        "fatalities_change_2017_to_2020",
+        "start_km",
+        "end_km",
+        "accidents_2016",
+        "accidents_2017",
+        "accidents_2018",
+        "total_accidents",
+        "fatalities_2016",
+        "fatalities_2017",
+        "fatalities_2018",
+        "total_fatalities",
+        "hotspot_length_km",
+        "average_annual_accidents",
+        "average_annual_fatalities",
+        "fatality_rate_percent",
+        "accident_change_2016_to_2018",
+        "accident_change_percent"
+      ]
+    },
+    "categorical": {
+      "categorical_columns": [
+        "million_plus_cities",
+        "dataset_type",
+        "geography_level",
+        "risk_category",
+        "states_uts",
+        "state",
+        "district",
+        "police_station",
+        "road_number",
+        "location",
+        "country",
+        "data_source"
+      ]
+    },
+    "datetime": {
+      "datetime_columns": [],
+      "detected": false
+    },
+    "correlations": {
+      "strong_pairs": [
+        {
+          "column_a": "uncontrolled_total_number_of_accidents_number",
+          "column_b": "uncontrolled_total_number_of_accidents_rank",
+          "spearman_correlation": -1.0,
+          "absolute_correlation": 1.0
+        },
+        {
+          "column_a": "uncontrolled_persons_killed_number",
+          "column_b": "uncontrolled_persons_killed_rank",
+          "spearman_correlation": -1.0,
+          "absolute_correlation": 1.0
+        },
+        {
+          "column_a": "over_speeding_number_of_accidents_number",
+          "column_b": "over_speeding_number_of_accidents_rank",
+          "spearman_correlation": -1.0,
+          "absolute_correlation": 1.0
+        },
+        {
+          "column_a": "over_speeding_persons_killed_number",
+          "column_b": "over_speeding_persons_killed_rank",
+          "spearman_correlation": -1.0,
+          "absolute_correlation": 1.0
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+          "column_b": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+          "spearman_correlation": -1.0,
+          "absolute_correlation": 1.0
+        },
+        {
+          "column_a": "fatalities_2017_2019_total",
+          "column_b": "fatalities_2017_2019_avg",
+          "spearman_correlation": 1.0,
+          "absolute_correlation": 1.0
+        },
+        {
+          "column_a": "start_km",
+          "column_b": "end_km",
+          "spearman_correlation": 0.9983930792351984,
+          "absolute_correlation": 0.9983930792351984
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+          "column_b": "fatalities_2017_2019_total",
+          "spearman_correlation": 0.9933672504336573,
+          "absolute_correlation": 0.9933672504336573
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+          "column_b": "fatalities_2017_2019_avg",
+          "spearman_correlation": 0.9933672504336573,
+          "absolute_correlation": 0.9933672504336573
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+          "column_b": "fatalities_2017_2019_total",
+          "spearman_correlation": 0.9927854387483749,
+          "absolute_correlation": 0.9927854387483749
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+          "column_b": "fatalities_2017_2019_avg",
+          "spearman_correlation": 0.9927854387483749,
+          "absolute_correlation": 0.9927854387483749
+        },
+        {
+          "column_a": "others_persons_injured_total_injured",
+          "column_b": "others_number_of_accidents",
+          "spearman_correlation": 0.9908211606790367,
+          "absolute_correlation": 0.9908211606790367
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+          "column_b": "fatalities_2017_2019_total",
+          "spearman_correlation": 0.9906546685972034,
+          "absolute_correlation": 0.9906546685972034
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+          "column_b": "fatalities_2017_2019_avg",
+          "spearman_correlation": 0.9906546685972034,
+          "absolute_correlation": 0.9906546685972034
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+          "column_b": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+          "spearman_correlation": 0.9899775819154005,
+          "absolute_correlation": 0.9899775819154005
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+          "column_b": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+          "spearman_correlation": -0.9899775819154005,
+          "absolute_correlation": 0.9899775819154005
+        },
+        {
+          "column_a": "traffic_light_signal_total_number_of_accidents",
+          "column_b": "traffic_light_signal_persons_injured_total_injured",
+          "spearman_correlation": 0.9892561274722385,
+          "absolute_correlation": 0.9892561274722385
+        },
+        {
+          "column_a": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+          "column_b": "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+          "spearman_correlation": 0.9882110929436089,
+          "absolute_correlation": 0.9882110929436089
+        },
+        {
+          "column_a": "total_accidents",
+          "column_b": "average_annual_accidents",
+          "spearman_correlation": 0.9869518662287935,
+          "absolute_correlation": 0.9869518662287935
+        },
+        {
+          "column_a": "total_fatalities",
+          "column_b": "average_annual_fatalities",
+          "spearman_correlation": 0.9849643925555557,
+          "absolute_correlation": 0.9849643925555557
+        }
+      ]
+    },
+    "target": {
+      "targets_reviewed": [
+        "risk_category",
+        "jumping_red_light_number_of_accidents",
+        "use_of_mobile_phone_number_of_accidents",
+        "accident_change_2016_to_2018",
+        "accident_change_percent"
+      ]
+    },
+    "anomalies": {
+      "columns_with_outliers": 82,
+      "top_anomaly_signals": [
+        {
+          "column": "drunken_driving_consumption_of_alcohol_and_drug_persons_killed",
+          "q1": 0.0,
+          "q3": 7.0,
+          "lower_bound": -10.5,
+          "upper_bound": 17.5,
+          "outlier_count": 11,
+          "outlier_rate": 0.22
+        },
+        {
+          "column": "use_of_mobile_phone_persons_injured_minor_injury",
+          "q1": 0.0,
+          "q3": 1.0,
+          "lower_bound": -1.5,
+          "upper_bound": 2.5,
+          "outlier_count": 11,
+          "outlier_rate": 0.22
+        },
+        {
+          "column": "use_of_mobile_phone_persons_injured_total_injured",
+          "q1": 0.0,
+          "q3": 2.75,
+          "lower_bound": -4.125,
+          "upper_bound": 6.875,
+          "outlier_count": 11,
+          "outlier_rate": 0.22
+        },
+        {
+          "column": "jumping_red_light_persons_injured_minor_injury",
+          "q1": 0.0,
+          "q3": 2.75,
+          "lower_bound": -4.125,
+          "upper_bound": 6.875,
+          "outlier_count": 10,
+          "outlier_rate": 0.2
+        },
+        {
+          "column": "use_of_mobile_phone_number_of_accidents",
+          "q1": 0.0,
+          "q3": 7.75,
+          "lower_bound": -11.625,
+          "upper_bound": 19.375,
+          "outlier_count": 10,
+          "outlier_rate": 0.2
+        },
+        {
+          "column": "use_of_mobile_phone_persons_killed",
+          "q1": 0.0,
+          "q3": 2.0,
+          "lower_bound": -3.0,
+          "upper_bound": 5.0,
+          "outlier_count": 10,
+          "outlier_rate": 0.2
+        },
+        {
+          "column": "hotspot_length_km",
+          "q1": 0.400000000000027,
+          "q3": 0.5,
+          "lower_bound": 0.2500000000000675,
+          "upper_bound": 0.6499999999999595,
+          "outlier_count": 30,
+          "outlier_rate": 0.18518518518518517
+        },
+        {
+          "column": "police_controlled_persons_injured_minor_injury",
+          "q1": 0.0,
+          "q3": 14.5,
+          "lower_bound": -21.75,
+          "upper_bound": 36.25,
+          "outlier_count": 9,
+          "outlier_rate": 0.18
+        },
+        {
+          "column": "jumping_red_light_persons_killed",
+          "q1": 0.0,
+          "q3": 2.0,
+          "lower_bound": -3.0,
+          "upper_bound": 5.0,
+          "outlier_count": 9,
+          "outlier_rate": 0.18
+        },
+        {
+          "column": "use_of_mobile_phone_persons_injured_greviously_injured",
+          "q1": 0.0,
+          "q3": 1.0,
+          "lower_bound": -1.5,
+          "upper_bound": 2.5,
+          "outlier_count": 9,
+          "outlier_rate": 0.18
+        }
+      ]
+    }
+  },
+  "governance": {
+    "dataset_adaptive": true,
+    "ecommerce_specific_modules_used": false,
+    "llm_calculations_used": false,
+    "calculations_engine_owned": true
+  },
+  "duration_seconds": 0.3246
+}

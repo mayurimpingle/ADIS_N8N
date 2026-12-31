@@ -1,0 +1,1520 @@
+{
+    "report_metadata": {
+        "report_name": "ADIS Automated Analysis Report",
+        "generated_at": "2026-09-24T01:57:38",
+        "engine": "ADIS",
+        "version": "1.0"
+    },
+    "executive_summary": [
+        "ADIS analyzed 112,650 records across 25 columns.",
+        "The dataset contains 98,666 unique orders, 32,951 unique products and 3,095 unique sellers.",
+        "Total transaction value is 15,843,553.24.",
+        "High-value transactions represent 10.0% of records.",
+        "The top 10% of sellers account for 66.76% of transaction value.",
+        "Average freight represents 21.34% of total item value.",
+        "ADIS generated 16 structured analytical insights."
+    ],
+    "dataset_overview": {
+        "rows": 112650,
+        "columns": 25,
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "numeric_columns": [
+            "order_item_id",
+            "price",
+            "freight_value",
+            "shipping_limit_year",
+            "shipping_limit_month",
+            "shipping_limit_quarter",
+            "shipping_limit_day",
+            "shipping_limit_day_of_week",
+            "shipping_limit_week_of_year",
+            "shipping_limit_hour",
+            "total_item_value",
+            "freight_to_price_ratio",
+            "freight_percentage",
+            "items_per_order",
+            "seller_order_count"
+        ],
+        "categorical_columns": [],
+        "date_columns": [
+            "shipping_limit_date"
+        ]
+    },
+    "data_quality": {
+        "missing_values": 0,
+        "duplicate_rows": 0,
+        "cleaning_actions": 4
+    },
+    "kpis": [
+        {
+            "kpi": "Total Rows",
+            "value": 112650,
+            "category": "Dataset",
+            "description": "Total number of records in the dataset",
+            "source_columns": ""
+        },
+        {
+            "kpi": "Total Columns",
+            "value": 25,
+            "category": "Dataset",
+            "description": "Total number of columns in the dataset",
+            "source_columns": ""
+        },
+        {
+            "kpi": "Missing Values",
+            "value": 0,
+            "category": "Data Quality",
+            "description": "Total missing values across the dataset",
+            "source_columns": ""
+        },
+        {
+            "kpi": "Duplicate Rows",
+            "value": 0,
+            "category": "Data Quality",
+            "description": "Total completely duplicated rows",
+            "source_columns": ""
+        },
+        {
+            "kpi": "Unique Orders",
+            "value": 98666,
+            "category": "Orders",
+            "description": "Number of unique orders",
+            "source_columns": "order_id"
+        },
+        {
+            "kpi": "Average Items per Order",
+            "value": 1.1417,
+            "category": "Orders",
+            "description": "Average number of order items per order",
+            "source_columns": "order_id, order_item_id"
+        },
+        {
+            "kpi": "Unique Products",
+            "value": 32951,
+            "category": "Products",
+            "description": "Number of unique products",
+            "source_columns": "product_id"
+        },
+        {
+            "kpi": "Unique Sellers",
+            "value": 3095,
+            "category": "Sellers",
+            "description": "Number of unique sellers",
+            "source_columns": "seller_id"
+        },
+        {
+            "kpi": "Average Price",
+            "value": 120.65,
+            "category": "Financial",
+            "description": "Average product price",
+            "source_columns": "price"
+        },
+        {
+            "kpi": "Median Price",
+            "value": 74.99,
+            "category": "Financial",
+            "description": "Median product price",
+            "source_columns": "price"
+        },
+        {
+            "kpi": "Minimum Price",
+            "value": 0.85,
+            "category": "Financial",
+            "description": "Minimum observed product price",
+            "source_columns": "price"
+        },
+        {
+            "kpi": "Maximum Price",
+            "value": 6735.0,
+            "category": "Financial",
+            "description": "Maximum observed product price",
+            "source_columns": "price"
+        },
+        {
+            "kpi": "Average Freight Value",
+            "value": 19.99,
+            "category": "Logistics",
+            "description": "Average freight cost per order item",
+            "source_columns": "freight_value"
+        },
+        {
+            "kpi": "Median Freight Value",
+            "value": 16.26,
+            "category": "Logistics",
+            "description": "Median freight cost per order item",
+            "source_columns": "freight_value"
+        },
+        {
+            "kpi": "Maximum Freight Value",
+            "value": 409.68,
+            "category": "Logistics",
+            "description": "Maximum observed freight cost",
+            "source_columns": "freight_value"
+        },
+        {
+            "kpi": "Total Transaction Value",
+            "value": 15843553.24,
+            "category": "Financial",
+            "description": "Sum of product price and freight across all records",
+            "source_columns": "total_item_value"
+        },
+        {
+            "kpi": "Average Transaction Value",
+            "value": 140.64,
+            "category": "Financial",
+            "description": "Average product plus freight value",
+            "source_columns": "total_item_value"
+        },
+        {
+            "kpi": "Median Transaction Value",
+            "value": 92.32,
+            "category": "Financial",
+            "description": "Median product plus freight value",
+            "source_columns": "total_item_value"
+        },
+        {
+            "kpi": "Average Freight to Price Ratio",
+            "value": 0.3209,
+            "category": "Logistics",
+            "description": "Average freight cost relative to product price",
+            "source_columns": "freight_to_price_ratio"
+        },
+        {
+            "kpi": "Average Freight Percentage",
+            "value": 21.34,
+            "category": "Logistics",
+            "description": "Average freight percentage of total item value",
+            "source_columns": "freight_percentage"
+        },
+        {
+            "kpi": "High Value Transactions",
+            "value": 11265,
+            "category": "Transaction Mix",
+            "description": "Number of transactions at or above the 90th percentile",
+            "source_columns": "high_value_flag"
+        },
+        {
+            "kpi": "High Value Transaction Rate",
+            "value": 10.0,
+            "category": "Transaction Mix",
+            "description": "Percentage of transactions classified as high value",
+            "source_columns": "high_value_flag"
+        },
+        {
+            "kpi": "Top 10 Percent Seller Value Concentration",
+            "value": 66.76,
+            "category": "Seller Concentration",
+            "description": "Percentage of transaction value generated by the top 10 percent of sellers",
+            "source_columns": "seller_id, total_item_value"
+        },
+        {
+            "kpi": "shipping_limit_date Coverage Days",
+            "value": 1486,
+            "category": "Time",
+            "description": "Number of days covered by shipping_limit_date",
+            "source_columns": "shipping_limit_date"
+        }
+    ],
+    "eda": {
+        "numeric_analysis": [
+            {
+                "column": "order_item_id",
+                "count": 112650,
+                "mean": 1.1978,
+                "median": 1.0,
+                "std": 0.7051,
+                "min": 1.0,
+                "max": 21.0,
+                "q1": 1.0,
+                "q3": 1.0,
+                "outlier_count": 13984,
+                "outlier_percentage": 12.41
+            },
+            {
+                "column": "price",
+                "count": 112650,
+                "mean": 120.6537,
+                "median": 74.99,
+                "std": 183.6339,
+                "min": 0.85,
+                "max": 6735.0,
+                "q1": 39.9,
+                "q3": 134.9,
+                "outlier_count": 8427,
+                "outlier_percentage": 7.48
+            },
+            {
+                "column": "freight_value",
+                "count": 112650,
+                "mean": 19.9903,
+                "median": 16.26,
+                "std": 15.8064,
+                "min": 0.0,
+                "max": 409.68,
+                "q1": 13.08,
+                "q3": 21.15,
+                "outlier_count": 12134,
+                "outlier_percentage": 10.77
+            },
+            {
+                "column": "shipping_limit_year",
+                "count": 112650,
+                "mean": 2017.5517,
+                "median": 2018.0,
+                "std": 0.5041,
+                "min": 2016.0,
+                "max": 2020.0,
+                "q1": 2017.0,
+                "q3": 2018.0,
+                "outlier_count": 4,
+                "outlier_percentage": 0.0
+            },
+            {
+                "column": "shipping_limit_month",
+                "count": 112650,
+                "mean": 6.3305,
+                "median": 6.0,
+                "std": 3.2901,
+                "min": 1.0,
+                "max": 12.0,
+                "q1": 4.0,
+                "q3": 9.0,
+                "outlier_count": 0,
+                "outlier_percentage": 0.0
+            },
+            {
+                "column": "shipping_limit_quarter",
+                "count": 112650,
+                "mean": 2.4433,
+                "median": 2.0,
+                "std": 1.0771,
+                "min": 1.0,
+                "max": 4.0,
+                "q1": 2.0,
+                "q3": 3.0,
+                "outlier_count": 0,
+                "outlier_percentage": 0.0
+            },
+            {
+                "column": "shipping_limit_day",
+                "count": 112650,
+                "mean": 15.8016,
+                "median": 16.0,
+                "std": 8.8603,
+                "min": 1.0,
+                "max": 31.0,
+                "q1": 8.0,
+                "q3": 23.0,
+                "outlier_count": 0,
+                "outlier_percentage": 0.0
+            },
+            {
+                "column": "shipping_limit_day_of_week",
+                "count": 112650,
+                "mean": 3.4718,
+                "median": 3.0,
+                "std": 1.7251,
+                "min": 1.0,
+                "max": 7.0,
+                "q1": 2.0,
+                "q3": 5.0,
+                "outlier_count": 0,
+                "outlier_percentage": 0.0
+            },
+            {
+                "column": "shipping_limit_week_of_year",
+                "count": 112650,
+                "mean": 25.7368,
+                "median": 25.0,
+                "std": 14.2271,
+                "min": 1.0,
+                "max": 52.0,
+                "q1": 14.0,
+                "q3": 36.0,
+                "outlier_count": 0,
+                "outlier_percentage": 0.0
+            },
+            {
+                "column": "shipping_limit_hour",
+                "count": 112650,
+                "mean": 12.6245,
+                "median": 13.0,
+                "std": 6.6481,
+                "min": 0.0,
+                "max": 23.0,
+                "q1": 8.0,
+                "q3": 18.0,
+                "outlier_count": 0,
+                "outlier_percentage": 0.0
+            },
+            {
+                "column": "total_item_value",
+                "count": 112650,
+                "mean": 140.6441,
+                "median": 92.32,
+                "std": 190.7244,
+                "min": 6.08,
+                "max": 6929.31,
+                "q1": 55.22,
+                "q3": 157.9375,
+                "outlier_count": 8253,
+                "outlier_percentage": 7.33
+            },
+            {
+                "column": "freight_to_price_ratio",
+                "count": 112650,
+                "mean": 0.3209,
+                "median": 0.2314,
+                "std": 0.3499,
+                "min": 0.0,
+                "max": 26.2353,
+                "q1": 0.134,
+                "q3": 0.393,
+                "outlier_count": 7336,
+                "outlier_percentage": 6.51
+            },
+            {
+                "column": "freight_percentage",
+                "count": 112650,
+                "mean": 21.3364,
+                "median": 18.7887,
+                "std": 12.9498,
+                "min": 0.0,
+                "max": 96.3283,
+                "q1": 11.8192,
+                "q3": 28.2144,
+                "outlier_count": 3018,
+                "outlier_percentage": 2.68
+            },
+            {
+                "column": "items_per_order",
+                "count": 112650,
+                "mean": 1.3957,
+                "median": 1.0,
+                "std": 1.1201,
+                "min": 1.0,
+                "max": 21.0,
+                "q1": 1.0,
+                "q3": 1.0,
+                "outlier_count": 23787,
+                "outlier_percentage": 21.12
+            },
+            {
+                "column": "seller_order_count",
+                "count": 112650,
+                "mean": 426.6034,
+                "median": 173.0,
+                "std": 563.122,
+                "min": 1.0,
+                "max": 2033.0,
+                "q1": 56.0,
+                "q3": 529.0,
+                "outlier_count": 13568,
+                "outlier_percentage": 12.04
+            }
+        ],
+        "categorical_analysis": [],
+        "date_analysis": [
+            {
+                "column": "shipping_limit_date",
+                "min_date": "2016-08-10 10:34:01",
+                "max_date": "2020-09-04 22:35:08",
+                "days_covered": 1486
+            }
+        ],
+        "correlations": [
+            {
+                "column_1": "price",
+                "column_2": "total_item_value",
+                "correlation": 0.9972,
+                "absolute_correlation": 0.9972
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": 0.9956,
+                "absolute_correlation": 0.9956
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "shipping_limit_quarter",
+                "correlation": 0.9704,
+                "absolute_correlation": 0.9704
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": 0.9672,
+                "absolute_correlation": 0.9672
+            },
+            {
+                "column_1": "freight_to_price_ratio",
+                "column_2": "freight_percentage",
+                "correlation": 0.8616,
+                "absolute_correlation": 0.8616
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "items_per_order",
+                "correlation": 0.7943,
+                "absolute_correlation": 0.7943
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "total_item_value",
+                "correlation": 0.4817,
+                "absolute_correlation": 0.4817
+            },
+            {
+                "column_1": "price",
+                "column_2": "freight_percentage",
+                "correlation": -0.4303,
+                "absolute_correlation": 0.4303
+            },
+            {
+                "column_1": "price",
+                "column_2": "freight_value",
+                "correlation": 0.4142,
+                "absolute_correlation": 0.4142
+            },
+            {
+                "column_1": "total_item_value",
+                "column_2": "freight_percentage",
+                "correlation": -0.4056,
+                "absolute_correlation": 0.4056
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": -0.3388,
+                "absolute_correlation": 0.3388
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "shipping_limit_month",
+                "correlation": -0.332,
+                "absolute_correlation": 0.332
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "shipping_limit_quarter",
+                "correlation": -0.3249,
+                "absolute_correlation": 0.3249
+            },
+            {
+                "column_1": "price",
+                "column_2": "freight_to_price_ratio",
+                "correlation": -0.2914,
+                "absolute_correlation": 0.2914
+            },
+            {
+                "column_1": "total_item_value",
+                "column_2": "freight_to_price_ratio",
+                "correlation": -0.2732,
+                "absolute_correlation": 0.2732
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "shipping_limit_day_of_week",
+                "correlation": -0.2152,
+                "absolute_correlation": 0.2152
+            },
+            {
+                "column_1": "freight_to_price_ratio",
+                "column_2": "items_per_order",
+                "correlation": 0.1498,
+                "absolute_correlation": 0.1498
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "shipping_limit_day",
+                "correlation": -0.122,
+                "absolute_correlation": 0.122
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "freight_to_price_ratio",
+                "correlation": 0.1169,
+                "absolute_correlation": 0.1169
+            },
+            {
+                "column_1": "freight_percentage",
+                "column_2": "items_per_order",
+                "correlation": 0.1116,
+                "absolute_correlation": 0.1116
+            },
+            {
+                "column_1": "total_item_value",
+                "column_2": "seller_order_count",
+                "correlation": -0.1064,
+                "absolute_correlation": 0.1064
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "freight_percentage",
+                "correlation": 0.1052,
+                "absolute_correlation": 0.1052
+            },
+            {
+                "column_1": "price",
+                "column_2": "seller_order_count",
+                "correlation": -0.1045,
+                "absolute_correlation": 0.1045
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "freight_to_price_ratio",
+                "correlation": 0.0885,
+                "absolute_correlation": 0.0885
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "freight_percentage",
+                "correlation": 0.0878,
+                "absolute_correlation": 0.0878
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "shipping_limit_day",
+                "correlation": -0.0781,
+                "absolute_correlation": 0.0781
+            },
+            {
+                "column_1": "total_item_value",
+                "column_2": "items_per_order",
+                "correlation": -0.0751,
+                "absolute_correlation": 0.0751
+            },
+            {
+                "column_1": "price",
+                "column_2": "items_per_order",
+                "correlation": -0.075,
+                "absolute_correlation": 0.075
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "seller_order_count",
+                "correlation": -0.0704,
+                "absolute_correlation": 0.0704
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "shipping_limit_day",
+                "correlation": -0.0677,
+                "absolute_correlation": 0.0677
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "total_item_value",
+                "correlation": -0.0607,
+                "absolute_correlation": 0.0607
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "price",
+                "correlation": -0.0605,
+                "absolute_correlation": 0.0605
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "shipping_limit_day_of_week",
+                "correlation": -0.0595,
+                "absolute_correlation": 0.0595
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "shipping_limit_day_of_week",
+                "correlation": 0.052,
+                "absolute_correlation": 0.052
+            },
+            {
+                "column_1": "shipping_limit_day_of_week",
+                "column_2": "shipping_limit_hour",
+                "correlation": 0.0431,
+                "absolute_correlation": 0.0431
+            },
+            {
+                "column_1": "shipping_limit_hour",
+                "column_2": "freight_percentage",
+                "correlation": -0.0427,
+                "absolute_correlation": 0.0427
+            },
+            {
+                "column_1": "shipping_limit_hour",
+                "column_2": "items_per_order",
+                "correlation": -0.042,
+                "absolute_correlation": 0.042
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "shipping_limit_day_of_week",
+                "correlation": 0.041,
+                "absolute_correlation": 0.041
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "items_per_order",
+                "correlation": -0.0347,
+                "absolute_correlation": 0.0347
+            },
+            {
+                "column_1": "price",
+                "column_2": "shipping_limit_hour",
+                "correlation": 0.0344,
+                "absolute_correlation": 0.0344
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "seller_order_count",
+                "correlation": -0.0341,
+                "absolute_correlation": 0.0341
+            },
+            {
+                "column_1": "shipping_limit_hour",
+                "column_2": "total_item_value",
+                "correlation": 0.0341,
+                "absolute_correlation": 0.0341
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "shipping_limit_hour",
+                "correlation": -0.0333,
+                "absolute_correlation": 0.0333
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "shipping_limit_year",
+                "correlation": 0.0326,
+                "absolute_correlation": 0.0326
+            },
+            {
+                "column_1": "shipping_limit_hour",
+                "column_2": "freight_to_price_ratio",
+                "correlation": -0.0318,
+                "absolute_correlation": 0.0318
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "freight_value",
+                "correlation": -0.0294,
+                "absolute_correlation": 0.0294
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "shipping_limit_hour",
+                "correlation": -0.0256,
+                "absolute_correlation": 0.0256
+            },
+            {
+                "column_1": "freight_to_price_ratio",
+                "column_2": "seller_order_count",
+                "correlation": -0.0255,
+                "absolute_correlation": 0.0255
+            },
+            {
+                "column_1": "shipping_limit_day_of_week",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": 0.0156,
+                "absolute_correlation": 0.0156
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "items_per_order",
+                "correlation": 0.0148,
+                "absolute_correlation": 0.0148
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": 0.0132,
+                "absolute_correlation": 0.0132
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "items_per_order",
+                "correlation": -0.0131,
+                "absolute_correlation": 0.0131
+            },
+            {
+                "column_1": "shipping_limit_week_of_year",
+                "column_2": "shipping_limit_hour",
+                "correlation": -0.0127,
+                "absolute_correlation": 0.0127
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "freight_percentage",
+                "correlation": -0.0122,
+                "absolute_correlation": 0.0122
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "shipping_limit_hour",
+                "correlation": 0.0121,
+                "absolute_correlation": 0.0121
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "shipping_limit_hour",
+                "correlation": -0.0121,
+                "absolute_correlation": 0.0121
+            },
+            {
+                "column_1": "shipping_limit_week_of_year",
+                "column_2": "items_per_order",
+                "correlation": -0.0119,
+                "absolute_correlation": 0.0119
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "shipping_limit_day",
+                "correlation": 0.0117,
+                "absolute_correlation": 0.0117
+            },
+            {
+                "column_1": "items_per_order",
+                "column_2": "seller_order_count",
+                "correlation": 0.0116,
+                "absolute_correlation": 0.0116
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "items_per_order",
+                "correlation": -0.0109,
+                "absolute_correlation": 0.0109
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "shipping_limit_month",
+                "correlation": -0.0103,
+                "absolute_correlation": 0.0103
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "freight_percentage",
+                "correlation": -0.0101,
+                "absolute_correlation": 0.0101
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "shipping_limit_hour",
+                "correlation": -0.0097,
+                "absolute_correlation": 0.0097
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "total_item_value",
+                "correlation": -0.0097,
+                "absolute_correlation": 0.0097
+            },
+            {
+                "column_1": "price",
+                "column_2": "shipping_limit_day",
+                "correlation": -0.0096,
+                "absolute_correlation": 0.0096
+            },
+            {
+                "column_1": "shipping_limit_week_of_year",
+                "column_2": "freight_percentage",
+                "correlation": -0.0095,
+                "absolute_correlation": 0.0095
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "freight_to_price_ratio",
+                "correlation": -0.0094,
+                "absolute_correlation": 0.0094
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": -0.0093,
+                "absolute_correlation": 0.0093
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "seller_order_count",
+                "correlation": 0.009,
+                "absolute_correlation": 0.009
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "seller_order_count",
+                "correlation": 0.0088,
+                "absolute_correlation": 0.0088
+            },
+            {
+                "column_1": "shipping_limit_week_of_year",
+                "column_2": "seller_order_count",
+                "correlation": 0.0087,
+                "absolute_correlation": 0.0087
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "shipping_limit_quarter",
+                "correlation": -0.0085,
+                "absolute_correlation": 0.0085
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "seller_order_count",
+                "correlation": 0.0085,
+                "absolute_correlation": 0.0085
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "freight_to_price_ratio",
+                "correlation": -0.0084,
+                "absolute_correlation": 0.0084
+            },
+            {
+                "column_1": "shipping_limit_week_of_year",
+                "column_2": "freight_to_price_ratio",
+                "correlation": -0.0083,
+                "absolute_correlation": 0.0083
+            },
+            {
+                "column_1": "shipping_limit_hour",
+                "column_2": "seller_order_count",
+                "correlation": -0.0081,
+                "absolute_correlation": 0.0081
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "freight_percentage",
+                "correlation": 0.0078,
+                "absolute_correlation": 0.0078
+            },
+            {
+                "column_1": "price",
+                "column_2": "shipping_limit_day_of_week",
+                "correlation": 0.0075,
+                "absolute_correlation": 0.0075
+            },
+            {
+                "column_1": "shipping_limit_day_of_week",
+                "column_2": "total_item_value",
+                "correlation": 0.0074,
+                "absolute_correlation": 0.0074
+            },
+            {
+                "column_1": "shipping_limit_month",
+                "column_2": "total_item_value",
+                "correlation": 0.0068,
+                "absolute_correlation": 0.0068
+            },
+            {
+                "column_1": "price",
+                "column_2": "shipping_limit_month",
+                "correlation": 0.0067,
+                "absolute_correlation": 0.0067
+            },
+            {
+                "column_1": "price",
+                "column_2": "shipping_limit_quarter",
+                "correlation": 0.0063,
+                "absolute_correlation": 0.0063
+            },
+            {
+                "column_1": "shipping_limit_quarter",
+                "column_2": "total_item_value",
+                "correlation": 0.0063,
+                "absolute_correlation": 0.0063
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "freight_percentage",
+                "correlation": 0.0062,
+                "absolute_correlation": 0.0062
+            },
+            {
+                "column_1": "shipping_limit_week_of_year",
+                "column_2": "total_item_value",
+                "correlation": 0.0058,
+                "absolute_correlation": 0.0058
+            },
+            {
+                "column_1": "price",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": 0.0057,
+                "absolute_correlation": 0.0057
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "freight_to_price_ratio",
+                "correlation": 0.0055,
+                "absolute_correlation": 0.0055
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "shipping_limit_day",
+                "correlation": -0.0053,
+                "absolute_correlation": 0.0053
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "shipping_limit_month",
+                "correlation": 0.0041,
+                "absolute_correlation": 0.0041
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "seller_order_count",
+                "correlation": 0.004,
+                "absolute_correlation": 0.004
+            },
+            {
+                "column_1": "price",
+                "column_2": "shipping_limit_year",
+                "correlation": -0.0039,
+                "absolute_correlation": 0.0039
+            },
+            {
+                "column_1": "freight_percentage",
+                "column_2": "seller_order_count",
+                "correlation": -0.0037,
+                "absolute_correlation": 0.0037
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "shipping_limit_week_of_year",
+                "correlation": 0.0036,
+                "absolute_correlation": 0.0036
+            },
+            {
+                "column_1": "shipping_limit_day_of_week",
+                "column_2": "seller_order_count",
+                "correlation": 0.0036,
+                "absolute_correlation": 0.0036
+            },
+            {
+                "column_1": "shipping_limit_day_of_week",
+                "column_2": "freight_percentage",
+                "correlation": -0.0035,
+                "absolute_correlation": 0.0035
+            },
+            {
+                "column_1": "shipping_limit_day_of_week",
+                "column_2": "items_per_order",
+                "correlation": 0.0031,
+                "absolute_correlation": 0.0031
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "shipping_limit_day_of_week",
+                "correlation": 0.0028,
+                "absolute_correlation": 0.0028
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "shipping_limit_day_of_week",
+                "correlation": 0.0022,
+                "absolute_correlation": 0.0022
+            },
+            {
+                "column_1": "freight_value",
+                "column_2": "shipping_limit_quarter",
+                "correlation": 0.0022,
+                "absolute_correlation": 0.0022
+            },
+            {
+                "column_1": "shipping_limit_day",
+                "column_2": "freight_to_price_ratio",
+                "correlation": 0.002,
+                "absolute_correlation": 0.002
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "items_per_order",
+                "correlation": -0.0014,
+                "absolute_correlation": 0.0014
+            },
+            {
+                "column_1": "order_item_id",
+                "column_2": "shipping_limit_year",
+                "correlation": -0.0011,
+                "absolute_correlation": 0.0011
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "shipping_limit_hour",
+                "correlation": -0.0011,
+                "absolute_correlation": 0.0011
+            },
+            {
+                "column_1": "shipping_limit_year",
+                "column_2": "total_item_value",
+                "correlation": -0.0011,
+                "absolute_correlation": 0.0011
+            },
+            {
+                "column_1": "shipping_limit_day_of_week",
+                "column_2": "freight_to_price_ratio",
+                "correlation": 0.0005,
+                "absolute_correlation": 0.0005
+            }
+        ]
+    },
+    "important_insights": [
+        {
+            "insight_id": "INS-002",
+            "category": "Data Quality",
+            "title": "No missing values detected",
+            "finding": "The current analytical dataset contains no missing values.",
+            "evidence": "Missing values = 0.",
+            "importance": "High",
+            "recommended_investigation": "Continue monitoring future datasets for missing-value changes."
+        },
+        {
+            "insight_id": "INS-005",
+            "category": "Financial",
+            "title": "Price distribution is right-skewed",
+            "finding": "The average product price is substantially above the median, indicating that higher-priced observations are pulling the mean upward.",
+            "evidence": "Average price = 120.65; median price = 74.99; mean/median ratio = 1.61.",
+            "importance": "High",
+            "recommended_investigation": "Investigate price segments and high-value products to determine which observations drive the skew."
+        },
+        {
+            "insight_id": "INS-006",
+            "category": "Financial",
+            "title": "Transaction values show substantial skew",
+            "finding": "Average transaction value is above median transaction value, indicating that relatively high-value transactions increase the average.",
+            "evidence": "Average transaction value = 140.64; median = 92.32.",
+            "importance": "High",
+            "recommended_investigation": "Compare transaction-value segments and seller groups to identify the sources of high-value transactions."
+        },
+        {
+            "insight_id": "INS-009",
+            "category": "Logistics",
+            "title": "Freight accounts for a notable share of value",
+            "finding": "Freight represents a substantial percentage of total item value on average.",
+            "evidence": "Average freight percentage = 21.34%.",
+            "importance": "High",
+            "recommended_investigation": "Investigate whether freight burden varies systematically by product price segment or seller."
+        },
+        {
+            "insight_id": "INS-010",
+            "category": "Transaction Mix",
+            "title": "High-value transactions form a defined segment",
+            "finding": "The feature-engineering engine identifies the highest-value 10% of transactions as high-value transactions.",
+            "evidence": "11,265 transactions; rate = 10.0%.",
+            "importance": "High",
+            "recommended_investigation": "Compare high-value transactions against seller, product, freight and order-size characteristics."
+        },
+        {
+            "insight_id": "INS-011",
+            "category": "Seller Concentration",
+            "title": "Transaction value is concentrated among a subset of sellers",
+            "finding": "A relatively small segment of sellers accounts for a large share of total transaction value.",
+            "evidence": "3,095 unique sellers; top 10% of sellers account for 66.76% of transaction value.",
+            "importance": "High",
+            "recommended_investigation": "Investigate whether concentration is driven by seller order volume, product mix, or higher transaction values."
+        },
+        {
+            "insight_id": "INS-001",
+            "category": "Dataset",
+            "title": "Large transactional dataset",
+            "finding": "The dataset contains a substantial number of transaction-level records across multiple analytical dimensions.",
+            "evidence": "112,650 rows and 25 columns.",
+            "importance": "Medium",
+            "recommended_investigation": "Use aggregation and segmentation to identify patterns rather than relying only on row-level analysis."
+        },
+        {
+            "insight_id": "INS-003",
+            "category": "Data Quality",
+            "title": "No duplicate rows detected",
+            "finding": "No completely duplicated records were detected in the dataset.",
+            "evidence": "Duplicate rows = 0.",
+            "importance": "Medium",
+            "recommended_investigation": "Continue checking business-key duplicates separately from exact row duplication."
+        },
+        {
+            "insight_id": "INS-004",
+            "category": "Orders",
+            "title": "Most orders contain a small number of items",
+            "finding": "The transaction-level dataset contains approximately 1.14 order-item records per unique order.",
+            "evidence": "112,650 order-item records across 98,666 unique orders; ratio = 1.1417.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the distribution of items per order to determine whether multi-item orders form a distinct customer segment."
+        },
+        {
+            "insight_id": "INS-007",
+            "category": "Financial",
+            "title": "Large price range detected",
+            "finding": "The dataset contains a wide range of product prices.",
+            "evidence": "Minimum price = 0.85; maximum price = 6735.0.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate premium-priced products and their contribution to total transaction value."
+        },
+        {
+            "insight_id": "INS-008",
+            "category": "Logistics",
+            "title": "Freight represents a measurable transaction cost",
+            "finding": "Freight contributes a meaningful portion of the average transaction value.",
+            "evidence": "Average freight value = 19.99.",
+            "importance": "Medium",
+            "recommended_investigation": "Compare freight burden across price segments and sellers."
+        },
+        {
+            "insight_id": "INS-012",
+            "category": "Relationship",
+            "title": "freight_value and total_item_value relationship",
+            "finding": "The variables show a moderate positive association.",
+            "evidence": "Correlation = 0.4817.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-013",
+            "category": "Relationship",
+            "title": "price and freight_percentage relationship",
+            "finding": "The variables show a moderate negative association.",
+            "evidence": "Correlation = -0.4303.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-014",
+            "category": "Relationship",
+            "title": "price and freight_value relationship",
+            "finding": "The variables show a moderate positive association.",
+            "evidence": "Correlation = 0.4142.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-015",
+            "category": "Relationship",
+            "title": "total_item_value and freight_percentage relationship",
+            "finding": "The variables show a moderate negative association.",
+            "evidence": "Correlation = -0.4056.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-TIME",
+            "category": "Time",
+            "title": "Longitudinal transaction coverage available",
+            "finding": "The dataset provides 1486 days of temporal coverage.",
+            "evidence": "2016-08-10 10:34:01 to 2020-09-04 22:35:08.",
+            "importance": "Medium",
+            "recommended_investigation": "Use time-based aggregation to investigate monthly, quarterly and seasonal changes."
+        }
+    ],
+    "all_insights": [
+        {
+            "insight_id": "INS-001",
+            "category": "Dataset",
+            "title": "Large transactional dataset",
+            "finding": "The dataset contains a substantial number of transaction-level records across multiple analytical dimensions.",
+            "evidence": "112,650 rows and 25 columns.",
+            "importance": "Medium",
+            "recommended_investigation": "Use aggregation and segmentation to identify patterns rather than relying only on row-level analysis."
+        },
+        {
+            "insight_id": "INS-002",
+            "category": "Data Quality",
+            "title": "No missing values detected",
+            "finding": "The current analytical dataset contains no missing values.",
+            "evidence": "Missing values = 0.",
+            "importance": "High",
+            "recommended_investigation": "Continue monitoring future datasets for missing-value changes."
+        },
+        {
+            "insight_id": "INS-003",
+            "category": "Data Quality",
+            "title": "No duplicate rows detected",
+            "finding": "No completely duplicated records were detected in the dataset.",
+            "evidence": "Duplicate rows = 0.",
+            "importance": "Medium",
+            "recommended_investigation": "Continue checking business-key duplicates separately from exact row duplication."
+        },
+        {
+            "insight_id": "INS-004",
+            "category": "Orders",
+            "title": "Most orders contain a small number of items",
+            "finding": "The transaction-level dataset contains approximately 1.14 order-item records per unique order.",
+            "evidence": "112,650 order-item records across 98,666 unique orders; ratio = 1.1417.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the distribution of items per order to determine whether multi-item orders form a distinct customer segment."
+        },
+        {
+            "insight_id": "INS-005",
+            "category": "Financial",
+            "title": "Price distribution is right-skewed",
+            "finding": "The average product price is substantially above the median, indicating that higher-priced observations are pulling the mean upward.",
+            "evidence": "Average price = 120.65; median price = 74.99; mean/median ratio = 1.61.",
+            "importance": "High",
+            "recommended_investigation": "Investigate price segments and high-value products to determine which observations drive the skew."
+        },
+        {
+            "insight_id": "INS-006",
+            "category": "Financial",
+            "title": "Transaction values show substantial skew",
+            "finding": "Average transaction value is above median transaction value, indicating that relatively high-value transactions increase the average.",
+            "evidence": "Average transaction value = 140.64; median = 92.32.",
+            "importance": "High",
+            "recommended_investigation": "Compare transaction-value segments and seller groups to identify the sources of high-value transactions."
+        },
+        {
+            "insight_id": "INS-007",
+            "category": "Financial",
+            "title": "Large price range detected",
+            "finding": "The dataset contains a wide range of product prices.",
+            "evidence": "Minimum price = 0.85; maximum price = 6735.0.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate premium-priced products and their contribution to total transaction value."
+        },
+        {
+            "insight_id": "INS-008",
+            "category": "Logistics",
+            "title": "Freight represents a measurable transaction cost",
+            "finding": "Freight contributes a meaningful portion of the average transaction value.",
+            "evidence": "Average freight value = 19.99.",
+            "importance": "Medium",
+            "recommended_investigation": "Compare freight burden across price segments and sellers."
+        },
+        {
+            "insight_id": "INS-009",
+            "category": "Logistics",
+            "title": "Freight accounts for a notable share of value",
+            "finding": "Freight represents a substantial percentage of total item value on average.",
+            "evidence": "Average freight percentage = 21.34%.",
+            "importance": "High",
+            "recommended_investigation": "Investigate whether freight burden varies systematically by product price segment or seller."
+        },
+        {
+            "insight_id": "INS-010",
+            "category": "Transaction Mix",
+            "title": "High-value transactions form a defined segment",
+            "finding": "The feature-engineering engine identifies the highest-value 10% of transactions as high-value transactions.",
+            "evidence": "11,265 transactions; rate = 10.0%.",
+            "importance": "High",
+            "recommended_investigation": "Compare high-value transactions against seller, product, freight and order-size characteristics."
+        },
+        {
+            "insight_id": "INS-011",
+            "category": "Seller Concentration",
+            "title": "Transaction value is concentrated among a subset of sellers",
+            "finding": "A relatively small segment of sellers accounts for a large share of total transaction value.",
+            "evidence": "3,095 unique sellers; top 10% of sellers account for 66.76% of transaction value.",
+            "importance": "High",
+            "recommended_investigation": "Investigate whether concentration is driven by seller order volume, product mix, or higher transaction values."
+        },
+        {
+            "insight_id": "INS-012",
+            "category": "Relationship",
+            "title": "freight_value and total_item_value relationship",
+            "finding": "The variables show a moderate positive association.",
+            "evidence": "Correlation = 0.4817.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-013",
+            "category": "Relationship",
+            "title": "price and freight_percentage relationship",
+            "finding": "The variables show a moderate negative association.",
+            "evidence": "Correlation = -0.4303.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-014",
+            "category": "Relationship",
+            "title": "price and freight_value relationship",
+            "finding": "The variables show a moderate positive association.",
+            "evidence": "Correlation = 0.4142.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-015",
+            "category": "Relationship",
+            "title": "total_item_value and freight_percentage relationship",
+            "finding": "The variables show a moderate negative association.",
+            "evidence": "Correlation = -0.4056.",
+            "importance": "Medium",
+            "recommended_investigation": "Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation."
+        },
+        {
+            "insight_id": "INS-TIME",
+            "category": "Time",
+            "title": "Longitudinal transaction coverage available",
+            "finding": "The dataset provides 1486 days of temporal coverage.",
+            "evidence": "2016-08-10 10:34:01 to 2020-09-04 22:35:08.",
+            "importance": "Medium",
+            "recommended_investigation": "Use time-based aggregation to investigate monthly, quarterly and seasonal changes."
+        }
+    ],
+    "cleaning_actions": [
+        {
+            "action": "Duplicate Check",
+            "column": "ALL",
+            "details": "No duplicate rows found",
+            "rows_affected": 0
+        },
+        {
+            "action": "Convert Date Column",
+            "column": "shipping_limit_date",
+            "details": "str -> datetime; 0 invalid values",
+            "rows_affected": 0
+        },
+        {
+            "action": "Outlier Preservation",
+            "column": "NUMERIC COLUMNS",
+            "details": "Statistical outliers preserved for later investigation",
+            "rows_affected": 0
+        },
+        {
+            "action": "Cleaning Summary",
+            "column": "DATASET",
+            "details": "Rows: 112,650 -> 112,650; Columns: 7 -> 7",
+            "rows_affected": 0
+        }
+    ],
+    "feature_engineering_actions": [
+        {
+            "feature": "shipping_limit_year",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract year",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_month",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract month number",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_month_name",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract month name",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_quarter",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract quarter",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_day",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract day of month",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_day_of_week",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract day of week (Monday=1, Sunday=7)",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_day_name",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract day name",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_is_weekend",
+            "source_column": "shipping_limit_date",
+            "logic": "Saturday/Sunday = True",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_week_of_year",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract ISO week number",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "shipping_limit_hour",
+            "source_column": "shipping_limit_date",
+            "logic": "Extract hour",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "total_item_value",
+            "source_column": "price + freight_value",
+            "logic": "Product price plus freight",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "freight_to_price_ratio",
+            "source_column": "freight_value / price",
+            "logic": "Freight cost relative to product price",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "freight_percentage",
+            "source_column": "freight_value / total_item_value",
+            "logic": "Freight as percentage of total value",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "price_segment",
+            "source_column": "price",
+            "logic": "Quartile-based price segmentation",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "freight_segment",
+            "source_column": "freight_value",
+            "logic": "Quartile-based freight segmentation",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "items_per_order",
+            "source_column": "order_id + order_item_id",
+            "logic": "Number of items in each order",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "seller_order_count",
+            "source_column": "seller_id + order_id",
+            "logic": "Number of order items associated with seller",
+            "rows_affected": 112650
+        },
+        {
+            "feature": "high_value_flag",
+            "source_column": "total_item_value",
+            "logic": "True when transaction is at or above 90th percentile",
+            "rows_affected": 11265
+        }
+    ],
+    "charts": [
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\order_item_id_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\price_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\freight_value_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_year_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_month_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_quarter_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_day_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_day_of_week_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_week_of_year_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_hour_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\total_item_value_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\freight_to_price_ratio_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\freight_percentage_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\items_per_order_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\seller_order_count_distribution.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_order_item_id_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_price_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_freight_value_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_year_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_month_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_quarter_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_day_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_day_of_week_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_week_of_year_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_shipping_limit_hour_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_total_item_value_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_freight_to_price_ratio_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_freight_percentage_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_items_per_order_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\shipping_limit_date_seller_order_count_trend.png",
+        "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\eda\\charts\\correlation_matrix.png"
+    ]
+}

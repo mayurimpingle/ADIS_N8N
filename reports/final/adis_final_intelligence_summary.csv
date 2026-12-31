@@ -1,0 +1,9 @@
+section,metric,value
+system,final_verdict,TRUST_WITH_LIMITATIONS
+hypothesis,total_hypotheses,6
+hypothesis,fdr_supported,5
+hypothesis,review_hypotheses,2
+anomaly,confirmed_anomalies,3179.0
+anomaly,confirmed_anomaly_rate_percent,2.822015090989791
+root_cause,meaningful_factors,1
+root_cause,leakage_control_enabled,True

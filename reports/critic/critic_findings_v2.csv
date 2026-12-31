@@ -1,0 +1,38 @@
+type,id,name,category,finding,verdict
+hypothesis,H1,Freight burden varies across price segments,STRENGTH,The finding survives Benjamini-Hochberg FDR correction.,TRUST
+hypothesis,H1,Freight burden varies across price segments,STRENGTH,Effect size indicates a substantial relationship or group effect.,TRUST
+hypothesis,H1,Freight burden varies across price segments,STRENGTH,Large sample size provides strong statistical power.,TRUST
+hypothesis,H1,Freight burden varies across price segments,CHALLENGE,Check whether the hypothesis variables are mathematically related or derived from each other.,TRUST
+hypothesis,H2,High-value transactions have a different freight burden,STRENGTH,The finding survives Benjamini-Hochberg FDR correction.,TRUST
+hypothesis,H2,High-value transactions have a different freight burden,STRENGTH,Effect size indicates a substantial relationship or group effect.,TRUST
+hypothesis,H2,High-value transactions have a different freight burden,STRENGTH,Large sample size provides strong statistical power.,TRUST
+hypothesis,H3,Freight cost varies by day type,STRENGTH,Large sample size provides strong statistical power.,REVIEW
+hypothesis,H3,Freight cost varies by day type,WEAKNESS,The finding does not survive FDR correction.,REVIEW
+hypothesis,H3,Freight cost varies by day type,WEAKNESS,Effect size is negligible.,REVIEW
+hypothesis,H3,Freight cost varies by day type,CHALLENGE,Do not treat this finding as statistically supported without additional evidence.,REVIEW
+hypothesis,H3,Freight cost varies by day type,CHALLENGE,Separate statistical significance from practical importance.,REVIEW
+hypothesis,H4,Seller activity is associated with transaction value,STRENGTH,The finding survives Benjamini-Hochberg FDR correction.,TRUST
+hypothesis,H4,Seller activity is associated with transaction value,STRENGTH,Effect size indicates a substantial relationship or group effect.,TRUST
+hypothesis,H4,Seller activity is associated with transaction value,STRENGTH,Large sample size provides strong statistical power.,TRUST
+hypothesis,H5,Higher-priced products have different freight costs,STRENGTH,The finding survives Benjamini-Hochberg FDR correction.,TRUST
+hypothesis,H5,Higher-priced products have different freight costs,STRENGTH,Effect size indicates a moderate relationship or group effect.,TRUST
+hypothesis,H5,Higher-priced products have different freight costs,STRENGTH,Large sample size provides strong statistical power.,TRUST
+hypothesis,H6,Transaction value varies by month,STRENGTH,The finding survives Benjamini-Hochberg FDR correction.,REVIEW
+hypothesis,H6,Transaction value varies by month,STRENGTH,Large sample size provides strong statistical power.,REVIEW
+hypothesis,H6,Transaction value varies by month,WEAKNESS,Effect size is negligible.,REVIEW
+hypothesis,H6,Transaction value varies by month,CHALLENGE,Separate statistical significance from practical importance.,REVIEW
+anomaly,A3,Anomaly Detection V3,STRENGTH,Confirmed anomaly rate can be independently calculated as 2.82%.,TRUST
+anomaly,A3,Anomaly Detection V3,STRENGTH,Multiple independent signal families contribute evidence.,TRUST
+anomaly,A3,Anomaly Detection V3,STRENGTH,Confirmed anomalies require evidence from at least two independent signal families.,TRUST
+anomaly,A3,Anomaly Detection V3,WEAKNESS,"An anomaly indicates unusual behavior; it does not establish fraud, error, or intentional misconduct.",TRUST
+anomaly,A3,Anomaly Detection V3,CHALLENGE,Investigate whether confirmed anomalies correspond to real operational events or legitimate edge cases.,TRUST
+root_cause,RC2,Root Cause V2,STRENGTH,The root-cause report explicitly documents anomaly-detection variables excluded from analysis.,REVIEW
+root_cause,RC2,Root Cause V2,STRENGTH,Multiple-testing correction is incorporated into the root-cause analysis.,REVIEW
+root_cause,RC2,Root Cause V2,STRENGTH,Seller-level concentration analysis provides additional investigation context.,REVIEW
+root_cause,RC2,Root Cause V2,STRENGTH,Time-level concentration analysis provides additional investigation context.,REVIEW
+root_cause,RC2,Root Cause V2,WEAKNESS,"Independent-factor analysis identifies association, not proven causation.",REVIEW
+root_cause,RC2,Root Cause V2,CHALLENGE,Investigate the mechanism linking the independent factor to anomaly occurrence before making causal claims.,REVIEW
+cross_validation,CROSS,Cross-Finding Challenge,CHALLENGE,1 FDR-supported findings have negligible effect sizes and should not be treated as major practical drivers.,TRUST_WITH_LIMITATIONS
+cross_validation,CROSS,Cross-Finding Challenge,CHALLENGE,No statistical association in the current pipeline should automatically be interpreted as a causal relationship.,TRUST_WITH_LIMITATIONS
+cross_validation,CROSS,Cross-Finding Challenge,CHALLENGE,Multiple hypotheses and factors require correction and careful interpretation of practical significance.,TRUST_WITH_LIMITATIONS
+cross_validation,CROSS,Transaction value varies by month,CONTRADICTION,Statistically supported but practically negligible.,TRUST_WITH_LIMITATIONS

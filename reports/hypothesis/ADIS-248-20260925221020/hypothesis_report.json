@@ -1,0 +1,247 @@
+{
+  "engine_version": "V1.0",
+  "run_id": "ADIS-248-20260925221020",
+  "rows": 409,
+  "columns": 100,
+  "target": "risk_category",
+  "target_type": null,
+  "hypotheses_generated": 12,
+  "supported_hypotheses": 12,
+  "findings": [
+    {
+      "hypothesis_id": "H1",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "total_accidents",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of total_accidents.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 241.46781976280855,
+      "p_value": 3.6806893105156993e-53,
+      "effect_size": 0.886917850973365,
+      "effect_strength": "LARGE",
+      "sample_size": 273,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 1,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H2",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "grand_total_fatalities",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of grand_total_fatalities.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 43.562091817134046,
+      "p_value": 3.4722577172899104e-10,
+      "effect_size": 0.884299825896469,
+      "effect_strength": "LARGE",
+      "sample_size": 50,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 2,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H3",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 30.258236366185336,
+      "p_value": 2.688484005080451e-07,
+      "effect_size": 0.8830698864432918,
+      "effect_strength": "LARGE",
+      "sample_size": 35,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 3,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H4",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 30.258236366185336,
+      "p_value": 2.688484005080451e-07,
+      "effect_size": 0.8830698864432918,
+      "effect_strength": "LARGE",
+      "sample_size": 35,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 4,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H5",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "average_annual_accidents",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of average_annual_accidents.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 236.54723772315242,
+      "p_value": 4.309431419200809e-52,
+      "effect_size": 0.8686934730487127,
+      "effect_strength": "LARGE",
+      "sample_size": 273,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 5,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H6",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "fatalities_2017_2019_total",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of fatalities_2017_2019_total.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 29.587674927268502,
+      "p_value": 3.7593955530975073e-07,
+      "effect_size": 0.8621148414771407,
+      "effect_strength": "LARGE",
+      "sample_size": 35,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 6,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H7",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "fatalities_2017_2019_avg",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of fatalities_2017_2019_avg.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 29.587674927268502,
+      "p_value": 3.7593955530975073e-07,
+      "effect_size": 0.8621148414771407,
+      "effect_strength": "LARGE",
+      "sample_size": 35,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 7,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H8",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 29.57792784183817,
+      "p_value": 3.777761846013138e-07,
+      "effect_size": 0.8618102450574429,
+      "effect_strength": "LARGE",
+      "sample_size": 35,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 8,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H9",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 29.39578817629308,
+      "p_value": 4.137954413926213e-07,
+      "effect_size": 0.8561183805091588,
+      "effect_strength": "LARGE",
+      "sample_size": 35,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 9,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H10",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 28.708560022084924,
+      "p_value": 5.834657928351982e-07,
+      "effect_size": 0.8346425006901539,
+      "effect_strength": "LARGE",
+      "sample_size": 35,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 10,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H11",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "accidents_2016",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of accidents_2016.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 191.90679749829113,
+      "p_value": 2.1279842212044163e-42,
+      "effect_size": 0.7033585092529301,
+      "effect_strength": "LARGE",
+      "sample_size": 273,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 11,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H12",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "accidents_2018",
+        "risk_category"
+      ],
+      "statement": "risk_category differs across levels of accidents_2018.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 179.23253270301123,
+      "p_value": 1.202679850046088e-39,
+      "effect_size": 0.7033037012024255,
+      "effect_strength": "LARGE",
+      "sample_size": 255,
+      "direction": null,
+      "status": "SUPPORTED",
+      "rank": 12,
+      "chart_type": "boxplot"
+    }
+  ],
+  "governance": {
+    "calculations_authority": "ADIS Python hypothesis engine",
+    "llm_may_calculate": false,
+    "causal_claims_allowed": false,
+    "statistical_significance_threshold": 0.05,
+    "practical_significance_threshold": 0.1
+  }
+}

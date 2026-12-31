@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADIS — Autonomous Data Intelligence System</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#061525;color:#d9efff;font-family:Segoe UI,Arial,sans-serif}
+.wrap{max-width:1280px;margin:auto;padding:24px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.brand{display:flex;align-items:center;gap:12px}.brand b{display:block;font-size:20px}.brand span{display:block;font-size:11px;color:#7897ad}
+.logo{width:42px;height:42px;border-radius:12px;background:#4d7cff;display:grid;place-items:center;font-weight:800}
+.online{font-size:12px;color:#43e39b}.online:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#43e39b;margin-right:7px}
+.panel{background:#081d30;border:1px solid #17405d;border-radius:18px;padding:22px;margin-bottom:18px;box-shadow:0 12px 30px rgba(0,0,0,.12)}
+.hero h1{font-size:38px;margin:10px 0}.hero p,.section-head p{color:#8fb1cc;line-height:1.55;font-size:13px}
+.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#4dbdff;font-weight:800}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+input[type=file],button{border:1px solid #285b79;background:#0b263c;color:#d9efff;border-radius:9px;padding:11px 14px}
+button{cursor:pointer}button:hover{border-color:#49b8ff}.primary{background:#49b8ff;color:#031321;border-color:#49b8ff;font-weight:800}
+.status{margin-top:12px;font-size:12px;color:#8fb1cc}.status.error{color:#ff7b8b}.status.ok{color:#43e39b}
+.progress{height:5px;background:#0b263c;border-radius:99px;margin-top:10px;overflow:hidden}.bar{height:100%;width:0;background:#49b8ff;transition:.2s}
+.section-head{display:flex;justify-content:space-between;gap:15px;align-items:flex-start}.section-head h2{margin:5px 0 0;font-size:24px}
+.badge{border:1px solid #1d8062;color:#43e39b;border-radius:99px;padding:6px 10px;font-size:9px;font-weight:800;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:15px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:15px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:15px}
+.card{background:#061a2b;border:1px solid #123c59;border-radius:11px;padding:14px;min-height:78px}.label{font-size:9px;color:#4dbdff;text-transform:uppercase;letter-spacing:1px}.value{font-size:20px;font-weight:800;margin-top:6px;word-break:break-word}.sub{font-size:9px;color:#7897ad;margin-top:4px}
+.hyp{background:#061a2b;border:1px solid #17405d;border-radius:12px;padding:16px}.hyp h3{margin:0 0 9px;font-size:14px}.hyp p{font-size:12px;color:#b8d1e2;line-height:1.45;min-height:34px}
+.metricrow{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.metric{background:#081525;border-radius:8px;padding:9px}.metric span{display:block;font-size:8px;color:#4dbdff}.metric b{display:block;margin-top:4px;font-size:12px;word-break:break-word}
+.finding{background:#061a2b;border:1px solid #17405d;border-radius:11px;padding:14px;font-size:12px;line-height:1.5;color:#b8d1e2}
+.reports{display:flex;flex-wrap:wrap;gap:8px}.report{font-size:11px}
+.errorbox{background:#28101a;border:1px solid #a83d52;color:#ff9aaa;padding:14px;border-radius:10px;white-space:pre-wrap;word-break:break-word;font-family:Consolas,monospace;font-size:11px}
+.info{background:#071a2b;border-left:3px solid #49b8ff;padding:12px;color:#8fb1cc;font-size:11px;line-height:1.5}
+@media(max-width:850px){.grid,.grid3,.grid2{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid,.grid3,.grid2{grid-template-columns:1fr}.hero h1{font-size:30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand">
+      <div class="logo">AI</div>
+      <div><b>ADIS</b><span>Autonomous Data Intelligence System</span></div>
+    </div>
+    <div class="online">Intelligence engine online</div>
+  </div>
+
+  <section class="panel hero">
+    <div class="eyebrow">Autonomous analytics · unified intelligence</div>
+    <h1>Turn raw data into intelligence.</h1>
+    <p>Upload a CSV or Excel dataset. ADIS profiles the data, selects the analysis path, runs validated analytics and machine learning, tests adaptive hypotheses, and presents data information, hypothesis results, ML intelligence, key findings, governance, and report paths.</p>
+    <div class="controls">
+      <input id="file" type="file" accept=".csv,.xlsx,.xls,.xlsm">
+      <button class="primary" id="analyze">Analyze dataset</button>
+      <button id="load">Load latest response</button>
+    </div>
+    <div id="uploadStatus" class="status">Ready.</div>
+    <div class="progress"><div id="bar" class="bar"></div></div>
+  </section>
+
+  <main id="app"></main>
+</div>
+
+<script>
+"use strict";
+
+const API_URL = "http://localhost:5678/webhook-test/adis/analyze";
+const STORAGE_KEY = "ADIS_LATEST_RESPONSE";
+
+const state = { data:null };
+
+const $ = id => document.getElementById(id);
+
+function esc(v){
+  return String(v ?? "").replace(/[&<>"']/g, m => ({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  }[m]));
+}
+
+function num(v){
+  if(v === null || v === undefined || v === "") return NaN;
+  if(typeof v === "number") return Number.isFinite(v) ? v : NaN;
+  const n = Number(String(v).replace(/,/g,"").trim());
+  return Number.isFinite(n) ? n : NaN;
+}
+
+function fmt(v, dec=2){
+  if(v === null || v === undefined || v === "") return "—";
+  const n = num(v);
+  return Number.isFinite(n)
+    ? n.toLocaleString(undefined,{minimumFractionDigits:0,maximumFractionDigits:dec})
+    : esc(v);
+}
+
+function pct(v){
+  const n = num(v);
+  if(!Number.isFinite(n)) return "—";
+  return ((Math.abs(n) <= 1 ? n*100 : n)).toFixed(2) + "%";
+}
+
+function pValue(v){
+  if(v === null || v === undefined || v === "") return "N/A";
+  const n = num(v);
+  if(!Number.isFinite(n)) return esc(v);
+  if(n === 0 || Math.abs(n) < 0.01) return "<0.01";
+  return n.toFixed(2);
+}
+
+function effect(v){
+  const n = num(v);
+  return Number.isFinite(n) ? n.toFixed(2) : esc(v ?? "N/A");
+}
+
+function setStatus(text, error=false){
+  const el=$("uploadStatus");
+  el.textContent=text;
+  el.className="status"+(error?" error":" ok");
+}
+
+function setProgress(v){
+  $("bar").style.width=Math.max(0,Math.min(100,v))+"%";
+}
+
+/*
+  n8n can return:
+  1. direct JSON object
+  2. [ { json: {...} } ]
+  3. { body: {...} }
+  4. { data: {...} }
+  5. a JSON string
+  This normalizer handles all of those without assuming one exact response shape.
+*/
+function normalizeResponse(raw){
+  let x=raw;
+
+  for(let i=0;i<6;i++){
+    if(typeof x==="string"){
+      const s=x.trim();
+      if(!s) return null;
+      try{x=JSON.parse(s);continue;}catch{return null;}
+    }
+
+    if(Array.isArray(x)){
+      if(x.length===0) return null;
+      const first=x[0];
+      if(first && typeof first==="object" && first.json!==undefined){
+        x=first.json;
+      }else{
+        x=first;
+      }
+      continue;
+    }
+
+    if(x && typeof x==="object"){
+      if(x.json && typeof x.json==="object"){x=x.json;continue;}
+      if(x.body && typeof x.body==="object"){x=x.body;continue;}
+      if(x.data && typeof x.data==="object" && !x.status){x=x.data;continue;}
+    }
+
+    break;
+  }
+
+  return (x && typeof x==="object") ? x : null;
+}
+
+function sanitizeNonStandardJson(text){
+  let out="";
+  let inString=false;
+  let escaped=false;
+
+  for(let i=0;i<text.length;i++){
+    const ch=text[i];
+
+    if(inString){
+      out+=ch;
+      if(escaped){
+        escaped=false;
+      }else if(ch==="\\"){
+        escaped=true;
+      }else if(ch==='"'){
+        inString=false;
+      }
+      continue;
+    }
+
+    if(ch==='"'){
+      inString=true;
+      out+=ch;
+      continue;
+    }
+
+    const rest=text.slice(i);
+    const match=rest.match(/^(?:-Infinity|Infinity|NaN)\b/);
+
+    if(match){
+      out+="null";
+      i+=match[0].length-1;
+      continue;
+    }
+
+    out+=ch;
+  }
+
+  return out;
+}
+
+function extractJsonCandidate(text){
+  let s=String(text ?? "").trim();
+
+  s=s.replace(/^```(?:json)?\s*/i,"");
+  s=s.replace(/\s*```$/,"").trim();
+
+  const first=s.indexOf("{");
+  const last=s.lastIndexOf("}");
+
+  if(first>=0 && last>first){
+    s=s.slice(first,last+1);
+  }
+
+  return sanitizeNonStandardJson(s);
+}
+
+async function readServerResponse(response){
+  const text=await response.text();
+
+  if(!text.trim()){
+    throw new Error(
+      "n8n returned an empty response (HTTP "+response.status+"). Check the Webhook Response node."
+    );
+  }
+
+  const candidate=extractJsonCandidate(text);
+  let parsed=null;
+
+  try{
+    parsed=JSON.parse(candidate);
+  }catch(firstError){
+    throw new Error(
+      "ADIS response could not be parsed as JSON.\n\nHTTP "+
+      response.status+
+      "\n\nRaw server response:\n"+
+      text.slice(0,2000)+
+      "\n\nParser error: "+
+      firstError.message
+    );
+  }
+
+  const data=normalizeResponse(parsed);
+
+  if(!data){
+    throw new Error("ADIS returned JSON, but no usable result object was found.");
+  }
+
+  if(String(data.status ?? "").toLowerCase()==="error"){
+    throw new Error(data.message || "ADIS returned an error.");
+  }
+
+  return data;
+}
+
+$("analyze").addEventListener("click", async ()=>{
+  const file=$("file").files[0];
+
+  if(!file){
+    setStatus("Choose a CSV or Excel file first.",true);
+    return;
+  }
+
+  try{
+    setProgress(10);
+    setStatus("Uploading dataset…");
+
+    const fd=new FormData();
+    fd.append("dataset",file,file.name);
+
+    setProgress(25);
+
+    const response=await fetch(API_URL,{
+      method:"POST",
+      body:fd,
+      headers:{ "Accept":"application/json,text/plain,*/*" }
+    });
+
+    setProgress(70);
+
+    const data=await readServerResponse(response);
+
+    state.data=data;
+    localStorage.setItem(STORAGE_KEY,JSON.stringify(data));
+
+    setProgress(100);
+
+    const generated=num(data.hypothesis_intelligence?.hypotheses_generated);
+    const supported=num(data.hypothesis_intelligence?.supported_hypotheses);
+
+    if(Number.isFinite(generated) && Number.isFinite(supported)){
+      setStatus(
+        "Analysis complete. "+
+        generated+" hypotheses tested · "+
+        supported+" supported."
+      );
+    }else{
+      setStatus("Analysis complete. Final intelligence is ready.");
+    }
+
+    render();
+  }catch(err){
+    console.error("ADIS FRONTEND ERROR:",err);
+    setProgress(0);
+    setStatus(err.message || "Analysis failed.",true);
+  }
+});
+
+$("load").addEventListener("click",()=>{
+  try{
+    const raw=localStorage.getItem(STORAGE_KEY);
+    if(!raw){
+      setStatus("No saved ADIS response found.",true);
+      return;
+    }
+
+    const data=normalizeResponse(JSON.parse(raw));
+    if(!data) throw new Error("Saved response is not a valid ADIS result.");
+
+    state.data=data;
+    setProgress(100);
+    setStatus("Loaded the latest saved ADIS response.");
+    render();
+  }catch(err){
+    setStatus(err.message,true);
+  }
+});
+
+function card(label,value,sub=""){
+  return `<div class="card">
+    <div class="label">${esc(label)}</div>
+    <div class="value">${value}</div>
+    <div class="sub">${esc(sub)}</div>
+  </div>`;
+}
+
+function overview(d){
+  const ds=d.dataset||{};
+  const h=d.hypothesis_intelligence||{};
+
+  const generated=num(h.hypotheses_generated);
+  const supported=num(h.supported_hypotheses);
+  const rate=Number.isFinite(generated)&&generated>0&&Number.isFinite(supported)
+    ? supported/generated : NaN;
+
+  return `<section class="panel">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Executive view</div>
+        <h2>Analysis Overview</h2>
+        <p>Run ID: ${esc(d.run_id)} · Route: ${esc(d.route)} · Analysis family: ${esc(d.analysis_family)}</p>
+      </div>
+      <span class="badge">${esc(d.final_intelligence_status||"ANALYSIS COMPLETE")}</span>
+    </div>
+    <div class="grid">
+      ${card("Run ID",esc(d.run_id),"Execution identifier")}
+      ${card("Route",esc(d.route),"Selected analytical route")}
+      ${card("Analysis family",esc(d.analysis_family),"Dataset-adaptive family")}
+      ${card("Dataset rows",fmt(ds.rows,0),"Rows analyzed")}
+      ${card("Dataset columns",fmt(ds.columns,0),"Columns detected")}
+      ${card("Hypotheses generated",fmt(generated,0),"Adaptive tests")}
+      ${card("Supported hypotheses",fmt(supported,0),"Supported findings")}
+      ${card("Support rate",Number.isFinite(rate)?pct(rate):"—","Supported / generated")}
+    </div>
+  </section>`;
+}
+
+function ml(d){
+  const m=d.machine_learning||{};
+
+  return `<section class="panel">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Machine learning</div>
+        <h2>ML Intelligence</h2>
+        <p>Model calculations and validation are produced by the ADIS Python layer.</p>
+      </div>
+      <span class="badge">${esc(m.validation||"N/A")}</span>
+    </div>
+    <div class="grid3">
+      ${card("Target",esc(m.target),"Selected target")}
+      ${card("Best model",esc(m.best_model),"Validated model")}
+      ${card("Rows used",fmt(m.rows_used,0),"Rows used for ML")}
+      ${card("Features",fmt(m.features,0),"Model features")}
+      ${card("Classes",fmt(m.classes,0),"Target classes")}
+      ${card("Models evaluated",fmt(m.models_evaluated,0),"Candidate models")}
+      ${card("CV F1",pct(m.cv_f1),"Cross-validation")}
+      ${card("Test F1",pct(m.test_f1),"Holdout test")}
+      ${card("Acceptance",esc(m.acceptance||"N/A"),"ML acceptance gate")}
+    </div>
+  </section>`;
+}
+
+function hypothesisStatus(h){
+  const v=String(h.status??h.result??h.supported??h.decision??"").toLowerCase();
+
+  if(v.includes("not") || v.includes("reject") || v.includes("unsupported") || v==="false")
+    return "NOT SUPPORTED";
+
+  if(v.includes("support") || v.includes("accept") || v==="true")
+    return "SUPPORTED";
+
+  const p=num(h.p_value??h.pvalue);
+  return Number.isFinite(p) && p<0.05 ? "SUPPORTED" : "NOT SUPPORTED";
+}
+
+function hypCard(h,i){
+  const title=h.hypothesis||h.statement||h.description||h.name||`Hypothesis ${i+1}`;
+  const test=h.test||h.test_name||h.method||"Statistical test";
+  const pv=h.p_value_label ?? h.p_value ?? h.pvalue ?? h.pValue ?? "N/A";
+  const eff=h.effect_size ?? h.effect ?? h.statistic ?? "N/A";
+  const strength=h.strength||h.effect_strength||"";
+  const status=hypothesisStatus(h);
+
+  return `<div class="hyp">
+    <h3>H${i+1} · ${esc(status)}</h3>
+    <p>${esc(title)}</p>
+    <div class="metricrow">
+      <div class="metric"><span>RESULT</span><b>${esc(status)}</b></div>
+      <div class="metric"><span>P-VALUE</span><b>${pValue(pv)}</b></div>
+      <div class="metric"><span>EFFECT</span><b>${effect(eff)}</b></div>
+    </div>
+    <div class="sub" style="margin-top:9px">${esc(test)}${strength?" · "+esc(String(strength).toUpperCase()):""}</div>
+  </div>`;
+}
+
+function hypotheses(d){
+  const h=d.hypothesis_intelligence||{};
+  const list=Array.isArray(h.findings)?h.findings:[];
+
+  return `<section class="panel">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Statistical discovery</div>
+        <h2>Hypothesis Results</h2>
+        <p>Each result is rendered from the Python hypothesis engine. P-values are displayed without unnecessary decimal overflow.</p>
+      </div>
+      <span class="badge">PYTHON VALIDATED</span>
+    </div>
+    <div class="grid3">
+      ${card("Generated",fmt(h.hypotheses_generated,0),"Total hypotheses")}
+      ${card("Supported",fmt(h.supported_hypotheses,0),"Supported findings")}
+      ${card("Support rate",num(h.hypotheses_generated)>0?pct(num(h.supported_hypotheses)/num(h.hypotheses_generated)):"—","Supported / generated")}
+    </div>
+    <div class="grid2">
+      ${list.length
+        ? list.map(hypCard).join("")
+        : `<div class="empty">No hypothesis findings were returned by the backend.</div>`}
+    </div>
+  </section>`;
+}
+
+function dataInformation(d){
+  const ds=d.dataset||{};
+  const route=d.route||"—";
+  const family=d.analysis_family||"—";
+  const h=d.hypothesis_intelligence||{};
+  const m=d.machine_learning||{};
+
+  return `<section class="panel">
+    <div class="section-head">
+      <div><div class="eyebrow">Dataset intelligence</div><h2>Data Information</h2>
+      <p>Core dataset and analytical context returned by ADIS.</p></div>
+    </div>
+    <div class="grid3">
+      ${card("Rows",fmt(ds.rows,0),"Dataset size")}
+      ${card("Columns",fmt(ds.columns,0),"Detected columns")}
+      ${card("Route",esc(route),"Analysis route")}
+      ${card("Analysis family",esc(family),"Selected analytical family")}
+      ${card("ML target",esc(m.target),"Target selected by ADIS")}
+      ${card("Hypothesis target",esc(h.target),"Statistical target")}
+    </div>
+  </section>`;
+}
+
+function findings(d){
+  const list=Array.isArray(d.hypothesis_intelligence?.findings)
+    ? d.hypothesis_intelligence.findings : [];
+
+  return `<section class="panel">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Final intelligence</div>
+        <h2>Key Findings</h2>
+        <p>Grounded observations generated from ADIS results. Statistical association is not treated as causation.</p>
+      </div>
+    </div>
+    <div class="grid2">
+      ${list.length ? list.map((x,i)=>{
+        const text=typeof x==="string"
+          ? x
+          : (x.finding||x.statement||x.hypothesis||x.description||"Finding returned by ADIS.");
+        return `<div class="finding"><b>H${i+1}</b><br>${esc(text)}</div>`;
+      }).join("") : `<div class="empty">No key findings returned.</div>`}
+    </div>
+  </section>`;
+}
+
+function governance(d){
+  const r=d.reports||{};
+  return `<section class="panel">
+    <div class="section-head">
+      <div><div class="eyebrow">Governance</div><h2>Reliability & Controls</h2>
+      <p>ADIS keeps numerical authority in the Python execution layer.</p></div>
+      <span class="badge">GOVERNED</span>
+    </div>
+    <div class="info">
+      Python execution is the calculation authority. LLMs may explain validated outputs but do not invent numerical findings.
+      Causal claims are not inferred from statistical association. Prediction requires model validation.
+    </div>
+    <div class="grid3">
+      ${card("Final status",esc(d.final_intelligence_status),"Final intelligence gate")}
+      ${card("ML validation",esc(d.machine_learning?.validation||"N/A"),"Model validation")}
+      ${card("ML acceptance",esc(d.machine_learning?.acceptance||"N/A"),"ML acceptance gate")}
+    </div>
+  </section>`;
+}
+
+function reports(d){
+  const r=d.reports||{};
+  const labels={
+    final_intelligence:"Final intelligence",
+    executive_summary:"Executive summary",
+    governance:"Governance",
+    findings:"Findings",
+    classification:"Classification report",
+    model_comparison:"Model comparison",
+    feature_importance:"Feature importance",
+    holdout_predictions:"Holdout predictions",
+    hypothesis:"Hypothesis report",
+    hypothesis_summary:"Hypothesis summary"
+  };
+
+  return `<section class="panel">
+    <div class="eyebrow">Outputs</div>
+    <h2>Reports & Artifacts</h2>
+    <p class="sub">Paths returned by the ADIS pipeline.</p>
+    <div class="reports">
+      ${Object.entries(labels).map(([key,label])=>{
+        const path=r[key]||"";
+        return `<button class="report" data-path="${esc(path)}">${esc(label)}</button>`;
+      }).join("")}
+    </div>
+  </section>`;
+}
+
+async function copyPath(path){
+  if(!path) return;
+  try{
+    await navigator.clipboard.writeText(path);
+    setStatus("Report path copied.");
+  }catch{
+    setStatus(path);
+  }
+}
+
+function render(){
+  const d=state.data;
+
+  if(!d){
+    $("app").innerHTML="";
+    return;
+  }
+
+  $("app").innerHTML=
+    overview(d)+
+    dataInformation(d)+
+    ml(d)+
+    hypotheses(d)+
+    findings(d)+
+    governance(d)+
+    reports(d);
+
+  document.querySelectorAll("[data-path]").forEach(btn=>{
+    btn.addEventListener("click",()=>copyPath(btn.dataset.path));
+  });
+}
+
+render();
+</script>
+</body>
+</html>

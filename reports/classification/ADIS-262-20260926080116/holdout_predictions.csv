@@ -1,0 +1,151 @@
+region,channel,customer_segment,product,payment_method,units,unit_price,discount_pct,shipping_cost,customer_satisfaction,delivery_days,support_tickets,gross_value,discount_amount,net_value,actual_class,predicted_class
+West,Retail,Consumer,Standard,Card,5,33.49,1.91,10.07,1.0,3.6,1,167.45,3.2,164.25,Returned,Completed
+West,Partner,Consumer,Standard,UPI,3,15.93,5.57,6.48,1.0,3.9,0,47.79,2.66,45.13,Completed,Completed
+North,Partner,Consumer,Basic,UPI,2,120.66,8.65,8.84,5.0,2.0,1,241.32,20.87,220.45,Cancelled,Completed
+North,Online,Enterprise,Premium,Net Banking,4,32.04,14.22,9.08,10.0,28.0,0,128.16,18.22,109.94,Completed,Completed
+North,Online,Consumer,Basic,Wallet,4,34.39,3.66,4.37,1.0,3.9,0,137.56,5.03,132.53,Completed,Completed
+North,Partner,Consumer,Standard,Net Banking,5,15.26,12.12,33.84,2.0,2.2,0,76.3,9.25,67.05,Completed,Completed
+Central,Mobile App,SMB,Enterprise Suite,Wallet,2,22.56,11.79,17.95,3.0,5.7,3,45.12,5.32,39.8,Cancelled,Completed
+South,Mobile App,Consumer,Basic,UPI,4,102.75,2.91,7.25,7.0,3.9,0,411.0,11.96,399.04,Returned,Completed
+West,Mobile App,SMB,Basic,Card,4,40.4,14.59,2.47,10.0,2.5,0,161.6,23.58,138.02,Returned,Completed
+West,Retail,SMB,Enterprise Suite,Net Banking,2,27.1,17.34,16.67,4.0,1.0,1,54.2,9.4,44.8,Completed,Completed
+West,Mobile App,Consumer,Premium,Net Banking,5,46.62,12.13,2.02,9.0,2.8,0,233.1,28.28,204.82,Completed,Completed
+North,Retail,Consumer,Standard,Wallet,6,179.42,1.21,2.33,4.0,4.5,0,1076.52,13.03,1063.49,Cancelled,Completed
+North,Online,Consumer,Premium,Card,3,23.11,12.48,9.91,5.0,2.5,2,69.33,8.65,60.68,Returned,Completed
+West,Mobile App,SMB,Basic,Net Banking,2,52.16,5.71,3.03,1.0,6.1,2,104.32,5.96,98.36,Cancelled,Completed
+Central,Retail,Enterprise,Standard,Card,6,34.18,7.39,9.58,4.0,4.3,0,205.08,15.16,189.92,Completed,Completed
+East,Mobile App,SMB,Basic,Wallet,4,40.87,7.29,8.04,4.0,5.0,0,163.48,11.92,151.56,Completed,Completed
+North,Retail,Consumer,Enterprise Suite,Card,6,45.61,4.79,12.18,7.0,4.5,3,273.66,13.11,260.55,Completed,Completed
+Central,Mobile App,Enterprise,Premium,Card,3,23.28,6.45,9.65,2.0,1.0,0,69.84,4.5,65.34,Completed,Completed
+South,Partner,Enterprise,Standard,Net Banking,2,6.96,12.4,5.16,6.0,2.2,1,13.92,1.73,12.19,Completed,Completed
+Central,Retail,Consumer,Enterprise Suite,Net Banking,2,77.81,12.39,10.13,7.0,7.7,1,155.62,19.28,136.34,Completed,Completed
+South,Partner,Consumer,Basic,UPI,6,22.77,11.54,10.78,5.0,4.3,0,136.62,15.77,120.85,Returned,Completed
+North,Online,Enterprise,Standard,UPI,7,130.19,0.0,6.37,8.0,2.7,3,911.33,0.0,911.33,Completed,Completed
+North,Mobile App,Consumer,Premium,Net Banking,6,33.87,11.07,3.24,6.0,6.5,1,203.22,22.5,180.72,Cancelled,Completed
+East,Retail,Consumer,Basic,Net Banking,3,31.32,11.88,14.06,4.0,6.7,1,93.96,11.16,82.8,Completed,Completed
+North,Online,Enterprise,Standard,Net Banking,2,28.29,0.66,11.72,2.0,6.5,2,56.58,0.37,56.21,Completed,Completed
+West,Partner,SMB,Basic,UPI,3,22.83,10.11,20.12,10.0,5.4,0,68.49,6.92,61.57,Cancelled,Completed
+North,Online,Consumer,Basic,UPI,2,11.45,0.0,4.68,1.0,3.5,0,22.9,0.0,22.9,Completed,Completed
+North,Retail,Consumer,Basic,Net Banking,2,71.27,18.04,7.11,1.0,7.2,1,142.54,25.71,116.83,Completed,Completed
+South,Retail,SMB,Basic,UPI,5,17.32,7.95,9.62,,2.3,2,86.6,6.88,79.72,Returned,Completed
+West,Retail,SMB,Basic,Net Banking,2,46.08,18.19,17.49,2.0,1.6,0,92.16,16.76,75.4,Completed,Completed
+South,Online,Consumer,Basic,Card,3,35.67,11.34,5.12,4.0,1.0,1,107.01,12.13,94.88,Returned,Completed
+North,Partner,Consumer,Enterprise Suite,UPI,3,51.03,10.14,23.78,10.0,2.2,0,153.09,15.52,137.57,Returned,Completed
+South,Online,SMB,Basic,UPI,4,22.63,11.17,5.05,5.0,4.1,2,90.52,10.11,80.41,Cancelled,Completed
+North,Online,SMB,Premium,Net Banking,1,35.02,15.81,7.45,10.0,3.9,1,35.02,5.54,29.48,Completed,Completed
+South,Partner,Enterprise,Standard,UPI,5,71.67,18.2,7.6,10.0,5.1,2,358.35,65.22,293.13,Cancelled,Completed
+North,Online,Consumer,Basic,Wallet,5,39.37,15.0,7.04,1.0,3.7,0,196.85,29.53,167.32,Completed,Completed
+Central,Mobile App,Consumer,Enterprise Suite,Wallet,5,35.02,2.48,1.78,3.0,2.2,1,175.1,4.34,170.76,Cancelled,Completed
+North,Partner,SMB,Standard,Wallet,6,143.94,9.94,2.82,3.0,6.9,0,863.64,85.85,777.79,Completed,Completed
+Central,Mobile App,Consumer,Standard,Net Banking,4,7.38,7.85,12.82,7.0,6.1,2,29.52,2.32,27.2,Returned,Completed
+East,Partner,Consumer,Enterprise Suite,Net Banking,4,38.82,26.0,8.57,2.0,5.7,1,155.28,40.37,114.91,Completed,Completed
+West,Retail,SMB,Premium,UPI,5,26.43,12.82,9.61,2.0,4.5,1,132.15,16.94,115.21,Completed,Completed
+North,Online,Consumer,Basic,Wallet,3,22.93,11.54,3.68,2.0,6.6,2,68.79,7.94,60.85,Returned,Completed
+East,Retail,SMB,Basic,Card,5,18.76,11.69,4.89,4.0,3.6,3,93.8,10.97,82.83,Returned,Completed
+North,Online,Consumer,Basic,Card,3,27.3,6.21,3.47,4.0,3.1,1,81.9,5.09,76.81,Completed,Completed
+East,Retail,Consumer,Enterprise Suite,UPI,6,50.37,0.0,6.17,3.0,3.7,0,302.22,0.0,302.22,Completed,Completed
+North,Partner,SMB,Standard,Card,4,96.17,15.68,6.98,8.0,6.1,1,384.68,60.32,324.36,Completed,Completed
+South,Online,Consumer,Enterprise Suite,Wallet,4,51.13,9.65,5.32,6.0,3.1,2,204.52,19.74,184.78,Completed,Completed
+South,Retail,SMB,Basic,Wallet,5,41.45,16.64,5.69,3.0,3.1,0,207.25,34.49,172.76,Completed,Completed
+North,Retail,Consumer,Basic,Wallet,5,28.91,14.8,2.41,2.0,7.8,1,144.55,21.39,123.16,Completed,Completed
+East,Online,Consumer,Premium,Card,3,36.84,1.24,7.97,7.0,4.5,1,110.52,1.37,109.15,Cancelled,Completed
+West,Partner,SMB,Standard,Card,3,39.81,6.08,5.53,4.0,5.4,2,119.43,7.26,112.17,Completed,Completed
+West,Mobile App,Consumer,Standard,Net Banking,6,37.21,10.2,10.94,10.0,3.7,1,223.26,22.77,200.49,Returned,Completed
+North,Partner,Consumer,Standard,Net Banking,3,54.14,11.73,3.42,4.0,4.6,0,162.42,19.05,143.37,Returned,Completed
+South,Online,Consumer,Enterprise Suite,Card,4,36.76,12.85,4.71,3.0,4.1,0,147.04,18.89,128.15,Completed,Completed
+South,Online,Consumer,Premium,Wallet,4,21.06,10.94,2.01,5.0,4.9,3,84.24,9.22,75.02,Returned,Completed
+Central,Partner,Enterprise,Standard,Card,5,42.73,12.4,6.27,7.0,6.8,1,213.65,26.49,187.16,Completed,Completed
+South,Mobile App,Consumer,Basic,Card,3,22.67,8.41,2.6,8.0,4.1,0,68.01,5.72,62.29,Completed,Completed
+South,Online,Consumer,Basic,Net Banking,5,32.97,0.0,5.6,6.0,6.5,1,164.85,0.0,164.85,Completed,Completed
+North,Partner,Consumer,Basic,Wallet,3,23.71,8.52,13.61,10.0,5.4,0,71.13,6.06,65.07,Completed,Completed
+South,Online,Consumer,Basic,Card,2,57.0,0.0,29.8,3.0,4.1,1,114.0,0.0,114.0,Cancelled,Completed
+South,Partner,Consumer,Standard,Net Banking,3,68.8,14.12,14.03,5.0,5.9,3,206.4,29.14,177.26,Cancelled,Completed
+North,Online,SMB,Premium,Card,3,27.94,13.06,3.97,3.0,8.4,0,83.82,10.95,72.87,Cancelled,Completed
+North,Retail,Consumer,Premium,Card,5,34.65,10.55,10.21,9.0,1.4,0,173.25,18.28,154.97,Returned,Completed
+West,Online,Enterprise,Standard,Card,6,18.99,3.7,11.83,10.0,4.3,0,113.94,4.22,109.72,Completed,Completed
+North,Retail,Consumer,Premium,Wallet,3,32.26,0.0,9.87,9.0,3.6,2,96.78,0.0,96.78,Completed,Completed
+Central,Online,SMB,Premium,Card,3,36.49,3.02,7.49,6.0,2.4,0,109.47,3.31,106.16,Completed,Completed
+South,Mobile App,Consumer,Standard,UPI,3,40.77,6.53,5.31,9.0,9.1,1,122.31,7.99,114.32,Cancelled,Completed
+West,Mobile App,Consumer,Basic,Card,2,42.42,,8.23,,8.5,0,84.84,0.0,84.84,Returned,Completed
+West,Partner,Consumer,Standard,Net Banking,4,41.31,14.56,14.02,10.0,4.0,0,165.24,24.06,141.18,Cancelled,Completed
+East,Online,SMB,Basic,Net Banking,5,20.09,15.79,20.51,2.0,3.6,0,100.45,15.86,84.59,Cancelled,Completed
+North,Retail,Enterprise,Premium,Net Banking,4,24.67,8.51,6.22,2.0,,1,98.68,8.4,90.28,Completed,Completed
+West,Retail,Enterprise,Premium,Net Banking,4,95.45,4.02,6.34,4.0,4.2,1,381.8,15.35,366.45,Cancelled,Completed
+West,Mobile App,Consumer,Basic,Card,7,18.91,4.74,13.21,4.0,1.0,0,132.37,6.27,126.1,Returned,Completed
+Central,Mobile App,SMB,Enterprise Suite,Card,4,53.66,27.61,5.35,10.0,2.6,2,214.64,59.26,155.38,Completed,Completed
+Central,Online,Consumer,Basic,Net Banking,4,23.8,8.2,15.71,2.0,1.2,0,95.2,7.81,87.39,Cancelled,Completed
+North,Retail,SMB,Standard,UPI,6,36.52,10.13,4.62,2.0,5.4,2,219.12,22.2,196.92,Cancelled,Completed
+West,Online,SMB,Premium,Card,5,14.82,9.1,11.69,4.0,7.2,0,74.1,6.74,67.36,Cancelled,Completed
+East,Mobile App,Consumer,Premium,Net Banking,4,88.93,13.59,13.61,3.0,6.2,2,355.72,48.34,307.38,Completed,Completed
+North,Retail,Consumer,Basic,Card,7,85.75,14.25,7.58,10.0,4.2,1,600.25,85.54,514.71,Completed,Completed
+Central,Mobile App,SMB,Enterprise Suite,Wallet,4,36.75,19.9,15.34,6.0,8.3,2,147.0,29.25,117.75,Returned,Completed
+North,Online,SMB,Enterprise Suite,Wallet,4,36.7,16.5,8.63,6.0,7.9,3,146.8,24.22,122.58,Completed,Completed
+East,Mobile App,SMB,Enterprise Suite,Net Banking,4,23.77,3.65,7.71,9.0,5.4,1,95.08,3.47,91.61,Cancelled,Completed
+West,Retail,Consumer,Premium,UPI,6,48.62,5.78,4.14,2.0,6.3,0,291.72,16.86,274.86,Completed,Completed
+North,Mobile App,Consumer,Premium,UPI,5,29.27,6.74,4.95,8.0,5.5,0,146.35,9.86,136.49,Completed,Completed
+North,Partner,Enterprise,Enterprise Suite,Card,4,32.69,10.15,7.24,9.0,6.6,1,130.76,13.27,117.49,Completed,Completed
+West,Mobile App,Consumer,Basic,Net Banking,1,22.0,10.85,6.05,5.0,7.4,1,22.0,2.39,19.61,Completed,Completed
+West,Retail,SMB,Basic,Card,5,88.19,3.6,15.02,10.0,6.9,1,440.95,15.87,425.08,Completed,Completed
+East,Retail,Consumer,Enterprise Suite,UPI,3,79.95,8.06,9.14,3.0,2.0,1,239.85,19.33,220.52,Completed,Completed
+Central,Online,Consumer,Basic,UPI,4,22.97,7.2,7.25,10.0,6.2,0,91.88,6.62,85.26,Completed,Completed
+South,Online,Consumer,Standard,Net Banking,5,35.8,4.95,10.05,6.0,5.2,1,179.0,8.86,170.14,Returned,Completed
+North,Partner,Consumer,Standard,Wallet,5,17.55,21.39,4.3,3.0,5.6,3,87.75,18.77,68.98,Cancelled,Completed
+Central,Retail,Consumer,Standard,Net Banking,5,88.07,20.38,6.44,8.0,2.7,0,440.35,89.74,350.61,Cancelled,Completed
+Central,Mobile App,SMB,Basic,Card,2,54.77,14.73,5.03,5.0,4.1,0,109.54,16.14,93.4,Completed,Completed
+East,Partner,Consumer,Basic,,3,75.92,4.88,3.3,8.0,1.7,1,227.76,11.11,216.65,Completed,Completed
+Central,Partner,Consumer,Enterprise Suite,Card,4,52.53,4.4,3.97,9.0,4.7,3,210.12,9.25,200.87,Completed,Completed
+North,Partner,Consumer,Premium,Card,3,15.17,21.0,6.97,2.0,6.3,0,45.51,9.56,35.95,Completed,Completed
+South,Retail,Enterprise,Basic,Net Banking,5,104.17,13.65,18.01,5.0,6.2,0,520.85,71.1,449.75,Returned,Completed
+East,Retail,Enterprise,Standard,Net Banking,3,10.67,21.83,5.9,7.0,4.1,1,32.01,6.99,25.02,Completed,Completed
+Central,Retail,Consumer,Premium,Net Banking,5,105.51,4.43,6.93,10.0,3.5,2,527.55,23.37,504.18,Returned,Completed
+South,Online,Consumer,Standard,Net Banking,4,45.53,7.58,7.9,,5.8,1,182.12,13.8,168.32,Completed,Completed
+West,Retail,Enterprise,Basic,Card,4,23.48,5.16,1.8,3.0,5.5,3,93.92,4.85,89.07,Completed,Completed
+North,Partner,Consumer,Basic,UPI,4,28.68,8.77,4.35,5.0,4.0,1,114.72,10.06,104.66,Returned,Completed
+Central,Online,Consumer,Basic,Net Banking,3,81.77,7.43,16.89,4.0,3.6,0,245.31,18.23,227.08,Returned,Completed
+North,Partner,Enterprise,Enterprise Suite,Wallet,6,63.58,16.28,14.19,6.0,6.8,0,381.48,62.1,319.38,Completed,Completed
+West,Mobile App,Consumer,Premium,Wallet,4,26.24,9.94,7.57,7.0,7.3,2,104.96,10.43,94.53,Completed,Completed
+South,Mobile App,SMB,Enterprise Suite,Net Banking,2,78.78,14.17,7.34,10.0,3.4,1,157.56,22.33,135.23,Completed,Completed
+North,Mobile App,SMB,Premium,Net Banking,3,39.88,3.29,6.83,9.0,4.8,0,119.64,3.94,115.7,Completed,Completed
+East,Mobile App,Consumer,Basic,Net Banking,6,28.25,2.01,9.75,3.0,3.3,1,169.5,3.41,166.09,Cancelled,Completed
+West,Retail,Consumer,Premium,Card,7,23.5,0.0,12.32,5.0,5.2,0,164.5,0.0,164.5,Cancelled,Completed
+North,Retail,Consumer,Basic,UPI,3,64.38,12.77,4.9,10.0,5.1,2,193.14,24.66,168.48,Returned,Completed
+West,Online,Consumer,Enterprise Suite,UPI,1,29.87,5.65,12.78,8.0,2.8,1,29.87,1.69,28.18,Completed,Completed
+Central,Partner,Consumer,Standard,Wallet,4,18.26,6.49,7.47,1.0,4.4,2,73.04,4.74,68.3,Completed,Completed
+West,Online,SMB,Enterprise Suite,Card,4,30.69,10.05,4.96,5.0,4.5,2,122.76,12.34,110.42,Returned,Completed
+Central,Online,Enterprise,Basic,Wallet,5,64.78,7.8,1.1,2.0,7.3,1,323.9,25.26,298.64,Completed,Completed
+South,Mobile App,SMB,Basic,Net Banking,4,24.64,5.22,11.14,4.0,3.6,0,98.56,5.14,93.42,Completed,Completed
+West,Online,Enterprise,Enterprise Suite,Wallet,4,27.25,2.27,9.93,2.0,2.0,1,109.0,2.47,106.53,Completed,Completed
+West,Partner,Consumer,Standard,Card,5,59.04,16.73,14.83,2.0,2.2,2,295.2,49.39,245.81,Completed,Completed
+North,Online,SMB,Basic,Wallet,1,63.86,8.51,8.04,3.0,4.8,0,63.86,5.43,58.43,Cancelled,Completed
+Central,Online,SMB,Basic,Net Banking,2,29.8,11.47,13.82,5.0,7.7,1,59.6,6.84,52.76,Completed,Completed
+West,Online,Consumer,Enterprise Suite,Wallet,4,15.48,9.75,13.55,7.0,3.5,1,61.92,6.04,55.88,Returned,Completed
+Central,Online,SMB,Standard,Wallet,3,20.57,0.57,5.09,7.0,3.2,1,61.71,0.35,61.36,Cancelled,Completed
+East,Retail,Consumer,Premium,Wallet,5,113.11,0.0,4.24,7.0,6.3,0,565.55,0.0,565.55,Completed,Completed
+North,Partner,Enterprise,Basic,Net Banking,2,86.37,7.24,3.92,8.0,3.7,3,172.74,12.51,160.23,Completed,Completed
+East,Online,Enterprise,Enterprise Suite,Card,2,95.28,12.06,2.92,1.0,1.2,2,190.56,22.98,167.58,Completed,Completed
+West,Partner,Consumer,Premium,Wallet,3,32.95,10.24,9.47,3.0,4.7,3,98.85,10.12,88.73,Completed,Completed
+South,Partner,Consumer,Enterprise Suite,Net Banking,5,34.94,6.97,3.5,5.0,2.8,0,174.7,12.18,162.52,Completed,Completed
+South,Partner,Consumer,Basic,Wallet,4,32.33,13.44,1.78,7.0,5.8,0,129.32,17.38,111.94,Cancelled,Completed
+East,Retail,Consumer,Standard,Net Banking,5,56.74,0.0,13.66,8.0,6.0,0,283.7,0.0,283.7,Cancelled,Completed
+West,Online,Consumer,Standard,UPI,5,39.26,31.17,12.88,5.0,2.0,0,196.3,61.19,135.11,Returned,Completed
+South,Online,SMB,Basic,Wallet,7,70.6,9.84,4.95,4.0,5.9,2,494.2,48.63,445.57,Completed,Completed
+Central,Mobile App,Enterprise,Premium,Card,5,83.7,7.13,9.87,8.0,7.4,1,418.5,29.84,388.66,Completed,Completed
+Central,Mobile App,Consumer,Standard,Wallet,1,67.34,14.48,19.55,5.0,,2,67.34,9.75,57.59,Completed,Completed
+South,Retail,SMB,Standard,Net Banking,5,92.22,13.1,7.75,9.0,5.7,1,461.1,60.4,400.7,Returned,Completed
+North,Partner,Consumer,Basic,Wallet,6,53.82,11.63,5.67,5.0,4.6,1,322.92,37.56,285.36,Cancelled,Completed
+South,Partner,Consumer,Basic,Net Banking,2,68.94,3.66,4.22,9.0,7.3,0,137.88,5.05,132.83,Completed,Completed
+West,Retail,SMB,Basic,Wallet,5,63.06,4.31,3.46,10.0,5.4,0,315.3,13.59,301.71,Completed,Completed
+East,Online,SMB,Basic,UPI,2,37.25,10.6,10.11,7.0,2.3,0,74.5,7.9,66.6,Completed,Completed
+West,Partner,Consumer,Standard,UPI,5,37.54,8.15,5.48,6.0,3.6,1,187.7,15.3,172.4,Completed,Completed
+South,Online,SMB,Premium,Net Banking,5,48.88,2.11,0.63,9.0,4.1,2,244.4,5.16,239.24,Completed,Completed
+West,Online,Enterprise,Premium,Card,5,11.41,10.86,13.83,7.0,4.6,0,57.05,6.2,50.85,Completed,Completed
+West,Online,Enterprise,Standard,UPI,5,21.01,12.45,6.62,,1.0,2,105.05,13.08,91.97,Completed,Completed
+Central,Retail,Consumer,Basic,UPI,3,43.9,11.39,5.29,4.0,7.0,3,131.7,15.0,116.7,Completed,Completed
+Central,Online,Enterprise,Standard,UPI,4,44.4,11.76,12.37,5.0,7.0,0,177.6,20.89,156.71,Returned,Completed
+Central,Online,Consumer,Premium,UPI,3,48.52,0.0,1.92,4.0,6.7,1,145.56,0.0,145.56,Completed,Completed
+Central,Mobile App,Consumer,Standard,Card,7,92.51,9.62,3.61,3.0,4.2,3,647.57,62.3,585.27,Cancelled,Completed
+South,Online,Consumer,Premium,Net Banking,2,55.76,10.33,4.41,7.0,6.1,0,111.52,11.52,100.0,Cancelled,Completed
+South,Retail,Consumer,Basic,Wallet,6,24.65,12.32,3.15,8.0,5.4,0,147.9,18.22,129.68,Cancelled,Completed
+East,Mobile App,SMB,Standard,Net Banking,1,12.31,9.93,6.99,3.0,4.8,3,12.31,1.22,11.09,Completed,Completed
+East,Retail,SMB,Premium,Wallet,2,55.67,16.51,26.77,6.0,6.2,0,111.34,18.38,92.96,Completed,Completed
+East,Online,SMB,Standard,Card,5,34.88,8.46,15.37,8.0,3.7,1,174.4,14.75,159.65,Completed,Completed

@@ -1,0 +1,247 @@
+{
+  "engine_version": "V1.0",
+  "run_id": "ADIS-260-20260925233005",
+  "rows": 750,
+  "columns": 19,
+  "target": "status",
+  "target_type": null,
+  "hypotheses_generated": 12,
+  "supported_hypotheses": 0,
+  "findings": [
+    {
+      "hypothesis_id": "H1",
+      "kind": "categorical_vs_target",
+      "variables": [
+        "customer_segment",
+        "status"
+      ],
+      "statement": "status varies across customer_segment groups.",
+      "test": "Chi-square / Cramer's V",
+      "statistic": null,
+      "p_value": 0.0026234252391246944,
+      "effect_size": 0.09071346773177073,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "STATISTICALLY_SIGNIFICANT_BUT_SMALL",
+      "rank": 1,
+      "chart_type": "grouped_bar"
+    },
+    {
+      "hypothesis_id": "H2",
+      "kind": "categorical_vs_target",
+      "variables": [
+        "payment_method",
+        "status"
+      ],
+      "statement": "status varies across payment_method groups.",
+      "test": "Chi-square / Cramer's V",
+      "statistic": null,
+      "p_value": 0.2372408742134856,
+      "effect_size": 0.03696927501418761,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 735,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 2,
+      "chart_type": "grouped_bar"
+    },
+    {
+      "hypothesis_id": "H3",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "discount_pct",
+        "status"
+      ],
+      "statement": "status differs across levels of discount_pct.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 5.424793223834789,
+      "p_value": 0.06637753474388518,
+      "effect_size": 0.004628098951128094,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 743,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 3,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H4",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "discount_amount",
+        "status"
+      ],
+      "statement": "status differs across levels of discount_amount.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 3.9589453920999365,
+      "p_value": 0.13814206096351717,
+      "effect_size": 0.0026224168568941587,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 4,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H5",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "delivery_days",
+        "status"
+      ],
+      "statement": "status differs across levels of delivery_days.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 2.421342197261246,
+      "p_value": 0.29799722677904467,
+      "effect_size": 0.0005724758114962583,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 739,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 5,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H6",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "support_tickets",
+        "status"
+      ],
+      "statement": "status differs across levels of support_tickets.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 1.9837477327795485,
+      "p_value": 0.370881057914818,
+      "effect_size": 0.0,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 6,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H7",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "customer_satisfaction",
+        "status"
+      ],
+      "statement": "status differs across levels of customer_satisfaction.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 1.773588500356258,
+      "p_value": 0.41197432473530304,
+      "effect_size": 0.0,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 732,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 7,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H8",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "shipping_cost",
+        "status"
+      ],
+      "statement": "status differs across levels of shipping_cost.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 1.4888595311394857,
+      "p_value": 0.4750050869816719,
+      "effect_size": 0.0,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 8,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H9",
+      "kind": "categorical_vs_target",
+      "variables": [
+        "channel",
+        "status"
+      ],
+      "statement": "status varies across channel groups.",
+      "test": "Chi-square / Cramer's V",
+      "statistic": null,
+      "p_value": 0.5723707118649157,
+      "effect_size": 0.0,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 9,
+      "chart_type": "grouped_bar"
+    },
+    {
+      "hypothesis_id": "H10",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "unit_price",
+        "status"
+      ],
+      "statement": "status differs across levels of unit_price.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 0.857467140413769,
+      "p_value": 0.6513334406995419,
+      "effect_size": 0.0,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 10,
+      "chart_type": "boxplot"
+    },
+    {
+      "hypothesis_id": "H11",
+      "kind": "categorical_vs_target",
+      "variables": [
+        "product",
+        "status"
+      ],
+      "statement": "status varies across product groups.",
+      "test": "Chi-square / Cramer's V",
+      "statistic": null,
+      "p_value": 0.6594609564898517,
+      "effect_size": 0.0,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 11,
+      "chart_type": "grouped_bar"
+    },
+    {
+      "hypothesis_id": "H12",
+      "kind": "numeric_vs_target",
+      "variables": [
+        "gross_value",
+        "status"
+      ],
+      "statement": "status differs across levels of gross_value.",
+      "test": "Kruskal-Wallis / epsilon-squared",
+      "statistic": 0.5513389010259441,
+      "p_value": 0.7590637974458975,
+      "effect_size": 0.0,
+      "effect_strength": "NEGLIGIBLE",
+      "sample_size": 750,
+      "direction": null,
+      "status": "NOT_SUPPORTED",
+      "rank": 12,
+      "chart_type": "boxplot"
+    }
+  ],
+  "governance": {
+    "calculations_authority": "ADIS Python hypothesis engine",
+    "llm_may_calculate": false,
+    "causal_claims_allowed": false,
+    "statistical_significance_threshold": 0.05,
+    "practical_significance_threshold": 0.1
+  }
+}

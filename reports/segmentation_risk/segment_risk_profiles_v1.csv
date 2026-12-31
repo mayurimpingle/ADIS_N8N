@@ -1,0 +1,3 @@
+segment_id,segment_label,seller_count,average_risk_score,median_risk_score,high_risk_sellers,elevated_risk_sellers,watch_sellers,stable_sellers,growth_signals,average_value_change_pct,average_forecast_change_pct,high_risk_rate,elevated_or_higher_rate
+0,High-Value Concentrated Sellers,1474,48.066485753052916,50.0,452,526,373,123,373,11.248574574938138,-1.8695061683431116,30.664857530529172,66.35006784260516
+1,Lower-Activity Sellers,263,25.0,25.0,17,55,102,89,127,27.015193563791193,40.839335369456784,6.4638783269961975,27.376425855513308

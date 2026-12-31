@@ -1,0 +1,11 @@
+column,score,eligible,reasons,non_null,missing_rate,unique_count,unique_ratio,dtype
+risk_category,67.5306,True,compact class structure; 3 classes; target-semantic name,358,0.12469437652811732,3,0.008379888268156424,str
+jumping_red_light_number_of_accidents,5.0,True,19 classes; identifier semantic hint,50,0.8777506112469438,19,0.38,float64
+use_of_mobile_phone_number_of_accidents,5.0,True,18 classes; identifier semantic hint,50,0.8777506112469438,18,0.36,float64
+accident_change_2016_to_2018,-15.0,False,37 classes; numeric high-cardinality target,255,0.37652811735941316,37,0.1450980392156863,float64
+accidents_2016,-15.0,False,42 classes; numeric high-cardinality target,273,0.33251833740831294,42,0.15384615384615385,float64
+accidents_2017,-15.0,False,41 classes; numeric high-cardinality target,266,0.34963325183374083,41,0.15413533834586465,float64
+accidents_2018,-15.0,False,43 classes; numeric high-cardinality target,255,0.37652811735941316,43,0.16862745098039217,float64
+total_accidents,-43.0,False,82 distinct values; numeric high-cardinality target,273,0.33251833740831294,82,0.30036630036630035,float64
+average_annual_accidents,-44.5,False,88 distinct values; numeric high-cardinality target,273,0.33251833740831294,88,0.32234432234432236,float64
+accident_change_percent,-50.0,False,110 distinct values; numeric high-cardinality target,239,0.4156479217603912,110,0.4602510460251046,float64

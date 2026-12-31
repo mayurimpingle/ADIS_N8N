@@ -1,0 +1,19 @@
+metric,value
+v1_2_risk_scored,1737
+v1_3_risk_scored,2000
+common_sellers,1737
+v1_2_only,0
+v1_3_only,263
+population_difference,263
+segmented_sellers,3095
+business_rows,112646
+business_start,2016-08-10 10:34:01
+business_end,2018-12-09 13:24:27
+v1_3_matches_ge_3_month_rule,True
+v1_2_matches_ge_3_month_rule,False
+v1_3_active_months_column_matches_recalc,True
+v1_2_active_months_column_matches_recalc,True
+v1_3_subset_of_segmentation,True
+v1_2_subset_of_segmentation,True
+v1_3_only_min_active_months,3
+v1_3_only_max_active_months,3

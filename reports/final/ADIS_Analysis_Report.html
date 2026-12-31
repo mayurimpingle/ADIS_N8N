@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset='UTF-8'>
+<title>ADIS Analysis Report</title>
+
+        <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f5f7fa;
+            color: #202124;
+        }
+
+        .header {
+            background: #1f2937;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        .header p {
+            margin-top: 8px;
+            color: #d1d5db;
+        }
+
+        .section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .card {
+            background: #f9fafb;
+            padding: 18px;
+            border-radius: 10px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .card-title {
+            font-size: 13px;
+            color: #6b7280;
+            margin-bottom: 8px;
+        }
+
+        .card-value {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .insight {
+            border-left: 5px solid #374151;
+            padding: 15px;
+            margin: 15px 0;
+            background: #f9fafb;
+        }
+
+        .importance {
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 10px;
+            border-bottom: 1px solid #e5e7eb;
+            text-align: left;
+        }
+
+        th {
+            background: #f3f4f6;
+        }
+
+        img {
+            max-width: 100%;
+            margin: 10px 0;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+        }
+
+        ul {
+            line-height: 1.7;
+        }
+
+        </style>
+        
+</head>
+<body>
+<div class='header'>
+<h1>ADIS — Automated Data Intelligence Report</h1>
+<p>Generated: 2026-09-24T01:57:38</p>
+</div>
+<div class='section'>
+<h2>Executive Summary</h2>
+<ul>
+<li>ADIS analyzed 112,650 records across 25 columns.</li>
+<li>The dataset contains 98,666 unique orders, 32,951 unique products and 3,095 unique sellers.</li>
+<li>Total transaction value is 15,843,553.24.</li>
+<li>High-value transactions represent 10.0% of records.</li>
+<li>The top 10% of sellers account for 66.76% of transaction value.</li>
+<li>Average freight represents 21.34% of total item value.</li>
+<li>ADIS generated 16 structured analytical insights.</li>
+</ul>
+</div>
+<div class='section'>
+<h2>Key Performance Indicators</h2>
+<div class='cards'>
+<div class='card'>
+<div class='card-title'>Total Rows</div>
+<div class='card-value'>112650</div>
+</div>
+<div class='card'>
+<div class='card-title'>Unique Orders</div>
+<div class='card-value'>98666</div>
+</div>
+<div class='card'>
+<div class='card-title'>Unique Products</div>
+<div class='card-value'>32951</div>
+</div>
+<div class='card'>
+<div class='card-title'>Unique Sellers</div>
+<div class='card-value'>3095</div>
+</div>
+<div class='card'>
+<div class='card-title'>Total Transaction Value</div>
+<div class='card-value'>15843553.24</div>
+</div>
+<div class='card'>
+<div class='card-title'>Average Transaction Value</div>
+<div class='card-value'>140.64</div>
+</div>
+<div class='card'>
+<div class='card-title'>Average Freight Percentage</div>
+<div class='card-value'>21.34</div>
+</div>
+<div class='card'>
+<div class='card-title'>High Value Transaction Rate</div>
+<div class='card-value'>10.0</div>
+</div>
+<div class='card'>
+<div class='card-title'>Top 10 Percent Seller Value Concentration</div>
+<div class='card-value'>66.76</div>
+</div>
+</div>
+</div>
+<div class='section'>
+<h2>Data Quality</h2>
+<table>
+<tr><th>Metric</th><th>Value</th></tr>
+<tr><td>missing_values</td><td>0</td></tr>
+<tr><td>duplicate_rows</td><td>0</td></tr>
+<tr><td>cleaning_actions</td><td>4</td></tr>
+</table>
+</div>
+<div class='section'>
+<h2>Dataset Overview</h2>
+<table>
+<tr><th>Metric</th><th>Value</th></tr>
+<tr><td>Rows</td><td>112650</td></tr>
+<tr><td>Columns</td><td>25</td></tr>
+<tr><td>Missing Values</td><td>0</td></tr>
+<tr><td>Duplicate Rows</td><td>0</td></tr>
+</table>
+</div>
+<div class='section'>
+<h2>Important Analytical Insights</h2>
+<div class='insight'>
+<h3>No missing values detected</h3>
+<p class='importance'>Importance: High</p>
+<p><strong>Finding:</strong> The current analytical dataset contains no missing values.</p>
+<p><strong>Evidence:</strong> Missing values = 0.</p>
+<p><strong>Recommended investigation:</strong> Continue monitoring future datasets for missing-value changes.</p>
+</div>
+<div class='insight'>
+<h3>Price distribution is right-skewed</h3>
+<p class='importance'>Importance: High</p>
+<p><strong>Finding:</strong> The average product price is substantially above the median, indicating that higher-priced observations are pulling the mean upward.</p>
+<p><strong>Evidence:</strong> Average price = 120.65; median price = 74.99; mean/median ratio = 1.61.</p>
+<p><strong>Recommended investigation:</strong> Investigate price segments and high-value products to determine which observations drive the skew.</p>
+</div>
+<div class='insight'>
+<h3>Transaction values show substantial skew</h3>
+<p class='importance'>Importance: High</p>
+<p><strong>Finding:</strong> Average transaction value is above median transaction value, indicating that relatively high-value transactions increase the average.</p>
+<p><strong>Evidence:</strong> Average transaction value = 140.64; median = 92.32.</p>
+<p><strong>Recommended investigation:</strong> Compare transaction-value segments and seller groups to identify the sources of high-value transactions.</p>
+</div>
+<div class='insight'>
+<h3>Freight accounts for a notable share of value</h3>
+<p class='importance'>Importance: High</p>
+<p><strong>Finding:</strong> Freight represents a substantial percentage of total item value on average.</p>
+<p><strong>Evidence:</strong> Average freight percentage = 21.34%.</p>
+<p><strong>Recommended investigation:</strong> Investigate whether freight burden varies systematically by product price segment or seller.</p>
+</div>
+<div class='insight'>
+<h3>High-value transactions form a defined segment</h3>
+<p class='importance'>Importance: High</p>
+<p><strong>Finding:</strong> The feature-engineering engine identifies the highest-value 10% of transactions as high-value transactions.</p>
+<p><strong>Evidence:</strong> 11,265 transactions; rate = 10.0%.</p>
+<p><strong>Recommended investigation:</strong> Compare high-value transactions against seller, product, freight and order-size characteristics.</p>
+</div>
+<div class='insight'>
+<h3>Transaction value is concentrated among a subset of sellers</h3>
+<p class='importance'>Importance: High</p>
+<p><strong>Finding:</strong> A relatively small segment of sellers accounts for a large share of total transaction value.</p>
+<p><strong>Evidence:</strong> 3,095 unique sellers; top 10% of sellers account for 66.76% of transaction value.</p>
+<p><strong>Recommended investigation:</strong> Investigate whether concentration is driven by seller order volume, product mix, or higher transaction values.</p>
+</div>
+<div class='insight'>
+<h3>Large transactional dataset</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The dataset contains a substantial number of transaction-level records across multiple analytical dimensions.</p>
+<p><strong>Evidence:</strong> 112,650 rows and 25 columns.</p>
+<p><strong>Recommended investigation:</strong> Use aggregation and segmentation to identify patterns rather than relying only on row-level analysis.</p>
+</div>
+<div class='insight'>
+<h3>No duplicate rows detected</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> No completely duplicated records were detected in the dataset.</p>
+<p><strong>Evidence:</strong> Duplicate rows = 0.</p>
+<p><strong>Recommended investigation:</strong> Continue checking business-key duplicates separately from exact row duplication.</p>
+</div>
+<div class='insight'>
+<h3>Most orders contain a small number of items</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The transaction-level dataset contains approximately 1.14 order-item records per unique order.</p>
+<p><strong>Evidence:</strong> 112,650 order-item records across 98,666 unique orders; ratio = 1.1417.</p>
+<p><strong>Recommended investigation:</strong> Investigate the distribution of items per order to determine whether multi-item orders form a distinct customer segment.</p>
+</div>
+<div class='insight'>
+<h3>Large price range detected</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The dataset contains a wide range of product prices.</p>
+<p><strong>Evidence:</strong> Minimum price = 0.85; maximum price = 6735.0.</p>
+<p><strong>Recommended investigation:</strong> Investigate premium-priced products and their contribution to total transaction value.</p>
+</div>
+<div class='insight'>
+<h3>Freight represents a measurable transaction cost</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> Freight contributes a meaningful portion of the average transaction value.</p>
+<p><strong>Evidence:</strong> Average freight value = 19.99.</p>
+<p><strong>Recommended investigation:</strong> Compare freight burden across price segments and sellers.</p>
+</div>
+<div class='insight'>
+<h3>freight_value and total_item_value relationship</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The variables show a moderate positive association.</p>
+<p><strong>Evidence:</strong> Correlation = 0.4817.</p>
+<p><strong>Recommended investigation:</strong> Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation.</p>
+</div>
+<div class='insight'>
+<h3>price and freight_percentage relationship</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The variables show a moderate negative association.</p>
+<p><strong>Evidence:</strong> Correlation = -0.4303.</p>
+<p><strong>Recommended investigation:</strong> Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation.</p>
+</div>
+<div class='insight'>
+<h3>price and freight_value relationship</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The variables show a moderate positive association.</p>
+<p><strong>Evidence:</strong> Correlation = 0.4142.</p>
+<p><strong>Recommended investigation:</strong> Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation.</p>
+</div>
+<div class='insight'>
+<h3>total_item_value and freight_percentage relationship</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The variables show a moderate negative association.</p>
+<p><strong>Evidence:</strong> Correlation = -0.4056.</p>
+<p><strong>Recommended investigation:</strong> Investigate the relationship with segmentation and, where appropriate, statistical testing. Correlation does not establish causation.</p>
+</div>
+<div class='insight'>
+<h3>Longitudinal transaction coverage available</h3>
+<p class='importance'>Importance: Medium</p>
+<p><strong>Finding:</strong> The dataset provides 1486 days of temporal coverage.</p>
+<p><strong>Evidence:</strong> 2016-08-10 10:34:01 to 2020-09-04 22:35:08.</p>
+<p><strong>Recommended investigation:</strong> Use time-based aggregation to investigate monthly, quarterly and seasonal changes.</p>
+</div>
+</div>
+<div class='section'>
+<h2>Generated EDA Charts</h2>
+<p>order_item_id_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\order_item_id_distribution.png'>
+<p>price_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\price_distribution.png'>
+<p>freight_value_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\freight_value_distribution.png'>
+<p>shipping_limit_year_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_year_distribution.png'>
+<p>shipping_limit_month_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_month_distribution.png'>
+<p>shipping_limit_quarter_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_quarter_distribution.png'>
+<p>shipping_limit_day_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_day_distribution.png'>
+<p>shipping_limit_day_of_week_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_day_of_week_distribution.png'>
+<p>shipping_limit_week_of_year_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_week_of_year_distribution.png'>
+<p>shipping_limit_hour_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_hour_distribution.png'>
+<p>total_item_value_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\total_item_value_distribution.png'>
+<p>freight_to_price_ratio_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\freight_to_price_ratio_distribution.png'>
+<p>freight_percentage_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\freight_percentage_distribution.png'>
+<p>items_per_order_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\items_per_order_distribution.png'>
+<p>seller_order_count_distribution.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\seller_order_count_distribution.png'>
+<p>shipping_limit_date_order_item_id_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_order_item_id_trend.png'>
+<p>shipping_limit_date_price_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_price_trend.png'>
+<p>shipping_limit_date_freight_value_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_freight_value_trend.png'>
+<p>shipping_limit_date_shipping_limit_year_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_shipping_limit_year_trend.png'>
+<p>shipping_limit_date_shipping_limit_month_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_shipping_limit_month_trend.png'>
+<p>shipping_limit_date_shipping_limit_quarter_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_shipping_limit_quarter_trend.png'>
+<p>shipping_limit_date_shipping_limit_day_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_shipping_limit_day_trend.png'>
+<p>shipping_limit_date_shipping_limit_day_of_week_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_shipping_limit_day_of_week_trend.png'>
+<p>shipping_limit_date_shipping_limit_week_of_year_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_shipping_limit_week_of_year_trend.png'>
+<p>shipping_limit_date_shipping_limit_hour_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_shipping_limit_hour_trend.png'>
+<p>shipping_limit_date_total_item_value_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_total_item_value_trend.png'>
+<p>shipping_limit_date_freight_to_price_ratio_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_freight_to_price_ratio_trend.png'>
+<p>shipping_limit_date_freight_percentage_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_freight_percentage_trend.png'>
+<p>shipping_limit_date_items_per_order_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_items_per_order_trend.png'>
+<p>shipping_limit_date_seller_order_count_trend.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\shipping_limit_date_seller_order_count_trend.png'>
+<p>correlation_matrix.png</p>
+<img src='C:\Users\jyoti\OneDrive\Desktop\ADIS\reports\eda\charts\correlation_matrix.png'>
+</div>
+<div class='section'>
+<h2>ADIS Analytical Method</h2>
+
+        <p>
+        ADIS separates numerical computation from interpretation.
+        Statistical calculations are performed by the Python
+        analytical engines, while the insight layer interprets
+        calculated evidence. Correlation is not treated as
+        causation, and statistical outliers are preserved for
+        investigation rather than automatically deleted.
+        </p>
+        
+</div>
+</body>
+</html>

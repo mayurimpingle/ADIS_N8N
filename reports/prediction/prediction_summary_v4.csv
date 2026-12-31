@@ -1,0 +1,16 @@
+metric,value
+evaluation_rows,4067
+evaluation_folds,6
+model_mae,496.14836124374887
+model_rmse,1108.0938613493854
+model_r2,0.4630613710256507
+model_mape_percent,128.80193784856547
+best_baseline,previous_month
+best_baseline_mae,543.1868133759529
+mae_improvement_percent,8.659719082622045
+final_feature_month,2018-11-01
+final_forecast_month,2018-12-01
+final_forecast_sellers,719
+final_forecast_total,263937.33058332687
+final_forecast_mean,367.08947229948103
+final_forecast_median,269.84037580552564

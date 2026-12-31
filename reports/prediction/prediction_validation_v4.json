@@ -1,0 +1,136 @@
+{
+  "engine": "ADIS Prediction Validation Engine V4",
+  "version": "4.0",
+  "source_model": "ADIS Prediction Engine V4",
+  "production_verdict": "PRODUCTION_READY",
+  "performance": {
+    "model_mae": 350.87286694810325,
+    "best_baseline_mae": 428.06068255481415,
+    "mae_improvement_percent": 18.031979752503158,
+    "model_r2": 0.4986824900623259,
+    "evaluation_folds": 6,
+    "expected_evaluation_rows": 5245,
+    "actual_prediction_rows": 5245,
+    "positive_improvement_folds": 6,
+    "fold_consistency": 1.0,
+    "fold_consistency_percent": 100.0
+  },
+  "fold_results": [
+    {
+      "test_month": "2018-07-01 00:00:00",
+      "train_rows": 12820,
+      "test_rows": 1112,
+      "model_mae": 394.12600225270813,
+      "previous_month_mae": 473.2946852517985,
+      "improvement_percent": 16.727143884358576,
+      "model_better": true
+    },
+    {
+      "test_month": "2018-08-01 00:00:00",
+      "train_rows": 13932,
+      "test_rows": 1251,
+      "model_mae": 402.35974796488085,
+      "previous_month_mae": 447.78660271782576,
+      "improvement_percent": 10.144755219836444,
+      "model_better": true
+    },
+    {
+      "test_month": "2018-09-01 00:00:00",
+      "train_rows": 15183,
+      "test_rows": 769,
+      "model_mae": 477.61763194685443,
+      "previous_month_mae": 687.9399349804942,
+      "improvement_percent": 30.572771304460357,
+      "model_better": true
+    },
+    {
+      "test_month": "2018-10-01 00:00:00",
+      "train_rows": 15952,
+      "test_rows": 704,
+      "model_mae": 259.8169410963739,
+      "previous_month_mae": 313.41953125000003,
+      "improvement_percent": 17.10250472899529,
+      "model_better": true
+    },
+    {
+      "test_month": "2018-11-01 00:00:00",
+      "train_rows": 16656,
+      "test_rows": 707,
+      "model_mae": 248.91995122985787,
+      "previous_month_mae": 303.7820792079208,
+      "improvement_percent": 18.059698623799676,
+      "model_better": true
+    },
+    {
+      "test_month": "2018-12-01 00:00:00",
+      "train_rows": 17363,
+      "test_rows": 702,
+      "model_mae": 245.75859959435365,
+      "previous_month_mae": 276.704358974359,
+      "improvement_percent": 11.183690598409756,
+      "model_better": true
+    }
+  ],
+  "error_distribution": {
+    "mean_absolute_error": 350.87286694810325,
+    "median_absolute_error": 144.55025025429626,
+    "p90_absolute_error": 763.5839285465522,
+    "p95_absolute_error": 1282.1853220396831,
+    "mean_absolute_percentage_error": 114.25484190550112,
+    "median_absolute_percentage_error": 56.24373841937788,
+    "p90_relative_error": 271.8525506466054
+  },
+  "coverage": {
+    "prediction_rows": 5245,
+    "expected_evaluation_rows": 5245,
+    "unique_sellers": 1770,
+    "evaluation_months": 6,
+    "total_actual_value": 3064850.72,
+    "total_predicted_value": 2979947.6934207086,
+    "prediction_to_actual_total_ratio": 0.9722978264405349
+  },
+  "aggregate_bias_percent": -2.7702173559465093,
+  "extreme_prediction_count": 355,
+  "extreme_prediction_rate_percent": 6.7683508102955185,
+  "top_10_percent_seller_error_share": 56.2192062308159,
+  "feature_importance": {
+    "available": true,
+    "feature_count": 13,
+    "top_feature": "rolling_3_value",
+    "top_feature_importance": 0.7027138634749559
+  },
+  "performance_checks": {
+    "model_beats_baseline": true,
+    "minimum_5_percent_improvement": true,
+    "positive_r2": true,
+    "at_least_3_evaluation_folds": true,
+    "all_folds_have_test_rows": true,
+    "beats_baseline_in_every_fold": true,
+    "fold_consistency_at_least_75_percent": true
+  },
+  "prediction_checks": {
+    "required_columns_present": true,
+    "no_missing_predictions": "True",
+    "no_negative_predictions": "True",
+    "no_infinite_predictions": "True",
+    "positive_actual_values": "True",
+    "prediction_rows_match_evaluation": true,
+    "multiple_sellers": true,
+    "multiple_evaluation_months": true,
+    "extreme_prediction_rate_below_10_percent": true,
+    "aggregate_bias_within_20_percent": true,
+    "feature_importance_available": true
+  },
+  "failed_checks": [],
+  "methodological_notes": [
+    "Evaluation uses strict temporal ordering.",
+    "Model performance is compared against explicit baseline forecasts.",
+    "The continuous business period was used rather than isolated 2020 observations.",
+    "V4 predicts transaction value for sellers active in the preceding business month.",
+    "Feature importance is validated from the Random Forest feature-importance metadata.",
+    "Statistical prediction performance does not establish causality.",
+    "Production deployment should monitor future model performance.",
+    "Production deployment should monitor data drift and prediction drift.",
+    "The 2018-12 result is an evaluation-period forecast and should not automatically be described as a future forecast beyond the dataset."
+  ]
+}

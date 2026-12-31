@@ -1,0 +1,12 @@
+metric,value
+freeze_status,FROZEN_ACCEPT_WITH_MONITORING
+checks_passed,28
+checks_total,28
+v1_2_risk_population,1737
+v1_3_risk_population,2000
+newly_eligible_sellers,263
+official_forecast_sellers,719
+risk_forecast_overlap,697
+forecast_coverage_pct,34.85
+forecast_governance_threshold_pct,90.0
+governance_verdict,ACCEPT_WITH_MONITORING

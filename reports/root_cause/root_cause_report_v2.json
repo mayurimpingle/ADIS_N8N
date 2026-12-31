@@ -1,0 +1,245 @@
+{
+  "engine": "ADIS Independent Root Cause Analysis Engine",
+  "version": "2.0",
+  "status": "READY",
+  "methodology": {
+    "purpose": "Identify independent factors associated with confirmed V3 anomalies.",
+    "leakage_control": {
+      "enabled": true,
+      "excluded_variables": [
+        "price",
+        "freight_value",
+        "total_item_value",
+        "freight_percentage",
+        "freight_to_price_ratio",
+        "price_segment",
+        "freight_segment"
+      ],
+      "reason": "Excluded variables were directly used by V3 anomaly detection or mathematically derived from those signals."
+    },
+    "categorical_test": "Chi-square + Cramer's V",
+    "numeric_test": "Mann-Whitney U + rank-biserial correlation",
+    "multiple_testing": "Benjamini-Hochberg FDR",
+    "p_value_threshold": 0.05,
+    "minimum_effect_size": 0.1,
+    "minimum_seller_records": 10,
+    "minimum_month_records": 100,
+    "causality_warning": "Association does not establish causality."
+  },
+  "dataset": {
+    "records": 112650,
+    "confirmed_anomalies": 3179,
+    "confirmed_anomaly_rate": 0.028220150909897913
+  },
+  "testing": {
+    "factors_tested": 7,
+    "fdr_supported": 5,
+    "meaningful_factors": 1
+  },
+  "meaningful_independent_factors": [
+    {
+      "feature": "seller_order_count",
+      "type": "numeric",
+      "test": "Mann-Whitney U + rank-biserial correlation",
+      "statistic": 101366632.0,
+      "p_value": 0.0,
+      "effect_size": -0.41744705871376186,
+      "effect_interpretation": "Moderate association",
+      "sample_size": 112650,
+      "normal_count": 109471,
+      "anomaly_count": 3179,
+      "normal_median": 175.0,
+      "anomaly_median": 49.0,
+      "median_difference": -126.0,
+      "q_value": 0.0,
+      "fdr_supported": "True",
+      "interpretation": "seller_order_count is independently associated with anomaly status. The observed effect is moderate association. This is not evidence of causation.",
+      "recommended_investigation": "Investigate whether the seller_order_count relationship reflects an operational process, data-quality pattern, or another confounding factor."
+    }
+  ],
+  "seller_analysis": {
+    "total_sellers": 3095,
+    "eligible_sellers": 1381,
+    "sellers_above_10pct_anomaly_rate": 177,
+    "sellers_above_2x_global_rate": 259,
+    "highlights": [
+      {
+        "seller_id": "17f51e7198701186712e53a39c564617",
+        "records": 61,
+        "anomaly_count": 61,
+        "anomaly_rate": 1.0,
+        "rate_lift_vs_global": 35.435671594841146,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "f62d7bb4a613ec758a03342d46b580b2",
+        "records": 32,
+        "anomaly_count": 32,
+        "anomaly_rate": 1.0,
+        "rate_lift_vs_global": 35.435671594841146,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "dbdd0ec73a4817971d962698f2fea022",
+        "records": 16,
+        "anomaly_count": 16,
+        "anomaly_rate": 1.0,
+        "rate_lift_vs_global": 35.435671594841146,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "87b740daf17b5d1be335a64164ec6842",
+        "records": 13,
+        "anomaly_count": 13,
+        "anomaly_rate": 1.0,
+        "rate_lift_vs_global": 35.435671594841146,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "40db9e9aa57f7bb151bcda6b0f9bdbb7",
+        "records": 12,
+        "anomaly_count": 12,
+        "anomaly_rate": 1.0,
+        "rate_lift_vs_global": 35.435671594841146,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "ccb83a794700270fde70898fe9ff368b",
+        "records": 12,
+        "anomaly_count": 12,
+        "anomaly_rate": 1.0,
+        "rate_lift_vs_global": 35.435671594841146,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "8b8cfc8305aa441e4239358c9f6f2485",
+        "records": 15,
+        "anomaly_count": 14,
+        "anomaly_rate": 0.9333333333333333,
+        "rate_lift_vs_global": 33.0732934885184,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "b37c4c02bda3161a7546a4e6d222d5b2",
+        "records": 15,
+        "anomaly_count": 14,
+        "anomaly_rate": 0.9333333333333333,
+        "rate_lift_vs_global": 33.0732934885184,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "c9a06ece156bb057372c68718ec8909b",
+        "records": 14,
+        "anomaly_count": 12,
+        "anomaly_rate": 0.8571428571428571,
+        "rate_lift_vs_global": 30.373432795578122,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "59417c56835dd8e2e72f91f809cd4092",
+        "records": 18,
+        "anomaly_count": 15,
+        "anomaly_rate": 0.8333333333333334,
+        "rate_lift_vs_global": 29.52972632903429,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "1c5e4e49b9079480255b49d50aac1aa9",
+        "records": 12,
+        "anomaly_count": 10,
+        "anomaly_rate": 0.8333333333333334,
+        "rate_lift_vs_global": 29.52972632903429,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "31ae0774c17fabd06ff707cc5bde005f",
+        "records": 11,
+        "anomaly_count": 9,
+        "anomaly_rate": 0.8181818181818182,
+        "rate_lift_vs_global": 28.992822213960938,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "ff69aa92bb6b1bf9b8b7a51c2ed9cf8b",
+        "records": 20,
+        "anomaly_count": 15,
+        "anomaly_rate": 0.75,
+        "rate_lift_vs_global": 26.576753696130858,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "a6bd7d1ccdac48c6b33b28596b7eb122",
+        "records": 16,
+        "anomaly_count": 12,
+        "anomaly_rate": 0.75,
+        "rate_lift_vs_global": 26.576753696130858,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "2bf6a2c1e71bbd29a4ad64e6d3c3629f",
+        "records": 31,
+        "anomaly_count": 23,
+        "anomaly_rate": 0.7419354838709677,
+        "rate_lift_vs_global": 26.29098215101117,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "2fdde51ad3e12f297da656d4fbd5d0b5",
+        "records": 10,
+        "anomaly_count": 7,
+        "anomaly_rate": 0.7,
+        "rate_lift_vs_global": 24.8049701163888,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "b32be1695eb7ec5f10f72d9610a12527",
+        "records": 46,
+        "anomaly_count": 31,
+        "anomaly_rate": 0.6739130434782609,
+        "rate_lift_vs_global": 23.880561292175553,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "257e61d3251fb5efb9daadddbc2cf7ca",
+        "records": 12,
+        "anomaly_count": 8,
+        "anomaly_rate": 0.6666666666666666,
+        "rate_lift_vs_global": 23.62378106322743,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "cb41bfbcbda0aea354a834ab222f9a59",
+        "records": 12,
+        "anomaly_count": 8,
+        "anomaly_rate": 0.6666666666666666,
+        "rate_lift_vs_global": 23.62378106322743,
+        "above_global_rate": true
+      },
+      {
+        "seller_id": "712e6ed8aa4aa1fa65dab41fed5737e4",
+        "records": 87,
+        "anomaly_count": 57,
+        "anomaly_rate": 0.6551724137931034,
+        "rate_lift_vs_global": 23.216474493171784,
+        "above_global_rate": true
+      }
+    ]
+  },
+  "time_analysis": {
+    "months_total": 32,
+    "eligible_months": 25,
+    "highest_eligible_month": "2016-10",
+    "highest_eligible_month_rate": 0.038314176245210725
+  },
+  "executive_findings": [
+    {
+      "factor": "seller_order_count",
+      "effect_size": -0.41744705871376186,
+      "effect_interpretation": "Moderate association",
+      "p_value": 0.0,
+      "q_value": 0.0,
+      "fdr_supported": "True",
+      "interpretation": "seller_order_count is independently associated with anomaly status. The observed effect is moderate association. This is not evidence of causation."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+finding_id,category,severity,title,finding,target_candidate,target_score,source,interpretation_limit
+TARGET-001,TARGET,INFO,Potential analysis target,'status' was identified as a target candidate by adaptive analysis. Reported target score: 0.9500.,status,0.95,target_analysis,Target candidacy does not establish predictive usefulness.
+TARGET-002,TARGET,INFO,Potential analysis target,'channel' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.,channel,0.5,target_analysis,Target candidacy does not establish predictive usefulness.
+TARGET-003,TARGET,INFO,Potential analysis target,'customer_satisfaction' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.,customer_satisfaction,0.5,target_analysis,Target candidacy does not establish predictive usefulness.
+TARGET-004,TARGET,INFO,Potential analysis target,'customer_segment' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.,customer_segment,0.5,target_analysis,Target candidacy does not establish predictive usefulness.
+TARGET-005,TARGET,INFO,Potential analysis target,'payment_method' was identified as a target candidate by adaptive analysis. Reported target score: 0.5000.,payment_method,0.5,target_analysis,Target candidacy does not establish predictive usefulness.

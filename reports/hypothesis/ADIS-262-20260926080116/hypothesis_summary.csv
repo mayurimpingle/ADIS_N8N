@@ -1,0 +1,13 @@
+hypothesis_id,kind,variables,statement,test,statistic,p_value,effect_size,effect_strength,sample_size,direction,status,rank,chart_type
+H1,categorical_vs_target,"['customer_segment', 'status']",status varies across customer_segment groups.,Chi-square / Cramer's V,,0.0026234252391246944,0.09071346773177073,NEGLIGIBLE,750,,STATISTICALLY_SIGNIFICANT_BUT_SMALL,1,grouped_bar
+H2,categorical_vs_target,"['payment_method', 'status']",status varies across payment_method groups.,Chi-square / Cramer's V,,0.2372408742134856,0.03696927501418761,NEGLIGIBLE,735,,NOT_SUPPORTED,2,grouped_bar
+H3,numeric_vs_target,"['discount_pct', 'status']",status differs across levels of discount_pct.,Kruskal-Wallis / epsilon-squared,5.424793223834789,0.06637753474388518,0.004628098951128094,NEGLIGIBLE,743,,NOT_SUPPORTED,3,boxplot
+H4,numeric_vs_target,"['discount_amount', 'status']",status differs across levels of discount_amount.,Kruskal-Wallis / epsilon-squared,3.9589453920999365,0.13814206096351717,0.0026224168568941587,NEGLIGIBLE,750,,NOT_SUPPORTED,4,boxplot
+H5,numeric_vs_target,"['delivery_days', 'status']",status differs across levels of delivery_days.,Kruskal-Wallis / epsilon-squared,2.421342197261246,0.29799722677904467,0.0005724758114962583,NEGLIGIBLE,739,,NOT_SUPPORTED,5,boxplot
+H6,numeric_vs_target,"['support_tickets', 'status']",status differs across levels of support_tickets.,Kruskal-Wallis / epsilon-squared,1.9837477327795485,0.370881057914818,0.0,NEGLIGIBLE,750,,NOT_SUPPORTED,6,boxplot
+H7,numeric_vs_target,"['customer_satisfaction', 'status']",status differs across levels of customer_satisfaction.,Kruskal-Wallis / epsilon-squared,1.773588500356258,0.41197432473530304,0.0,NEGLIGIBLE,732,,NOT_SUPPORTED,7,boxplot
+H8,numeric_vs_target,"['shipping_cost', 'status']",status differs across levels of shipping_cost.,Kruskal-Wallis / epsilon-squared,1.4888595311394857,0.4750050869816719,0.0,NEGLIGIBLE,750,,NOT_SUPPORTED,8,boxplot
+H9,categorical_vs_target,"['channel', 'status']",status varies across channel groups.,Chi-square / Cramer's V,,0.5723707118649157,0.0,NEGLIGIBLE,750,,NOT_SUPPORTED,9,grouped_bar
+H10,numeric_vs_target,"['unit_price', 'status']",status differs across levels of unit_price.,Kruskal-Wallis / epsilon-squared,0.857467140413769,0.6513334406995419,0.0,NEGLIGIBLE,750,,NOT_SUPPORTED,10,boxplot
+H11,categorical_vs_target,"['product', 'status']",status varies across product groups.,Chi-square / Cramer's V,,0.6594609564898517,0.0,NEGLIGIBLE,750,,NOT_SUPPORTED,11,grouped_bar
+H12,numeric_vs_target,"['gross_value', 'status']",status differs across levels of gross_value.,Kruskal-Wallis / epsilon-squared,0.5513389010259441,0.7590637974458975,0.0,NEGLIGIBLE,750,,NOT_SUPPORTED,12,boxplot

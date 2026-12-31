@@ -1,0 +1,98 @@
+{
+  "engine": "ADIS Segment Risk Detection Engine V1",
+  "version": "1.0",
+  "task": "Detect measurable seller behavioral deterioration and growth signals",
+  "data": {
+    "historical_rows": 112646,
+    "behavior_ready_sellers": 1737,
+    "complete_risk_sellers": 1737,
+    "continuous_business_start": "2016-08-01",
+    "continuous_business_end": "2018-12-01"
+  },
+  "sources": {
+    "segmentation": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation\\seller_segments_v2.csv",
+    "prediction": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\prediction\\seller_predictions_v4.csv",
+    "historical_behavior": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\featured_dataset.csv"
+  },
+  "summary": {
+    "engine": "ADIS Segment Risk Detection Engine V1",
+    "version": "1.0",
+    "business_period": {
+      "start": "2016-08-01",
+      "end": "2018-12-01"
+    },
+    "sellers": 1737,
+    "high_risk_sellers": 469,
+    "elevated_risk_sellers": 581,
+    "watch_sellers": 475,
+    "stable_sellers": 212,
+    "growth_signal_sellers": 500,
+    "mean_risk_score": 44.573978123200924,
+    "methodology": {
+      "segmentation_source": "Seller Segmentation Engine V2",
+      "prediction_source": "Prediction Engine V4",
+      "behavior_source": "Continuous seller monthly history",
+      "risk_thresholds": {
+        "value_decline_percent": -20,
+        "order_decline_percent": -20,
+        "latest_month_decline_percent": -30,
+        "forecast_decline_percent": -15,
+        "peak_gap_percent": -50
+      },
+      "risk_score_max": 100,
+      "risk_scoring": "Four independent deterioration signals weighted equally at 25 points each",
+      "growth_scoring": "Three positive behavioral signals weighted approximately equally",
+      "anomaly_labels_used": false,
+      "prediction_features_used_as_risk_inputs": true
+    }
+  },
+  "segment_profiles": [
+    {
+      "segment_id": 0,
+      "segment_label": "High-Value Concentrated Sellers",
+      "seller_count": 1474,
+      "average_risk_score": 48.066485753052916,
+      "median_risk_score": 50.0,
+      "high_risk_sellers": 452,
+      "elevated_risk_sellers": 526,
+      "watch_sellers": 373,
+      "stable_sellers": 123,
+      "growth_signals": 373,
+      "average_value_change_pct": 11.248574574938138,
+      "average_forecast_change_pct": -1.8695061683431116,
+      "high_risk_rate": 30.664857530529172,
+      "elevated_or_higher_rate": 66.35006784260516
+    },
+    {
+      "segment_id": 1,
+      "segment_label": "Lower-Activity Sellers",
+      "seller_count": 263,
+      "average_risk_score": 25.0,
+      "median_risk_score": 25.0,
+      "high_risk_sellers": 17,
+      "elevated_risk_sellers": 55,
+      "watch_sellers": 102,
+      "stable_sellers": 89,
+      "growth_signals": 127,
+      "average_value_change_pct": 27.015193563791193,
+      "average_forecast_change_pct": 40.839335369456784,
+      "high_risk_rate": 6.4638783269961975,
+      "elevated_or_higher_rate": 27.376425855513308
+    }
+  ],
+  "validation": {
+    "segmentation_v2_loaded": true,
+    "prediction_v4_loaded": true,
+    "historical_behavior_loaded": true,
+    "continuous_period_only": true,
+    "risk_score_range_valid": true,
+    "growth_score_range_valid": true,
+    "no_negative_predictions": true,
+    "risk_levels_valid": true,
+    "no_missing_seller_ids": true,
+    "multiple_segments": true,
+    "minimum_history_rule_applied": true
+  },
+  "production_verdict": "PRODUCTION_READY",
+  "interpretation_note": "Risk levels represent measurable behavioral deterioration signals and should not be interpreted as fraud, causality, or guaranteed future outcomes."
+}

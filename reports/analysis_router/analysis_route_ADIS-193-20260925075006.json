@@ -1,0 +1,109 @@
+{
+  "router_version": "V1.0",
+  "status": "ROUTED",
+  "routed_at": "2026-09-25T07:50:08.961403+00:00",
+  "run_id": "ADIS-193-20260925075006",
+  "input": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\ingested_dataset.csv",
+    "file_name": "ingested_dataset.csv",
+    "extension": ".csv",
+    "size_bytes": 113027
+  },
+  "dataset": {
+    "rows": 409,
+    "columns": 100,
+    "numeric_columns": 87,
+    "categorical_columns": 25,
+    "datetime_columns": [],
+    "identifier_columns": 1
+  },
+  "route": {
+    "route_name": "CLASSIFICATION",
+    "analysis_family": "supervised_classification_candidate",
+    "reason": "A target-like categorical/boolean column was detected.",
+    "recommended_engines": [
+      "profiling",
+      "quality",
+      "cleaning",
+      "features",
+      "eda",
+      "kpi",
+      "hypothesis",
+      "anomaly",
+      "root_cause",
+      "critic",
+      "segmentation",
+      "decision",
+      "explanation"
+    ],
+    "target_candidates": [
+      {
+        "column": "risk_category",
+        "score": 0.95,
+        "role": "categorical",
+        "unique_count": 3,
+        "missing_rate": 0.124694,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "jumping_red_light_number_of_accidents",
+        "score": 0.65,
+        "role": "categorical_numeric",
+        "unique_count": 19,
+        "missing_rate": 0.877751,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality",
+          "high-missingness-penalty"
+        ]
+      },
+      {
+        "column": "use_of_mobile_phone_number_of_accidents",
+        "score": 0.65,
+        "role": "categorical_numeric",
+        "unique_count": 18,
+        "missing_rate": 0.877751,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality",
+          "high-missingness-penalty"
+        ]
+      },
+      {
+        "column": "accident_change_2016_to_2018",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 37,
+        "missing_rate": 0.376528,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      },
+      {
+        "column": "accident_change_percent",
+        "score": 0.6,
+        "role": "numeric",
+        "unique_count": 110,
+        "missing_rate": 0.415648,
+        "reasons": [
+          "target-like-column-name",
+          "numeric-outcome-compatible"
+        ]
+      }
+    ],
+    "temporal_available": false
+  },
+  "governance": {
+    "llm_may_explain": true,
+    "llm_may_calculate": false,
+    "execution_requires_engine": true,
+    "prediction_requires_temporal_signal": true
+  }
+}

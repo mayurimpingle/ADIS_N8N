@@ -1,0 +1,2 @@
+model,cv_accuracy_mean,cv_balanced_accuracy_mean,cv_f1_weighted_mean,test_accuracy,test_balanced_accuracy,test_precision_weighted,test_recall_weighted,test_f1_weighted,test_roc_auc,selection_score
+random_forest,0.9614640048396854,0.9598440545808966,0.9608764174356667,0.9444444444444444,0.9419191919191919,0.9464285714285714,0.9444444444444444,0.944354983002326,0.9883464170692433,0.9604634722937586

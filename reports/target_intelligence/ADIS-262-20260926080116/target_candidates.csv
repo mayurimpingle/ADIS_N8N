@@ -1,0 +1,10 @@
+column,score,eligible,reasons,non_null,missing_rate,unique_count,unique_ratio,dtype
+status,90.0,True,compact class structure; 3 classes; target-semantic name,750,0.0,3,0.004,str
+channel,70.0,True,compact class structure; 4 classes,750,0.0,4,0.005333333333333333,str
+customer_satisfaction,70.0,True,compact class structure; 10 classes,732,0.02400000000000002,10,0.01366120218579235,float64
+customer_segment,70.0,True,compact class structure; 3 classes,750,0.0,3,0.004,str
+payment_method,70.0,True,compact class structure; 4 classes,735,0.020000000000000018,4,0.005442176870748299,str
+product,70.0,True,compact class structure; 4 classes,750,0.0,4,0.005333333333333333,str
+region,70.0,True,compact class structure; 5 classes,750,0.0,5,0.006666666666666667,str
+support_tickets,70.0,True,compact class structure; 8 classes,750,0.0,8,0.010666666666666666,int64
+units,70.0,True,compact class structure; 10 classes,750,0.0,10,0.013333333333333334,int64

@@ -1,0 +1,1194 @@
+{
+  "schema_intelligence_version": "V1.1",
+  "run_id": "ADIS-261-20260926080034",
+  "status": "SUCCESS",
+  "analyzed_at": "2026-09-26T08:00:44.761456+00:00",
+  "input": {
+    "path": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\ingested_dataset.csv",
+    "file_name": "ingested_dataset.csv",
+    "extension": ".csv",
+    "size_bytes": 108558
+  },
+  "dataset": {
+    "rows": 750,
+    "columns": 19,
+    "column_names": [
+      "transaction_id",
+      "customer_id",
+      "transaction_date",
+      "region",
+      "channel",
+      "customer_segment",
+      "product",
+      "payment_method",
+      "status",
+      "units",
+      "unit_price",
+      "discount_pct",
+      "shipping_cost",
+      "customer_satisfaction",
+      "delivery_days",
+      "support_tickets",
+      "gross_value",
+      "discount_amount",
+      "net_value"
+    ]
+  },
+  "quality": {
+    "missing_cells": 51,
+    "missing_rate_overall": 0.003579,
+    "duplicate_rows": 0,
+    "duplicate_rate": 0.0,
+    "all_null_columns": 0,
+    "constant_columns": 0
+  },
+  "role_summary": {
+    "numeric_columns": [
+      "units",
+      "unit_price",
+      "discount_pct",
+      "shipping_cost",
+      "customer_satisfaction",
+      "delivery_days",
+      "support_tickets",
+      "gross_value",
+      "discount_amount",
+      "net_value"
+    ],
+    "categorical_columns": [
+      "region",
+      "channel",
+      "customer_segment",
+      "product",
+      "payment_method",
+      "status",
+      "units",
+      "customer_satisfaction",
+      "support_tickets"
+    ],
+    "datetime_columns": [
+      "transaction_date"
+    ],
+    "identifier_columns": [
+      "transaction_id"
+    ]
+  },
+  "dataset_profile": {
+    "analysis_family": "supervised_classification_candidate",
+    "row_count": 750,
+    "column_count": 19,
+    "numeric_columns": 10,
+    "categorical_columns": 9,
+    "datetime_columns": 1,
+    "identifier_columns": 1,
+    "text_or_sparse_columns": 1,
+    "target_candidates": [
+      {
+        "column": "status",
+        "score": 0.95,
+        "role": "categorical",
+        "unique_count": 3,
+        "missing_rate": 0.0,
+        "reasons": [
+          "target-like-column-name",
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "channel",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 4,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "customer_satisfaction",
+        "score": 0.5,
+        "role": "categorical_numeric",
+        "unique_count": 10,
+        "missing_rate": 0.024,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "customer_segment",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 3,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "payment_method",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 4,
+        "missing_rate": 0.02,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "product",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 4,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "region",
+        "score": 0.5,
+        "role": "categorical",
+        "unique_count": 5,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "support_tickets",
+        "score": 0.5,
+        "role": "categorical_numeric",
+        "unique_count": 8,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      },
+      {
+        "column": "units",
+        "score": 0.5,
+        "role": "categorical_numeric",
+        "unique_count": 10,
+        "missing_rate": 0.0,
+        "reasons": [
+          "classification-compatible-role",
+          "reasonable-cardinality"
+        ]
+      }
+    ],
+    "analytical_opportunities": [
+      "numeric_relationship_analysis",
+      "group_comparison_analysis",
+      "time_trend_analysis",
+      "target_based_analysis",
+      "entity_level_analysis",
+      "text_or_sparse_feature_review"
+    ]
+  },
+  "target_candidates": [
+    {
+      "column": "status",
+      "score": 0.95,
+      "role": "categorical",
+      "unique_count": 3,
+      "missing_rate": 0.0,
+      "reasons": [
+        "target-like-column-name",
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "channel",
+      "score": 0.5,
+      "role": "categorical",
+      "unique_count": 4,
+      "missing_rate": 0.0,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "customer_satisfaction",
+      "score": 0.5,
+      "role": "categorical_numeric",
+      "unique_count": 10,
+      "missing_rate": 0.024,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "customer_segment",
+      "score": 0.5,
+      "role": "categorical",
+      "unique_count": 3,
+      "missing_rate": 0.0,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "payment_method",
+      "score": 0.5,
+      "role": "categorical",
+      "unique_count": 4,
+      "missing_rate": 0.02,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "product",
+      "score": 0.5,
+      "role": "categorical",
+      "unique_count": 4,
+      "missing_rate": 0.0,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "region",
+      "score": 0.5,
+      "role": "categorical",
+      "unique_count": 5,
+      "missing_rate": 0.0,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "support_tickets",
+      "score": 0.5,
+      "role": "categorical_numeric",
+      "unique_count": 8,
+      "missing_rate": 0.0,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    },
+    {
+      "column": "units",
+      "score": 0.5,
+      "role": "categorical_numeric",
+      "unique_count": 10,
+      "missing_rate": 0.0,
+      "reasons": [
+        "classification-compatible-role",
+        "reasonable-cardinality"
+      ]
+    }
+  ],
+  "high_missing_columns": [],
+  "columns": [
+    {
+      "column": "transaction_id",
+      "pandas_dtype": "str",
+      "inferred_role": "identifier",
+      "role_reasons": [
+        "identifier-like-name",
+        "high-cardinality"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 750,
+      "unique_ratio": 1.0,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "TXN100000",
+        "TXN100001",
+        "TXN100002",
+        "TXN100003",
+        "TXN100004"
+      ],
+      "top_values": [
+        {
+          "value": "TXN100000",
+          "count": 1
+        },
+        {
+          "value": "TXN100001",
+          "count": 1
+        },
+        {
+          "value": "TXN100002",
+          "count": 1
+        },
+        {
+          "value": "TXN100003",
+          "count": 1
+        },
+        {
+          "value": "TXN100004",
+          "count": 1
+        },
+        {
+          "value": "TXN100005",
+          "count": 1
+        },
+        {
+          "value": "TXN100006",
+          "count": 1
+        },
+        {
+          "value": "TXN100007",
+          "count": 1
+        },
+        {
+          "value": "TXN100008",
+          "count": 1
+        },
+        {
+          "value": "TXN100009",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "customer_id",
+      "pandas_dtype": "str",
+      "inferred_role": "text",
+      "role_reasons": [
+        "identifier-like-name"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 271,
+      "unique_ratio": 0.361333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "CUST1102",
+        "CUST1270",
+        "CUST1106",
+        "CUST1071",
+        "CUST1188"
+      ]
+    },
+    {
+      "column": "transaction_date",
+      "pandas_dtype": "str",
+      "inferred_role": "datetime",
+      "role_reasons": [
+        "mixed_datetime_parse",
+        "confidence-high"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 750,
+      "unique_ratio": 1.0,
+      "datetime": {
+        "is_datetime_candidate": true,
+        "parse_rate": 1.0,
+        "confidence": "HIGH",
+        "detection_method": "mixed_datetime_parse",
+        "min_date": "2024-01-01T00:00:00",
+        "max_date": "2025-12-31T00:00:00"
+      },
+      "sample_values": [
+        "2024-01-01 00:00:00.000000000",
+        "2024-01-01 23:23:28.277703604",
+        "2024-01-02 22:46:56.555407209",
+        "2024-01-03 22:10:24.833110814",
+        "2024-01-04 21:33:53.110814419"
+      ]
+    },
+    {
+      "column": "region",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 5,
+      "unique_ratio": 0.006667,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "South",
+        "North",
+        "South",
+        "North",
+        "Central"
+      ],
+      "top_values": [
+        {
+          "value": "North",
+          "count": 169
+        },
+        {
+          "value": "Central",
+          "count": 152
+        },
+        {
+          "value": "West",
+          "count": 150
+        },
+        {
+          "value": "South",
+          "count": 149
+        },
+        {
+          "value": "East",
+          "count": 130
+        }
+      ]
+    },
+    {
+      "column": "channel",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 4,
+      "unique_ratio": 0.005333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Online",
+        "Online",
+        "Retail",
+        "Online",
+        "Mobile App"
+      ],
+      "top_values": [
+        {
+          "value": "Online",
+          "count": 272
+        },
+        {
+          "value": "Retail",
+          "count": 194
+        },
+        {
+          "value": "Mobile App",
+          "count": 147
+        },
+        {
+          "value": "Partner",
+          "count": 137
+        }
+      ]
+    },
+    {
+      "column": "customer_segment",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 3,
+      "unique_ratio": 0.004,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Consumer",
+        "SMB",
+        "Consumer",
+        "Consumer",
+        "SMB"
+      ],
+      "top_values": [
+        {
+          "value": "Consumer",
+          "count": 438
+        },
+        {
+          "value": "SMB",
+          "count": 202
+        },
+        {
+          "value": "Enterprise",
+          "count": 110
+        }
+      ]
+    },
+    {
+      "column": "product",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 4,
+      "unique_ratio": 0.005333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Premium",
+        "Premium",
+        "Premium",
+        "Basic",
+        "Enterprise Suite"
+      ],
+      "top_values": [
+        {
+          "value": "Basic",
+          "count": 234
+        },
+        {
+          "value": "Standard",
+          "count": 221
+        },
+        {
+          "value": "Premium",
+          "count": 195
+        },
+        {
+          "value": "Enterprise Suite",
+          "count": 100
+        }
+      ]
+    },
+    {
+      "column": "payment_method",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 750,
+      "non_null": 735,
+      "missing_count": 15,
+      "missing_rate": 0.02,
+      "unique_count": 4,
+      "unique_ratio": 0.005333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Net Banking",
+        "Card",
+        "Net Banking",
+        "Card",
+        "Card"
+      ],
+      "top_values": [
+        {
+          "value": "Net Banking",
+          "count": 188
+        },
+        {
+          "value": "Wallet",
+          "count": 187
+        },
+        {
+          "value": "UPI",
+          "count": 182
+        },
+        {
+          "value": "Card",
+          "count": 178
+        }
+      ]
+    },
+    {
+      "column": "status",
+      "pandas_dtype": "str",
+      "inferred_role": "categorical",
+      "role_reasons": [
+        "low-cardinality"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 3,
+      "unique_ratio": 0.004,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "none",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        "Cancelled",
+        "Cancelled",
+        "Cancelled",
+        "Completed",
+        "Completed"
+      ],
+      "top_values": [
+        {
+          "value": "Completed",
+          "count": 441
+        },
+        {
+          "value": "Cancelled",
+          "count": 162
+        },
+        {
+          "value": "Returned",
+          "count": 147
+        }
+      ]
+    },
+    {
+      "column": "units",
+      "pandas_dtype": "int64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 10,
+      "unique_ratio": 0.013333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        4,
+        3,
+        7,
+        5,
+        4
+      ],
+      "numeric": {
+        "min": 1,
+        "max": 10,
+        "mean": 3.970666666666667,
+        "median": 4.0,
+        "std": 1.5814996291468248,
+        "zero_count": 0,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 4,
+          "count": 189
+        },
+        {
+          "value": 3,
+          "count": 160
+        },
+        {
+          "value": 5,
+          "count": 148
+        },
+        {
+          "value": 2,
+          "count": 102
+        },
+        {
+          "value": 6,
+          "count": 66
+        },
+        {
+          "value": 7,
+          "count": 37
+        },
+        {
+          "value": 1,
+          "count": 35
+        },
+        {
+          "value": 8,
+          "count": 10
+        },
+        {
+          "value": 9,
+          "count": 2
+        },
+        {
+          "value": 10,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "unit_price",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 716,
+      "unique_ratio": 0.954667,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        113.72,
+        27.94,
+        24.09,
+        41.54,
+        53.66
+      ],
+      "numeric": {
+        "min": 6.94,
+        "max": 246.4,
+        "mean": 49.18870666666667,
+        "median": 39.325,
+        "std": 34.539590821347275,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "discount_pct",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 750,
+      "non_null": 743,
+      "missing_count": 7,
+      "missing_rate": 0.009333,
+      "unique_count": 594,
+      "unique_ratio": 0.792,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        13.69,
+        13.06,
+        14.87,
+        11.99,
+        27.61
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 31.17,
+        "mean": 10.090457604306865,
+        "median": 9.84,
+        "std": 6.127733346256414,
+        "zero_count": 49,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "shipping_cost",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 595,
+      "unique_ratio": 0.793333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        5.05,
+        3.97,
+        7.81,
+        11.21,
+        5.35
+      ],
+      "numeric": {
+        "min": 0.15,
+        "max": 85.0,
+        "mean": 8.04856,
+        "median": 6.765000000000001,
+        "std": 5.969806745881944,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "customer_satisfaction",
+      "pandas_dtype": "float64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 750,
+      "non_null": 732,
+      "missing_count": 18,
+      "missing_rate": 0.024,
+      "unique_count": 10,
+      "unique_ratio": 0.013333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        8.0,
+        3.0,
+        1.0,
+        2.0,
+        10.0
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 10.0,
+        "mean": 5.3756830601092895,
+        "median": 5.0,
+        "std": 2.90376593029367,
+        "zero_count": 0,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 7.0,
+          "count": 87
+        },
+        {
+          "value": 4.0,
+          "count": 87
+        },
+        {
+          "value": 1.0,
+          "count": 85
+        },
+        {
+          "value": 10.0,
+          "count": 76
+        },
+        {
+          "value": 2.0,
+          "count": 73
+        },
+        {
+          "value": 5.0,
+          "count": 70
+        },
+        {
+          "value": 3.0,
+          "count": 68
+        },
+        {
+          "value": 8.0,
+          "count": 64
+        },
+        {
+          "value": 9.0,
+          "count": 63
+        },
+        {
+          "value": 6.0,
+          "count": 59
+        }
+      ]
+    },
+    {
+      "column": "delivery_days",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 750,
+      "non_null": 739,
+      "missing_count": 11,
+      "missing_rate": 0.014667,
+      "unique_count": 87,
+      "unique_ratio": 0.116,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        2.9,
+        8.4,
+        5.6,
+        5.5,
+        2.6
+      ],
+      "numeric": {
+        "min": 1.0,
+        "max": 28.0,
+        "mean": 4.552097428958051,
+        "median": 4.4,
+        "std": 2.029773055580698,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "support_tickets",
+      "pandas_dtype": "int64",
+      "inferred_role": "categorical_numeric",
+      "role_reasons": [
+        "low-cardinality-numeric"
+      ],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 8,
+      "unique_ratio": 0.010667,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        2,
+        0,
+        0,
+        2,
+        2
+      ],
+      "numeric": {
+        "min": 0,
+        "max": 7,
+        "mean": 1.1613333333333333,
+        "median": 1.0,
+        "std": 1.1151814778442677,
+        "zero_count": 245,
+        "negative_count": 0
+      },
+      "top_values": [
+        {
+          "value": 1,
+          "count": 262
+        },
+        {
+          "value": 0,
+          "count": 245
+        },
+        {
+          "value": 2,
+          "count": 153
+        },
+        {
+          "value": 3,
+          "count": 66
+        },
+        {
+          "value": 4,
+          "count": 19
+        },
+        {
+          "value": 6,
+          "count": 2
+        },
+        {
+          "value": 5,
+          "count": 2
+        },
+        {
+          "value": 7,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "column": "gross_value",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 740,
+      "unique_ratio": 0.986667,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        454.88,
+        83.82,
+        168.63,
+        207.7,
+        214.64
+      ],
+      "numeric": {
+        "min": 12.31,
+        "max": 1572.69,
+        "mean": 194.30997333333332,
+        "median": 150.435,
+        "std": 170.5575251359688,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "discount_amount",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 638,
+      "unique_ratio": 0.850667,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        62.27,
+        10.95,
+        25.08,
+        24.9,
+        59.26
+      ],
+      "numeric": {
+        "min": 0.0,
+        "max": 224.74,
+        "mean": 19.051986666666668,
+        "median": 12.55,
+        "std": 23.016146899019798,
+        "zero_count": 56,
+        "negative_count": 0
+      }
+    },
+    {
+      "column": "net_value",
+      "pandas_dtype": "float64",
+      "inferred_role": "numeric",
+      "role_reasons": [],
+      "rows": 750,
+      "non_null": 750,
+      "missing_count": 0,
+      "missing_rate": 0.0,
+      "unique_count": 742,
+      "unique_ratio": 0.989333,
+      "datetime": {
+        "is_datetime_candidate": false,
+        "parse_rate": 0.0,
+        "confidence": "NONE",
+        "detection_method": "numeric_non_date",
+        "min_date": null,
+        "max_date": null
+      },
+      "sample_values": [
+        392.61,
+        72.87,
+        143.55,
+        182.8,
+        155.38
+      ],
+      "numeric": {
+        "min": 11.09,
+        "max": 1347.95,
+        "mean": 175.25798666666668,
+        "median": 133.015,
+        "std": 155.54169342292218,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    }
+  ]
+}

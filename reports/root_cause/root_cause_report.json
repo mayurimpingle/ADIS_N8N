@@ -1,0 +1,346 @@
+{
+  "engine": "ADIS Autonomous Root Cause Analysis Engine",
+  "version": "1.0",
+  "status": "READY",
+  "methodology": {
+    "purpose": "Identify characteristics statistically associated with confirmed V3 anomalies.",
+    "categorical_test": "Chi-square + Cramer's V",
+    "numeric_test": "Mann-Whitney U + rank-biserial correlation",
+    "significance_threshold": 0.05,
+    "minimum_absolute_effect_size": 0.1,
+    "ranking_principle": "Meaningful factors are ranked by effect size rather than p-value.",
+    "causality_warning": "Statistical association does not prove that a factor causes an anomaly."
+  },
+  "dataset": {
+    "records": 112650,
+    "confirmed_anomalies": 3179,
+    "confirmed_anomaly_rate": 0.028220150909897913
+  },
+  "meaningful_factor_count": 5,
+  "top_associated_factors": [
+    {
+      "type": "numeric",
+      "feature": "freight_value",
+      "family": "FREIGHT",
+      "test": "Mann-Whitney U + rank-biserial correlation",
+      "statistic": 319734479.5,
+      "p_value": 0.0,
+      "effect_size": 0.8375106066792215,
+      "effect_interpretation": "Large association",
+      "sample_size": 112650,
+      "normal_count": 109471,
+      "anomaly_count": 3179,
+      "normal_median": 16.11,
+      "anomaly_median": 54.92,
+      "median_difference": 38.81,
+      "interpretation": "freight_value is statistically associated with anomaly status. The observed effect is large association. This does not establish causality.",
+      "recommended_investigation": "Investigate why anomaly concentration differs across freight_value, while checking for confounding factors and operational context."
+    },
+    {
+      "type": "numeric",
+      "feature": "price",
+      "family": "VALUE",
+      "test": "Mann-Whitney U + rank-biserial correlation",
+      "statistic": 287107766.5,
+      "p_value": 0.0,
+      "effect_size": 0.6500052388116975,
+      "effect_interpretation": "Large association",
+      "sample_size": 112650,
+      "normal_count": 109471,
+      "anomaly_count": 3179,
+      "normal_median": 71.82,
+      "anomaly_median": 499.0,
+      "median_difference": 427.18,
+      "interpretation": "price is statistically associated with anomaly status. The observed effect is large association. This does not establish causality.",
+      "recommended_investigation": "Investigate why anomaly concentration differs across price, while checking for confounding factors and operational context."
+    },
+    {
+      "type": "numeric",
+      "feature": "seller_order_count",
+      "family": "SELLER ACTIVITY",
+      "test": "Mann-Whitney U + rank-biserial correlation",
+      "statistic": 101366632.0,
+      "p_value": 0.0,
+      "effect_size": -0.41744705871376186,
+      "effect_interpretation": "Moderate association",
+      "sample_size": 112650,
+      "normal_count": 109471,
+      "anomaly_count": 3179,
+      "normal_median": 175.0,
+      "anomaly_median": 49.0,
+      "median_difference": -126.0,
+      "interpretation": "seller_order_count is statistically associated with anomaly status. The observed effect is moderate association. This does not establish causality.",
+      "recommended_investigation": "Investigate why anomaly concentration differs across seller_order_count, while checking for confounding factors and operational context."
+    },
+    {
+      "type": "categorical",
+      "feature": "freight_segment",
+      "family": "FREIGHT",
+      "test": "Chi-square + Cramer's V",
+      "statistic": 7344.743116525437,
+      "p_value": 0.0,
+      "effect_size": 0.2553422655641799,
+      "effect_interpretation": "Small association",
+      "sample_size": 112650,
+      "highest_anomaly_segment": "Very High",
+      "highest_anomaly_rate": 0.10154415427310895,
+      "highest_anomaly_count": 2854,
+      "lowest_anomaly_segment": "Low",
+      "lowest_anomaly_rate": 0.0026028842771720012,
+      "interpretation": "freight_segment is statistically associated with anomaly status. The observed effect is small association. This does not establish causality.",
+      "recommended_investigation": "Investigate why anomaly concentration differs across freight_segment, while checking for confounding factors and operational context."
+    },
+    {
+      "type": "categorical",
+      "feature": "price_segment",
+      "family": "VALUE",
+      "test": "Chi-square + Cramer's V",
+      "statistic": 6170.710634685075,
+      "p_value": 0.0,
+      "effect_size": 0.23404641469494591,
+      "effect_interpretation": "Small association",
+      "sample_size": 112650,
+      "highest_anomaly_segment": "Premium",
+      "highest_anomaly_rate": 0.09418794906452302,
+      "highest_anomaly_count": 2648,
+      "lowest_anomaly_segment": "High",
+      "lowest_anomaly_rate": 7.118704395799964e-05,
+      "interpretation": "price_segment is statistically associated with anomaly status. The observed effect is small association. This does not establish causality.",
+      "recommended_investigation": "Investigate why anomaly concentration differs across price_segment, while checking for confounding factors and operational context."
+    }
+  ],
+  "seller_analysis": {
+    "total_sellers": 3095,
+    "sellers_with_minimum_activity": 1381,
+    "sellers_with_10pct_or_more_anomalies": 177,
+    "highlights": [
+      {
+        "seller_id": "17f51e7198701186712e53a39c564617",
+        "records": 61,
+        "anomaly_count": 61,
+        "anomaly_rate": 1.0,
+        "transaction_value": 57812.43,
+        "average_price": 787.1967213114754,
+        "average_freight": 160.54803278688524
+      },
+      {
+        "seller_id": "f62d7bb4a613ec758a03342d46b580b2",
+        "records": 32,
+        "anomaly_count": 32,
+        "anomaly_rate": 1.0,
+        "transaction_value": 26790.59,
+        "average_price": 770.78125,
+        "average_freight": 66.4246875
+      },
+      {
+        "seller_id": "dbdd0ec73a4817971d962698f2fea022",
+        "records": 16,
+        "anomaly_count": 16,
+        "anomaly_rate": 1.0,
+        "transaction_value": 8174.799999999999,
+        "average_price": 399.0,
+        "average_freight": 111.925
+      },
+      {
+        "seller_id": "87b740daf17b5d1be335a64164ec6842",
+        "records": 13,
+        "anomaly_count": 13,
+        "anomaly_rate": 1.0,
+        "transaction_value": 16182.38,
+        "average_price": 1130.7592307692307,
+        "average_freight": 114.03923076923077
+      },
+      {
+        "seller_id": "40db9e9aa57f7bb151bcda6b0f9bdbb7",
+        "records": 12,
+        "anomaly_count": 12,
+        "anomaly_rate": 1.0,
+        "transaction_value": 23823.989999999998,
+        "average_price": 1930.6666666666667,
+        "average_freight": 54.66583333333333
+      },
+      {
+        "seller_id": "ccb83a794700270fde70898fe9ff368b",
+        "records": 12,
+        "anomaly_count": 12,
+        "anomaly_rate": 1.0,
+        "transaction_value": 12785.73,
+        "average_price": 921.8333333333334,
+        "average_freight": 143.64416666666668
+      },
+      {
+        "seller_id": "8b8cfc8305aa441e4239358c9f6f2485",
+        "records": 15,
+        "anomaly_count": 14,
+        "anomaly_rate": 0.9333333333333333,
+        "transaction_value": 13110.7,
+        "average_price": 792.8,
+        "average_freight": 81.24666666666667
+      },
+      {
+        "seller_id": "b37c4c02bda3161a7546a4e6d222d5b2",
+        "records": 15,
+        "anomaly_count": 14,
+        "anomaly_rate": 0.9333333333333333,
+        "transaction_value": 24487.6,
+        "average_price": 1605.0,
+        "average_freight": 27.506666666666668
+      },
+      {
+        "seller_id": "c9a06ece156bb057372c68718ec8909b",
+        "records": 14,
+        "anomaly_count": 12,
+        "anomaly_rate": 0.8571428571428571,
+        "transaction_value": 5229.62,
+        "average_price": 334.9214285714285,
+        "average_freight": 38.62285714285714
+      },
+      {
+        "seller_id": "59417c56835dd8e2e72f91f809cd4092",
+        "records": 18,
+        "anomaly_count": 15,
+        "anomaly_rate": 0.8333333333333334,
+        "transaction_value": 37657.770000000004,
+        "average_price": 2025.5,
+        "average_freight": 66.59833333333333
+      },
+      {
+        "seller_id": "1c5e4e49b9079480255b49d50aac1aa9",
+        "records": 12,
+        "anomaly_count": 10,
+        "anomaly_rate": 0.8333333333333334,
+        "transaction_value": 11062.72,
+        "average_price": 847.7591666666667,
+        "average_freight": 74.13416666666667
+      },
+      {
+        "seller_id": "31ae0774c17fabd06ff707cc5bde005f",
+        "records": 11,
+        "anomaly_count": 9,
+        "anomaly_rate": 0.8181818181818182,
+        "transaction_value": 7570.67,
+        "average_price": 610.8954545454545,
+        "average_freight": 77.34727272727274
+      },
+      {
+        "seller_id": "ff69aa92bb6b1bf9b8b7a51c2ed9cf8b",
+        "records": 20,
+        "anomaly_count": 15,
+        "anomaly_rate": 0.75,
+        "transaction_value": 23695.2,
+        "average_price": 1097.04,
+        "average_freight": 87.72
+      },
+      {
+        "seller_id": "a6bd7d1ccdac48c6b33b28596b7eb122",
+        "records": 16,
+        "anomaly_count": 12,
+        "anomaly_rate": 0.75,
+        "transaction_value": 15046.63,
+        "average_price": 898.038125,
+        "average_freight": 42.37625
+      },
+      {
+        "seller_id": "2bf6a2c1e71bbd29a4ad64e6d3c3629f",
+        "records": 31,
+        "anomaly_count": 23,
+        "anomaly_rate": 0.7419354838709677,
+        "transaction_value": 51629.49,
+        "average_price": 1633.1903225806452,
+        "average_freight": 32.27709677419355
+      },
+      {
+        "seller_id": "2fdde51ad3e12f297da656d4fbd5d0b5",
+        "records": 10,
+        "anomaly_count": 7,
+        "anomaly_rate": 0.7,
+        "transaction_value": 6874.14,
+        "average_price": 625.2,
+        "average_freight": 62.214
+      },
+      {
+        "seller_id": "b32be1695eb7ec5f10f72d9610a12527",
+        "records": 46,
+        "anomaly_count": 31,
+        "anomaly_rate": 0.6739130434782609,
+        "transaction_value": 29831.02,
+        "average_price": 584.2173913043479,
+        "average_freight": 64.28304347826086
+      },
+      {
+        "seller_id": "257e61d3251fb5efb9daadddbc2cf7ca",
+        "records": 12,
+        "anomaly_count": 8,
+        "anomaly_rate": 0.6666666666666666,
+        "transaction_value": 8806.18,
+        "average_price": 644.0833333333334,
+        "average_freight": 89.765
+      },
+      {
+        "seller_id": "cb41bfbcbda0aea354a834ab222f9a59",
+        "records": 12,
+        "anomaly_count": 8,
+        "anomaly_rate": 0.6666666666666666,
+        "transaction_value": 4888.68,
+        "average_price": 333.5,
+        "average_freight": 73.89
+      },
+      {
+        "seller_id": "712e6ed8aa4aa1fa65dab41fed5737e4",
+        "records": 87,
+        "anomaly_count": 57,
+        "anomaly_rate": 0.6551724137931034,
+        "transaction_value": 46704.13,
+        "average_price": 457.64367816091954,
+        "average_freight": 79.18540229885058
+      }
+    ]
+  },
+  "time_analysis": {
+    "months_analyzed": 32,
+    "highest_anomaly_month": "2016-09",
+    "highest_month_anomaly_rate": 0.0625
+  },
+  "executive_findings": [
+    {
+      "factor": "freight_value",
+      "family": "FREIGHT",
+      "effect_size": 0.8375106066792215,
+      "effect_interpretation": "Large association",
+      "p_value": 0.0,
+      "interpretation": "freight_value is statistically associated with anomaly status. The observed effect is large association. This does not establish causality."
+    },
+    {
+      "factor": "price",
+      "family": "VALUE",
+      "effect_size": 0.6500052388116975,
+      "effect_interpretation": "Large association",
+      "p_value": 0.0,
+      "interpretation": "price is statistically associated with anomaly status. The observed effect is large association. This does not establish causality."
+    },
+    {
+      "factor": "seller_order_count",
+      "family": "SELLER ACTIVITY",
+      "effect_size": -0.41744705871376186,
+      "effect_interpretation": "Moderate association",
+      "p_value": 0.0,
+      "interpretation": "seller_order_count is statistically associated with anomaly status. The observed effect is moderate association. This does not establish causality."
+    },
+    {
+      "factor": "freight_segment",
+      "family": "FREIGHT",
+      "effect_size": 0.2553422655641799,
+      "effect_interpretation": "Small association",
+      "p_value": 0.0,
+      "interpretation": "freight_segment is statistically associated with anomaly status. The observed effect is small association. This does not establish causality."
+    },
+    {
+      "factor": "price_segment",
+      "family": "VALUE",
+      "effect_size": 0.23404641469494591,
+      "effect_interpretation": "Small association",
+      "p_value": 0.0,
+      "interpretation": "price_segment is statistically associated with anomaly status. The observed effect is small association. This does not establish causality."
+    }
+  ]
+}

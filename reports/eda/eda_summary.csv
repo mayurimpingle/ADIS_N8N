@@ -1,0 +1,151 @@
+﻿analysis_type,column,metric,value
+numeric,order_item_id,mean,1.1978
+numeric,order_item_id,median,1.0
+numeric,order_item_id,outlier_percentage,12.41
+numeric,price,mean,120.6537
+numeric,price,median,74.99
+numeric,price,outlier_percentage,7.48
+numeric,freight_value,mean,19.9903
+numeric,freight_value,median,16.26
+numeric,freight_value,outlier_percentage,10.77
+numeric,shipping_limit_year,mean,2017.5517
+numeric,shipping_limit_year,median,2018.0
+numeric,shipping_limit_year,outlier_percentage,0.0
+numeric,shipping_limit_month,mean,6.3305
+numeric,shipping_limit_month,median,6.0
+numeric,shipping_limit_month,outlier_percentage,0.0
+numeric,shipping_limit_quarter,mean,2.4433
+numeric,shipping_limit_quarter,median,2.0
+numeric,shipping_limit_quarter,outlier_percentage,0.0
+numeric,shipping_limit_day,mean,15.8016
+numeric,shipping_limit_day,median,16.0
+numeric,shipping_limit_day,outlier_percentage,0.0
+numeric,shipping_limit_day_of_week,mean,3.4718
+numeric,shipping_limit_day_of_week,median,3.0
+numeric,shipping_limit_day_of_week,outlier_percentage,0.0
+numeric,shipping_limit_week_of_year,mean,25.7368
+numeric,shipping_limit_week_of_year,median,25.0
+numeric,shipping_limit_week_of_year,outlier_percentage,0.0
+numeric,shipping_limit_hour,mean,12.6245
+numeric,shipping_limit_hour,median,13.0
+numeric,shipping_limit_hour,outlier_percentage,0.0
+numeric,total_item_value,mean,140.6441
+numeric,total_item_value,median,92.32
+numeric,total_item_value,outlier_percentage,7.33
+numeric,freight_to_price_ratio,mean,0.3209
+numeric,freight_to_price_ratio,median,0.2314
+numeric,freight_to_price_ratio,outlier_percentage,6.51
+numeric,freight_percentage,mean,21.3364
+numeric,freight_percentage,median,18.7887
+numeric,freight_percentage,outlier_percentage,2.68
+numeric,items_per_order,mean,1.3957
+numeric,items_per_order,median,1.0
+numeric,items_per_order,outlier_percentage,21.12
+numeric,seller_order_count,mean,426.6034
+numeric,seller_order_count,median,173.0
+numeric,seller_order_count,outlier_percentage,12.04
+correlation,price vs total_item_value,correlation,0.9972
+correlation,shipping_limit_month vs shipping_limit_week_of_year,correlation,0.9956
+correlation,shipping_limit_month vs shipping_limit_quarter,correlation,0.9704
+correlation,shipping_limit_quarter vs shipping_limit_week_of_year,correlation,0.9672
+correlation,freight_to_price_ratio vs freight_percentage,correlation,0.8616
+correlation,order_item_id vs items_per_order,correlation,0.7943
+correlation,freight_value vs total_item_value,correlation,0.4817
+correlation,price vs freight_percentage,correlation,-0.4303
+correlation,price vs freight_value,correlation,0.4142
+correlation,total_item_value vs freight_percentage,correlation,-0.4056
+correlation,shipping_limit_year vs shipping_limit_week_of_year,correlation,-0.3388
+correlation,shipping_limit_year vs shipping_limit_month,correlation,-0.332
+correlation,shipping_limit_year vs shipping_limit_quarter,correlation,-0.3249
+correlation,price vs freight_to_price_ratio,correlation,-0.2914
+correlation,total_item_value vs freight_to_price_ratio,correlation,-0.2732
+correlation,shipping_limit_day vs shipping_limit_day_of_week,correlation,-0.2152
+correlation,freight_to_price_ratio vs items_per_order,correlation,0.1498
+correlation,shipping_limit_year vs shipping_limit_day,correlation,-0.122
+correlation,order_item_id vs freight_to_price_ratio,correlation,0.1169
+correlation,freight_percentage vs items_per_order,correlation,0.1116
+correlation,total_item_value vs seller_order_count,correlation,-0.1064
+correlation,freight_value vs freight_percentage,correlation,0.1052
+correlation,price vs seller_order_count,correlation,-0.1045
+correlation,freight_value vs freight_to_price_ratio,correlation,0.0885
+correlation,order_item_id vs freight_percentage,correlation,0.0878
+correlation,shipping_limit_month vs shipping_limit_day,correlation,-0.0781
+correlation,total_item_value vs items_per_order,correlation,-0.0751
+correlation,price vs items_per_order,correlation,-0.075
+correlation,freight_value vs seller_order_count,correlation,-0.0704
+correlation,shipping_limit_quarter vs shipping_limit_day,correlation,-0.0677
+correlation,order_item_id vs total_item_value,correlation,-0.0607
+correlation,order_item_id vs price,correlation,-0.0605
+correlation,shipping_limit_year vs shipping_limit_day_of_week,correlation,-0.0595
+correlation,shipping_limit_month vs shipping_limit_day_of_week,correlation,0.052
+correlation,shipping_limit_day_of_week vs shipping_limit_hour,correlation,0.0431
+correlation,shipping_limit_hour vs freight_percentage,correlation,-0.0427
+correlation,shipping_limit_hour vs items_per_order,correlation,-0.042
+correlation,shipping_limit_quarter vs shipping_limit_day_of_week,correlation,0.041
+correlation,freight_value vs items_per_order,correlation,-0.0347
+correlation,price vs shipping_limit_hour,correlation,0.0344
+correlation,shipping_limit_year vs seller_order_count,correlation,-0.0341
+correlation,shipping_limit_hour vs total_item_value,correlation,0.0341
+correlation,order_item_id vs shipping_limit_hour,correlation,-0.0333
+correlation,freight_value vs shipping_limit_year,correlation,0.0326
+correlation,shipping_limit_hour vs freight_to_price_ratio,correlation,-0.0318
+correlation,order_item_id vs freight_value,correlation,-0.0294
+correlation,shipping_limit_day vs shipping_limit_hour,correlation,-0.0256
+correlation,freight_to_price_ratio vs seller_order_count,correlation,-0.0255
+correlation,shipping_limit_day_of_week vs shipping_limit_week_of_year,correlation,0.0156
+correlation,shipping_limit_day vs items_per_order,correlation,0.0148
+correlation,shipping_limit_day vs shipping_limit_week_of_year,correlation,0.0132
+correlation,shipping_limit_month vs items_per_order,correlation,-0.0131
+correlation,shipping_limit_week_of_year vs shipping_limit_hour,correlation,-0.0127
+correlation,shipping_limit_quarter vs freight_percentage,correlation,-0.0122
+correlation,freight_value vs shipping_limit_hour,correlation,0.0121
+correlation,shipping_limit_quarter vs shipping_limit_hour,correlation,-0.0121
+correlation,shipping_limit_week_of_year vs items_per_order,correlation,-0.0119
+correlation,order_item_id vs shipping_limit_day,correlation,0.0117
+correlation,items_per_order vs seller_order_count,correlation,0.0116
+correlation,shipping_limit_quarter vs items_per_order,correlation,-0.0109
+correlation,order_item_id vs shipping_limit_month,correlation,-0.0103
+correlation,shipping_limit_month vs freight_percentage,correlation,-0.0101
+correlation,shipping_limit_month vs shipping_limit_hour,correlation,-0.0097
+correlation,shipping_limit_day vs total_item_value,correlation,-0.0097
+correlation,price vs shipping_limit_day,correlation,-0.0096
+correlation,shipping_limit_week_of_year vs freight_percentage,correlation,-0.0095
+correlation,shipping_limit_quarter vs freight_to_price_ratio,correlation,-0.0094
+correlation,order_item_id vs shipping_limit_week_of_year,correlation,-0.0093
+correlation,order_item_id vs seller_order_count,correlation,0.009
+correlation,shipping_limit_quarter vs seller_order_count,correlation,0.0088
+correlation,shipping_limit_week_of_year vs seller_order_count,correlation,0.0087
+correlation,order_item_id vs shipping_limit_quarter,correlation,-0.0085
+correlation,shipping_limit_month vs seller_order_count,correlation,0.0085
+correlation,shipping_limit_month vs freight_to_price_ratio,correlation,-0.0084
+correlation,shipping_limit_week_of_year vs freight_to_price_ratio,correlation,-0.0083
+correlation,shipping_limit_hour vs seller_order_count,correlation,-0.0081
+correlation,shipping_limit_day vs freight_percentage,correlation,0.0078
+correlation,price vs shipping_limit_day_of_week,correlation,0.0075
+correlation,shipping_limit_day_of_week vs total_item_value,correlation,0.0074
+correlation,shipping_limit_month vs total_item_value,correlation,0.0068
+correlation,price vs shipping_limit_month,correlation,0.0067
+correlation,price vs shipping_limit_quarter,correlation,0.0063
+correlation,shipping_limit_quarter vs total_item_value,correlation,0.0063
+correlation,shipping_limit_year vs freight_percentage,correlation,0.0062
+correlation,shipping_limit_week_of_year vs total_item_value,correlation,0.0058
+correlation,price vs shipping_limit_week_of_year,correlation,0.0057
+correlation,shipping_limit_year vs freight_to_price_ratio,correlation,0.0055
+correlation,freight_value vs shipping_limit_day,correlation,-0.0053
+correlation,freight_value vs shipping_limit_month,correlation,0.0041
+correlation,shipping_limit_day vs seller_order_count,correlation,0.004
+correlation,price vs shipping_limit_year,correlation,-0.0039
+correlation,freight_percentage vs seller_order_count,correlation,-0.0037
+correlation,freight_value vs shipping_limit_week_of_year,correlation,0.0036
+correlation,shipping_limit_day_of_week vs seller_order_count,correlation,0.0036
+correlation,shipping_limit_day_of_week vs freight_percentage,correlation,-0.0035
+correlation,shipping_limit_day_of_week vs items_per_order,correlation,0.0031
+correlation,freight_value vs shipping_limit_day_of_week,correlation,0.0028
+correlation,order_item_id vs shipping_limit_day_of_week,correlation,0.0022
+correlation,freight_value vs shipping_limit_quarter,correlation,0.0022
+correlation,shipping_limit_day vs freight_to_price_ratio,correlation,0.002
+correlation,shipping_limit_year vs items_per_order,correlation,-0.0014
+correlation,order_item_id vs shipping_limit_year,correlation,-0.0011
+correlation,shipping_limit_year vs shipping_limit_hour,correlation,-0.0011
+correlation,shipping_limit_year vs total_item_value,correlation,-0.0011
+correlation,shipping_limit_day_of_week vs freight_to_price_ratio,correlation,0.0005

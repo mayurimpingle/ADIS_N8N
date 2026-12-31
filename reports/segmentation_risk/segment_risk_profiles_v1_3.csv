@@ -1,0 +1,3 @@
+segment_id,sellers,mean_risk_score,high_risk,elevated_risk,watch,stable,forecast_covered,forecast_coverage_pct
+0,1529,36.18378024852845,387,291,410,441,652,42.642249836494436
+1,471,26.16772823779193,89,78,70,234,45,9.554140127388536

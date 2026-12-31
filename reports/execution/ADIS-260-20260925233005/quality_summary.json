@@ -1,0 +1,9 @@
+{
+  "rows": 750,
+  "columns": 19,
+  "missing_cells": 51,
+  "missing_rate": 0.003578947368421053,
+  "duplicate_rows": 0,
+  "constant_columns": 0,
+  "all_null_columns": 0
+}

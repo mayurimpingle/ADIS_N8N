@@ -1,0 +1,153 @@
+{
+    "engine": {
+        "name": "ADIS Prediction Engine",
+        "version": "3.0",
+        "architecture": "two_stage",
+        "target": "seller next-calendar-month transaction value"
+    },
+    "dataset": {
+        "raw_rows": 112650,
+        "panel_rows": 154750,
+        "model_rows": 151655,
+        "unique_sellers": 3095,
+        "active_seller_months": 21163,
+        "inactive_seller_months": 133587
+    },
+    "split": {
+        "method": "strict_time_based",
+        "train_periods": 34,
+        "validation_periods": 7,
+        "test_periods": 8,
+        "future_leakage_control": true
+    },
+    "stage_1_activity": {
+        "model": "RandomForestClassifier",
+        "metrics": {
+            "roc_auc": 0.7440656514655788,
+            "accuracy": 0.9997980613893377,
+            "precision": 0.3333333333333333,
+            "recall": 0.6666666666666666,
+            "f1": 0.4444444444444444,
+            "threshold": 0.1
+        },
+        "baseline_f1": 0.4,
+        "top_features": [
+            {
+                "feature": "months_since_activity",
+                "importance": 0.20864195328926774
+            },
+            {
+                "feature": "rolling_3_orders",
+                "importance": 0.10450523353962522
+            },
+            {
+                "feature": "year",
+                "importance": 0.08136912625266204
+            },
+            {
+                "feature": "rolling_3_value",
+                "importance": 0.0739748555908803
+            },
+            {
+                "feature": "active_lag_3_sum",
+                "importance": 0.06286617843759192
+            },
+            {
+                "feature": "value_lag_1",
+                "importance": 0.05567525053555693
+            },
+            {
+                "feature": "orders_lag_1",
+                "importance": 0.05158715097231353
+            },
+            {
+                "feature": "month_number",
+                "importance": 0.051218060498244455
+            },
+            {
+                "feature": "items_lag_1",
+                "importance": 0.03855233898070623
+            },
+            {
+                "feature": "active_lag_1",
+                "importance": 0.03521822835305003
+            },
+            {
+                "feature": "value_lag_2",
+                "importance": 0.02741362530947723
+            },
+            {
+                "feature": "rolling_6_orders",
+                "importance": 0.02595243935249891
+            },
+            {
+                "feature": "rolling_6_value",
+                "importance": 0.024059177822685403
+            },
+            {
+                "feature": "historical_avg_value",
+                "importance": 0.022905425018750335
+            },
+            {
+                "feature": "historical_total_value",
+                "importance": 0.022691134567163675
+            }
+        ]
+    },
+    "stage_2_value": {
+        "model": "RandomForestRegressor",
+        "target_transformation": "log1p",
+        "positive_training_rows": 21152,
+        "positive_test_rows": 3
+    },
+    "combined_prediction": {
+        "formula": "P(active) * predicted_value_if_active",
+        "metrics": {
+            "mae": 0.7874785628843577,
+            "rmse": 2.4575295412528044,
+            "r2": -0.2501107727596543
+        },
+        "hard_stage_metrics": {
+            "mae": 0.03489799449020756,
+            "rmse": 2.2463984009308526,
+            "r2": -0.04453877460838496
+        },
+        "baselines": {
+            "previous_month": {
+                "mae": 0.020365105008077544,
+                "rmse": 2.1984110854170686,
+                "r2": -0.0003887845602756901
+            },
+            "rolling_3_month": {
+                "mae": 0.022481690899299946,
+                "rmse": 2.040848523996781,
+                "r2": 0.13787041847977288
+            },
+            "rolling_6_month": {
+                "mae": 0.02130142703284868,
+                "rmse": 2.0218790543635103,
+                "r2": 0.1538227400032237
+            }
+        },
+        "best_baseline": "previous_month",
+        "best_baseline_mae": 0.020365105008077544,
+        "mae_improvement_percent": -3766.80335098697,
+        "verdict": "NO_BASELINE_IMPROVEMENT"
+    },
+    "guardrails": [
+        "Activity and value are modeled separately.",
+        "Next-calendar-month target is explicitly defined.",
+        "Inactive seller-months are explicitly represented.",
+        "Historical features use only information available before prediction.",
+        "Classification threshold is selected on validation data.",
+        "Value model is trained only on positive future values.",
+        "Strict time-based evaluation is used.",
+        "Model must beat an appropriate baseline before promotion.",
+        "Prediction is not causation.",
+        "Prediction does not imply certainty."
+    ],
+    "outputs": {
+        "report": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\prediction\\prediction_report_v3.json",
+        "predictions": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\prediction\\seller_predictions_v3.csv"
+    }
+}

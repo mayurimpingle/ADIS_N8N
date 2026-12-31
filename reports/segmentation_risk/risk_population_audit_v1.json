@@ -1,0 +1,37 @@
+{
+  "engine": "ADIS Segment Risk Population Audit",
+  "version": "1.0",
+  "question": "Why did V1.2 have 1,737 risk-scored sellers while V1.3 has 2,000?",
+  "population": {
+    "v1_2": 1737,
+    "v1_3": 2000,
+    "common": 1737,
+    "v1_2_only": 0,
+    "v1_3_only": 263,
+    "difference": 263,
+    "segmentation": 3095
+  },
+  "independent_recalculation": {
+    "business_end": "2018-12-09 13:24:27",
+    "minimum_active_months": 3,
+    "v1_3_matches_rule": true,
+    "v1_2_matches_rule": false,
+    "v1_3_active_months_matches": true,
+    "v1_2_active_months_matches": true
+  },
+  "diagnosis": [
+    "V1.3 matches the current >=3 active-month eligibility rule, while V1.2 does not. The population difference therefore comes from V1.2 using a different historical eligibility calculation or a different historical-period rule.",
+    "V1.3's reported active_months values agree with an independent recalculation from featured_dataset.csv.",
+    "V1.2's reported active_months values agree with an independent recalculation."
+  ],
+  "v1_3_only_active_month_distribution": {
+    "3": 263
+  },
+  "v1_2_only_active_month_distribution": {},
+  "files": {
+    "v1_2_risk": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation_risk\\seller_risk_scores_v1_2.csv",
+    "v1_3_risk": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation_risk\\seller_risk_scores_v1_3.csv",
+    "featured": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\featured_dataset.csv",
+    "segmentation": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\reports\\segmentation\\seller_segments_v2.csv"
+  }
+}

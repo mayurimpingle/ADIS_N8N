@@ -1,0 +1,268 @@
+{
+    "engine": "ADIS Autonomous Hypothesis Engine",
+    "version": "2.0",
+    "dataset": "C:\\Users\\jyoti\\OneDrive\\Desktop\\ADIS\\data\\processed\\featured_dataset.csv",
+    "dataset_rows": 112650,
+    "dataset_columns": 25,
+    "significance_level": 0.05,
+    "multiple_testing_correction": "Benjamini-Hochberg FDR",
+    "total_hypotheses": 6,
+    "supported_hypotheses": 5,
+    "not_supported_hypotheses": 1,
+    "hypotheses": [
+        {
+            "hypothesis_id": "H1",
+            "title": "Freight burden varies across price segments",
+            "hypothesis": "Freight burden differs across product price segments.",
+            "variables": [
+                "price_segment",
+                "freight_percentage"
+            ],
+            "statistical_test": "Kruskal-Wallis test",
+            "test_statistic_name": "H statistic",
+            "test_statistic": 68790.65851627517,
+            "p_value": "<1e-300",
+            "effect_size_type": "epsilon_squared",
+            "effect_size": 0.6106533611160199,
+            "effect_interpretation": "Large group effect",
+            "sample_size": 112650,
+            "significance_level": 0.05,
+            "interpretation": "Freight percentage distributions differ statistically across price segments.",
+            "practical_significance": "The effect size indicates how much variation in freight burden is associated with price-segment grouping.",
+            "next_investigation": "Identify the price segments with the highest median freight burden.",
+            "group_summary": {
+                "High": {
+                    "n": 28095,
+                    "median_freight_percentage": 14.673727365903655,
+                    "mean_freight_percentage": 16.00423510092363
+                },
+                "Low": {
+                    "n": 28501,
+                    "median_freight_percentage": 35.0141273636166,
+                    "mean_freight_percentage": 36.44269508317271
+                },
+                "Medium": {
+                    "n": 27940,
+                    "median_freight_percentage": 21.77708146821844,
+                    "mean_freight_percentage": 22.277672914350415
+                },
+                "Premium": {
+                    "n": 28114,
+                    "median_freight_percentage": 9.02371069540001,
+                    "mean_freight_percentage": 10.415412899806098
+                }
+            },
+            "fdr_q_value": 0.0,
+            "fdr_significant": true,
+            "final_supported": true
+        },
+        {
+            "hypothesis_id": "H2",
+            "title": "High-value transactions have a different freight burden",
+            "hypothesis": "Freight percentage differs between high-value and other transactions.",
+            "variables": [
+                "high_value_flag",
+                "freight_percentage"
+            ],
+            "statistical_test": "Mann-Whitney U test",
+            "test_statistic_name": "U statistic",
+            "test_statistic": 145252721.0,
+            "p_value": "<1e-300",
+            "effect_size_type": "rank_biserial",
+            "effect_size": -0.74563967522954,
+            "effect_interpretation": "Large difference",
+            "sample_size": 112650,
+            "significance_level": 0.05,
+            "interpretation": "High-value and non-high-value transactions have statistically different freight-burden distributions.",
+            "practical_significance": "Median freight percentage: high-value=6.17%, other=20.07%.",
+            "next_investigation": "Compare median freight percentages and investigate whether the difference is operationally meaningful.",
+            "group_summary": {
+                "high_value": {
+                    "n": 11265,
+                    "median": 6.174184284794772,
+                    "mean": 8.717960722048623
+                },
+                "other": {
+                    "n": 101385,
+                    "median": 20.07484629778134,
+                    "mean": 22.73848705118288
+                }
+            },
+            "fdr_q_value": 0.0,
+            "fdr_significant": true,
+            "final_supported": true
+        },
+        {
+            "hypothesis_id": "H3",
+            "title": "Freight cost varies by day type",
+            "hypothesis": "Freight value differs between weekday and weekend observations.",
+            "variables": [
+                "shipping_limit_is_weekend",
+                "freight_value"
+            ],
+            "statistical_test": "Mann-Whitney U test",
+            "test_statistic_name": "U statistic",
+            "test_statistic": 653709221.5,
+            "p_value": 0.7520745186246831,
+            "effect_size_type": "rank_biserial",
+            "effect_size": -0.0016915119038506399,
+            "effect_interpretation": "Negligible difference",
+            "sample_size": 112650,
+            "significance_level": 0.05,
+            "interpretation": "The analysis did not detect a statistically significant weekday/weekend difference in freight value.",
+            "practical_significance": "Median freight value: weekday=16.27, weekend=16.20.",
+            "next_investigation": "If no difference exists, investigate other temporal dimensions such as month or season.",
+            "group_summary": {
+                "weekday": {
+                    "n": 99486,
+                    "median": 16.27,
+                    "mean": 19.975329192047123
+                },
+                "weekend": {
+                    "n": 13164,
+                    "median": 16.195,
+                    "mean": 20.10361136432695
+                }
+            },
+            "fdr_q_value": 0.7520745186246831,
+            "fdr_significant": false,
+            "final_supported": false
+        },
+        {
+            "hypothesis_id": "H4",
+            "title": "Seller activity is associated with transaction value",
+            "hypothesis": "Seller order volume is associated with seller transaction value.",
+            "variables": [
+                "seller_order_count",
+                "seller_transaction_value"
+            ],
+            "statistical_test": "Spearman rank correlation",
+            "test_statistic_name": "Spearman rho",
+            "test_statistic": 0.8711682161963052,
+            "p_value": "<1e-300",
+            "effect_size_type": "spearman_rho",
+            "effect_size": 0.8711682161963052,
+            "effect_interpretation": "Very strong association",
+            "sample_size": 3095,
+            "significance_level": 0.05,
+            "interpretation": "Seller order volume is statistically associated with seller transaction value.",
+            "practical_significance": "The correlation measures association, not causation.",
+            "next_investigation": "Investigate whether high-volume sellers also differ in average transaction value or product mix.",
+            "group_summary": null,
+            "fdr_q_value": 0.0,
+            "fdr_significant": true,
+            "final_supported": true
+        },
+        {
+            "hypothesis_id": "H5",
+            "title": "Higher-priced products have different freight costs",
+            "hypothesis": "Product price is associated with freight value.",
+            "variables": [
+                "price",
+                "freight_value"
+            ],
+            "statistical_test": "Spearman rank correlation",
+            "test_statistic_name": "Spearman rho",
+            "test_statistic": 0.434190324041091,
+            "p_value": "<1e-300",
+            "effect_size_type": "spearman_rho",
+            "effect_size": 0.434190324041091,
+            "effect_interpretation": "Moderate association",
+            "sample_size": 112650,
+            "significance_level": 0.05,
+            "interpretation": "Product price and freight value show a statistically significant association.",
+            "practical_significance": "The correlation measures association and does not establish causality.",
+            "next_investigation": "Check whether the relationship remains consistent within different price segments.",
+            "group_summary": null,
+            "fdr_q_value": 0.0,
+            "fdr_significant": true,
+            "final_supported": true
+        },
+        {
+            "hypothesis_id": "H6",
+            "title": "Transaction value varies by month",
+            "hypothesis": "Transaction value distributions differ across calendar months.",
+            "variables": [
+                "shipping_limit_month",
+                "total_item_value"
+            ],
+            "statistical_test": "Kruskal-Wallis test",
+            "test_statistic_name": "H statistic",
+            "test_statistic": 32.42819288582974,
+            "p_value": 0.0006509042562411388,
+            "effect_size_type": "epsilon_squared",
+            "effect_size": 0.00019023946524112411,
+            "effect_interpretation": "Very small group effect",
+            "sample_size": 112650,
+            "significance_level": 0.05,
+            "interpretation": "Transaction-value distributions differ statistically across calendar months.",
+            "practical_significance": "The effect size describes the degree of variation associated with monthly grouping.",
+            "next_investigation": "Identify the months with the highest and lowest transaction-value distributions.",
+            "group_summary": {
+                "1": {
+                    "n": 8778,
+                    "median_transaction_value": 92.29,
+                    "mean_transaction_value": 133.89284461152883
+                },
+                "2": {
+                    "n": 8413,
+                    "median_transaction_value": 90.13,
+                    "mean_transaction_value": 134.4916331867348
+                },
+                "3": {
+                    "n": 10496,
+                    "median_transaction_value": 92.46,
+                    "mean_transaction_value": 140.31817549542683
+                },
+                "4": {
+                    "n": 9060,
+                    "median_transaction_value": 93.82499999999999,
+                    "mean_transaction_value": 145.76271412803533
+                },
+                "5": {
+                    "n": 11349,
+                    "median_transaction_value": 90.73,
+                    "mean_transaction_value": 141.9761309366464
+                },
+                "6": {
+                    "n": 10680,
+                    "median_transaction_value": 94.24000000000001,
+                    "mean_transaction_value": 145.39933801498125
+                },
+                "7": {
+                    "n": 10725,
+                    "median_transaction_value": 93.3,
+                    "mean_transaction_value": 139.99916736596734
+                },
+                "8": {
+                    "n": 12305,
+                    "median_transaction_value": 90.18,
+                    "mean_transaction_value": 138.04912068264932
+                },
+                "9": {
+                    "n": 7091,
+                    "median_transaction_value": 94.63,
+                    "mean_transaction_value": 142.45652658299252
+                },
+                "10": {
+                    "n": 7028,
+                    "median_transaction_value": 90.935,
+                    "mean_transaction_value": 144.16510671599318
+                },
+                "11": {
+                    "n": 9335,
+                    "median_transaction_value": 91.01,
+                    "mean_transaction_value": 141.7265763256561
+                },
+                "12": {
+                    "n": 7390,
+                    "median_transaction_value": 94.39500000000001,
+                    "mean_transaction_value": 139.7384641407307
+                }
+            },
+            "fdr_q_value": 0.0007810851074893665,
+            "fdr_significant": true,
+            "final_supported": true
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+feature,type,test,effect_size,effect_interpretation,p_value,q_value,fdr_supported,sample_size
+shipping_limit_month_name,categorical,Chi-square + Cramer's V,0.016731927940174716,Negligible association,0.000904594684788889,0.0021107209311740744,True,112650
+shipping_limit_quarter,categorical,Chi-square + Cramer's V,0.01085128791663848,Negligible association,0.004097993595735762,0.007171488792537584,True,112650
+shipping_limit_day_name,categorical,Chi-square + Cramer's V,0.009770249515359843,Negligible association,0.09630624001324277,0.11235728001544991,False,112650
+shipping_limit_is_weekend,categorical,Chi-square + Cramer's V,0.0068430629009951,Negligible association,0.021632309386148702,0.03028523314060818,True,112650
+shipping_limit_year,categorical,Chi-square + Cramer's V,0.0068767856194176125,Negligible association,0.14934463792964883,0.14934463792964883,False,112650
+seller_order_count,numeric,Mann-Whitney U + rank-biserial correlation,-0.41744705871376186,Moderate association,0.0,0.0,True,112650
+items_per_order,numeric,Mann-Whitney U + rank-biserial correlation,-0.0490729834844259,Negligible association,3.2068534184420285e-11,1.1223986964547099e-10,True,112650

@@ -1,0 +1,198 @@
+{
+  "engine": "ADIS Prediction Engine V4",
+  "version": "4.1",
+  "task": "Next-calendar-month seller transaction value forecasting",
+  "data": {
+    "rows_used": 112646,
+    "business_start": "2016-08-01",
+    "business_end": "2018-12-01",
+    "active_seller_months": 21160,
+    "unique_sellers": 3095
+  },
+  "methodology": {
+    "forecast_type": "next_calendar_month",
+    "target_alignment": "month_t_features_predict_month_t_plus_1",
+    "target_construction": "exact_seller_calendar_month_lookup",
+    "shift_target_used": false,
+    "active_seller_cohort": true,
+    "rolling_origin_evaluation": true,
+    "strict_time_ordering": true,
+    "target_transform": "log1p",
+    "model": "RandomForestRegressor",
+    "n_estimators": 300,
+    "max_depth": 10,
+    "min_samples_leaf": 5
+  },
+  "evaluation": {
+    "target_months": [
+      "2018-06-01 00:00:00",
+      "2018-07-01 00:00:00",
+      "2018-08-01 00:00:00",
+      "2018-09-01 00:00:00",
+      "2018-10-01 00:00:00",
+      "2018-11-01 00:00:00"
+    ],
+    "folds": [
+      {
+        "target_month": "2018-06-01 00:00:00",
+        "feature_month": "2018-05-01 00:00:00",
+        "train_rows": 9089,
+        "test_rows": 828,
+        "model_mae": 565.1243519887229,
+        "model_rmse": 1228.2117374645084,
+        "model_mape": 100.11774289996329,
+        "baseline_previous_month_mae": 616.0707367149757,
+        "baseline_3month_mae": 603.083323268921,
+        "baseline_seasonal_mae": 815.0853623188405
+      },
+      {
+        "target_month": "2018-07-01 00:00:00",
+        "feature_month": "2018-06-01 00:00:00",
+        "train_rows": 9917,
+        "test_rows": 850,
+        "model_mae": 505.26438525301927,
+        "model_rmse": 1130.0209032389273,
+        "model_mape": 119.63454584451519,
+        "baseline_previous_month_mae": 543.980988235294,
+        "baseline_3month_mae": 585.3776039215686,
+        "baseline_seasonal_mae": 727.6267529411765
+      },
+      {
+        "target_month": "2018-08-01 00:00:00",
+        "feature_month": "2018-07-01 00:00:00",
+        "train_rows": 10767,
+        "test_rows": 901,
+        "model_mae": 485.76616035546414,
+        "model_rmse": 1152.4289261291592,
+        "model_mape": 98.71143620260445,
+        "baseline_previous_month_mae": 512.3907769145394,
+        "baseline_3month_mae": 505.50649463559006,
+        "baseline_seasonal_mae": 686.5696448390677
+      },
+      {
+        "target_month": "2018-09-01 00:00:00",
+        "feature_month": "2018-08-01 00:00:00",
+        "train_rows": 11668,
+        "test_rows": 625,
+        "model_mae": 526.4223546195799,
+        "model_rmse": 1179.2278321510066,
+        "model_mape": 205.5449965556544,
+        "baseline_previous_month_mae": 787.21496,
+        "baseline_3month_mae": 750.4317093333334,
+        "baseline_seasonal_mae": 904.7516959999999
+      },
+      {
+        "target_month": "2018-10-01 00:00:00",
+        "feature_month": "2018-09-01 00:00:00",
+        "train_rows": 12293,
+        "test_rows": 443,
+        "model_mae": 509.00310812886147,
+        "model_rmse": 1022.9556496832156,
+        "model_mape": 164.47643588093388,
+        "baseline_previous_month_mae": 334.3796613995485,
+        "baseline_3month_mae": 945.3837170805116,
+        "baseline_seasonal_mae": 787.5865914221218
+      },
+      {
+        "target_month": "2018-11-01 00:00:00",
+        "feature_month": "2018-10-01 00:00:00",
+        "train_rows": 12736,
+        "test_rows": 420,
+        "model_mae": 305.3810363047651,
+        "model_rmse": 556.378736714229,
+        "model_mape": 116.6260432857714,
+        "baseline_previous_month_mae": 321.06364285714284,
+        "baseline_3month_mae": 676.428615079365,
+        "baseline_seasonal_mae": 843.7184523809524
+      }
+    ],
+    "evaluation_rows": 4067,
+    "model_mae": 496.14836124374887,
+    "model_rmse": 1108.0938613493854,
+    "model_r2": 0.4630613710256507,
+    "model_mape_percent": 128.80193784856547,
+    "baselines": {
+      "previous_month": 543.1868133759529,
+      "three_month_average": 645.269272190804,
+      "seasonal": 782.0764912712073
+    },
+    "best_baseline": "previous_month",
+    "best_baseline_mae": 543.1868133759529,
+    "mae_improvement_percent": 8.659719082622045
+  },
+  "feature_importance": [
+    {
+      "feature": "rolling_3_value",
+      "importance": 0.6681718732045988
+    },
+    {
+      "feature": "value_lag_1",
+      "importance": 0.11435745506541832
+    },
+    {
+      "feature": "seller_age_months",
+      "importance": 0.04322556215146196
+    },
+    {
+      "feature": "month_number",
+      "importance": 0.038599473671087854
+    },
+    {
+      "feature": "value_lag_2",
+      "importance": 0.023428588307140213
+    },
+    {
+      "feature": "rolling_3_items",
+      "importance": 0.02290983879234084
+    },
+    {
+      "feature": "value_lag_3",
+      "importance": 0.02269920066673083
+    },
+    {
+      "feature": "value_trend",
+      "importance": 0.018658124024759467
+    },
+    {
+      "feature": "rolling_3_orders",
+      "importance": 0.0137961652254586
+    },
+    {
+      "feature": "orders_lag_2",
+      "importance": 0.009149543191370872
+    },
+    {
+      "feature": "orders_trend",
+      "importance": 0.008882880404318264
+    },
+    {
+      "feature": "items_lag_1",
+      "importance": 0.008119560329499448
+    },
+    {
+      "feature": "orders_lag_1",
+      "importance": 0.008001734965814574
+    }
+  ],
+  "final_forecast": {
+    "feature_month": "2018-11-01",
+    "forecast_month": "2018-12-01",
+    "seller_count": 719,
+    "total_predicted_value": 263937.33058332687,
+    "mean_predicted_value": 367.08947229948103,
+    "median_predicted_value": 269.84037580552564,
+    "source_file": "seller_final_forecast_v4.csv",
+    "prediction_type": "final_model_retrained_next_calendar_month_forecast"
+  },
+  "validation": {
+    "calendar_month_target_alignment": true,
+    "evaluation_target_alignment": true,
+    "final_forecast_alignment": true,
+    "final_csv_reconciled": true,
+    "one_row_per_seller": true,
+    "no_missing_predictions": true,
+    "no_negative_predictions": true,
+    "forecast_month_after_feature_month": true
+  },
+  "verdict": "ACCEPT"
+}

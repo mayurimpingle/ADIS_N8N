@@ -1,0 +1,236 @@
+{
+  "engine": "ADIS Classification Model Engine V1.0",
+  "run_id": "ADIS-249-20260925221729",
+  "status": "COMPLETE",
+  "problem_type": "CLASSIFICATION",
+  "target": "risk_category",
+  "rows_used": 358,
+  "feature_count": 63,
+  "class_count": 3,
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "class_distribution": {
+    "Low": 128,
+    "High": 119,
+    "Medium": 111
+  },
+  "dropped_features": [
+    "record_id",
+    "million_plus_cities",
+    "grand_total_accidents",
+    "grand_total_injuries",
+    "states_uts",
+    "traffic_light_signal_total_number_of_accidents",
+    "traffic_light_signal_persons_killed",
+    "traffic_light_signal_persons_injured_greviously_injured",
+    "traffic_light_signal_persons_injured_minor_injury",
+    "traffic_light_signal_persons_injured_total_injured",
+    "police_controlled_total_number_of_accidents",
+    "police_controlled_persons_killed",
+    "police_controlled_persons_injured_greviously_injured",
+    "police_controlled_persons_injured_minor_injury",
+    "police_controlled_persons_injured_total_injured",
+    "stop_sign_total_number_of_accidents",
+    "stop_sign_persons_killed",
+    "stop_sign_persons_injured_greviously_injured",
+    "stop_sign_persons_injured_minor_injury",
+    "stop_sign_persons_injured_total_injured",
+    "flashing_signal_blinker_total_number_of_accidents",
+    "flashing_signal_blinker_persons_killed",
+    "flashing_signal_blinker_persons_injured_greviously_injured",
+    "flashing_signal_blinker_persons_injured_minor_injury",
+    "flashing_signal_blinker_persons_injured_total_injured",
+    "uncontrolled_total_number_of_accidents_number",
+    "uncontrolled_total_number_of_accidents_rank",
+    "uncontrolled_persons_killed_number",
+    "uncontrolled_persons_killed_rank",
+    "uncontrolled_persons_injured_greviously_injured",
+    "uncontrolled_persons_injured_minor_injury",
+    "uncontrolled_persons_injured_total_injured",
+    "others_total_number_of_accidents",
+    "district",
+    "police_station",
+    "location"
+  ],
+  "best_model": "random_forest",
+  "model_selection_rule": "Highest weighted cross-validation score: 60% weighted F1 + 40% balanced accuracy.",
+  "models": [
+    {
+      "model": "random_forest",
+      "cv_accuracy_mean": 0.9614640048396854,
+      "cv_balanced_accuracy_mean": 0.9598440545808966,
+      "cv_f1_weighted_mean": 0.9608764174356667,
+      "test_accuracy": 0.9444444444444444,
+      "test_balanced_accuracy": 0.9419191919191919,
+      "test_precision_weighted": 0.9464285714285714,
+      "test_recall_weighted": 0.9444444444444444,
+      "test_f1_weighted": 0.944354983002326,
+      "test_roc_auc": 0.9883464170692433,
+      "selection_score": 0.9604634722937586
+    },
+    {
+      "model": "logistic_regression",
+      "cv_accuracy_mean": 0.8357531760435573,
+      "cv_balanced_accuracy_mean": 0.8315653512867135,
+      "cv_f1_weighted_mean": 0.8350903392600895,
+      "test_accuracy": 0.8611111111111112,
+      "test_balanced_accuracy": 0.8522727272727272,
+      "test_precision_weighted": 0.8618448392291309,
+      "test_recall_weighted": 0.8611111111111112,
+      "test_f1_weighted": 0.856473704947949,
+      "test_roc_auc": 0.9658987520128824,
+      "selection_score": 0.8336803440707391
+    }
+  ],
+  "confusion_matrix": [
+    [
+      22,
+      0,
+      2
+    ],
+    [
+      0,
+      26,
+      0
+    ],
+    [
+      0,
+      2,
+      20
+    ]
+  ],
+  "feature_importance": [
+    {
+      "feature": "num__total_accidents",
+      "importance": 0.15105862549912968
+    },
+    {
+      "feature": "num__average_annual_accidents",
+      "importance": 0.1310256989728712
+    },
+    {
+      "feature": "num__accidents_2016",
+      "importance": 0.06974718480790225
+    },
+    {
+      "feature": "num__accidents_2018",
+      "importance": 0.06208482915250712
+    },
+    {
+      "feature": "num__accidents_2017",
+      "importance": 0.055856380827866356
+    },
+    {
+      "feature": "num__average_annual_fatalities",
+      "importance": 0.03486359742079884
+    },
+    {
+      "feature": "num__fatality_rate_percent",
+      "importance": 0.032642476013793026
+    },
+    {
+      "feature": "num__total_fatalities",
+      "importance": 0.029416718292208367
+    },
+    {
+      "feature": "num__grand_total_fatalities",
+      "importance": 0.028163137476215284
+    },
+    {
+      "feature": "num__fatalities_2018",
+      "importance": 0.021102074067433682
+    },
+    {
+      "feature": "num__fatalities_2016",
+      "importance": 0.019098948074686935
+    },
+    {
+      "feature": "num__fatalities_2017",
+      "importance": 0.018063114085247745
+    },
+    {
+      "feature": "num__total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2019",
+      "importance": 0.015653779201054173
+    },
+    {
+      "feature": "num__total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_number",
+      "importance": 0.014846673077796116
+    },
+    {
+      "feature": "num__accident_change_percent",
+      "importance": 0.01425115226080064
+    },
+    {
+      "feature": "num__total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2020_rank",
+      "importance": 0.013990550412427779
+    },
+    {
+      "feature": "num__accident_change_2016_to_2018",
+      "importance": 0.013647974451280711
+    },
+    {
+      "feature": "num__fatalities_2017_2019_total",
+      "importance": 0.01352581577217977
+    },
+    {
+      "feature": "num__total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2017",
+      "importance": 0.013418520630198202
+    },
+    {
+      "feature": "num__fatalities_2017_2019_avg",
+      "importance": 0.013235485350207772
+    },
+    {
+      "feature": "num__over_speeding_persons_killed_rank",
+      "importance": 0.011947431787181212
+    },
+    {
+      "feature": "num__over_speeding_persons_killed_number",
+      "importance": 0.011908616221006332
+    },
+    {
+      "feature": "num__start_km",
+      "importance": 0.01122851896490298
+    },
+    {
+      "feature": "num__end_km",
+      "importance": 0.010279331749605646
+    },
+    {
+      "feature": "num__total_number_of_persons_killed_in_road_accidents_on_state_highways_during_2018",
+      "importance": 0.009948595734939013
+    },
+    {
+      "feature": "num__drunken_driving_consumption_of_alcohol_and_drug_number_of_accidents",
+      "importance": 0.007389584866218104
+    },
+    {
+      "feature": "num__driving_on_wrong_side_number_of_accidents",
+      "importance": 0.005940525986822058
+    },
+    {
+      "feature": "num__others_persons_killed",
+      "importance": 0.005915700852267272
+    },
+    {
+      "feature": "num__drunken_driving_consumption_of_alcohol_and_drug_persons_injured_total_injured",
+      "importance": 0.005552420071690592
+    },
+    {
+      "feature": "num__driving_on_wrong_side_persons_injured_total_injured",
+      "importance": 0.005158743109172674
+    }
+  ],
+  "governance": {
+    "llm_may_calculate": false,
+    "model_training_authority": "ADIS Python classification engine",
+    "evaluation_holdout_random_state": 42,
+    "stratified_split": true,
+    "cross_validation_used": true,
+    "identifier_screening": true,
+    "target_leakage_screening": true
+  }
+}

@@ -1,0 +1,13 @@
+metric,value
+workflow_version,V1.0
+total_cases,3095
+pending_approval,0
+pending_review,3095
+human_decisions_recorded,0
+approval_rate,
+rejection_rate,
+investigation_rate,
+monitoring_acceptance_rate,
+validation_checks,9
+validation_total,9
+validation_verdict,PRODUCTION_READY

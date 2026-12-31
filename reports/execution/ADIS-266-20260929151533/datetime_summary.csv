@@ -1,0 +1,2 @@
+column,valid_dates,missing_or_unparsed,min_date,max_date,span_days,unique_dates
+transaction_date,750,0,2024-01-01T00:00:00,2025-12-31T00:00:00,730,731
